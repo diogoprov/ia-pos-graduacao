@@ -1,0 +1,133 @@
+---
+title: "Mapa das políticas institucionais"
+subtitle: "Universidades e instituições de pesquisa brasileiras com normas, políticas ou guias próprios sobre IA"
+---
+
+Passe o mouse sobre um ponto para ver os documentos da instituição e clique no link para abri-los. Os estados estão coloridos pelo número de documentos encontrados.
+
+```{r}
+#| label: dados
+library(sf)
+library(dplyr)
+library(leaflet)
+library(htmltools)
+
+docs <- readr::read_csv("dados/instituicoes.csv", show_col_types = FALSE)
+
+# Contornos e sedes municipais: geobr (IPEA), dados do IBGE, release v2.0.0.
+# Os arquivos parquet do geobr são lidos diretamente (arrow + sf) e ficam em
+# cache em dados/geo/, para o render não depender da rede.
+dir.create("dados/geo", showWarnings = FALSE, recursive = TRUE)
+f_uf  <- "dados/geo/estados.gpkg"
+f_mun <- "dados/geo/sedes.gpkg"
+geobr_parquet <- function(arquivo, destino) {
+  url <- paste0("https://github.com/ipea/geobr_prep_data/releases/download/v2.0.0/", arquivo)
+  tmp <- tempfile(fileext = ".parquet")
+  download.file(url, tmp, mode = "wb", quiet = TRUE)
+  tab  <- arrow::read_parquet(tmp, as_data_frame = FALSE)
+  meta <- jsonlite::fromJSON(tab$metadata$geo, simplifyVector = FALSE)
+  crs  <- st_crs(as.character(jsonlite::toJSON(meta$columns$geometry$crs, auto_unbox = TRUE, digits = NA)))
+  df   <- as.data.frame(tab)
+  geom <- st_as_sfc(structure(df$geometry, class = "WKB"), crs = crs)
+  df$geometry <- NULL
+  st_write(st_sf(df, geometry = geom), destino, quiet = TRUE)
+}
+if (!file.exists(f_uf))  geobr_parquet("states_2020_simplified.parquet", f_uf)
+if (!file.exists(f_mun)) geobr_parquet("municipalseats_2010.parquet", f_mun)
+estados <- st_read(f_uf, quiet = TRUE) |> st_transform(4326)
+sedes   <- st_read(f_mun, quiet = TRUE) |> st_transform(4326)
+
+norm <- function(x) tolower(iconv(x, "UTF-8", "ASCII//TRANSLIT"))
+sedes$chave <- paste(norm(sedes$name_muni), sedes$abbrev_state)
+docs$chave  <- paste(norm(docs$municipio), docs$uf)
+stopifnot(all(docs$chave %in% sedes$chave))
+```
+
+```{r}
+#| label: mapa
+#| out-width: "100%"
+#| fig-height: 7
+link_doc <- function(d) {
+  sprintf('<li><a href="%s" target="_blank" rel="noopener">%s</a><br><small>%s%s</small></li>',
+          d$url, htmlEscape(d$documento), d$tipo,
+          ifelse(is.na(d$ano), "", paste0(" · ", d$ano)))
+}
+
+inst <- docs |>
+  group_by(sigla, nome, uf, municipio, chave) |>
+  group_modify(~ tibble(
+    n = nrow(.x),
+    popup = paste0("<ul style='padding-left:1.1em;margin:.3em 0'>",
+                   paste(link_doc(.x), collapse = ""), "</ul>"))) |>
+  ungroup()
+
+coords <- data.frame(chave = sedes$chave, st_coordinates(sedes)) |>
+  distinct(chave, .keep_all = TRUE)
+inst <- inst |> left_join(coords, by = "chave")
+
+# Pontos de uma mesma cidade levemente afastados, para não se sobreporem
+dup <- ave(seq_len(nrow(inst)), inst$chave, FUN = seq_along) - 1
+inst$lng <- inst$X + dup * 0.25
+inst$lat <- inst$Y
+inst$popup <- paste0("<strong>", htmlEscape(inst$nome), "</strong> (", inst$municipio, "/", inst$uf, ")",
+                     inst$popup)
+
+por_uf <- docs |> count(uf, name = "n_docs")
+estados <- estados |> left_join(por_uf, by = c("abbrev_state" = "uf"))
+estados$n_docs[is.na(estados$n_docs)] <- 0
+pal <- colorBin(c("#f3eee3", "#a9cfdc", "#5fa3bb", "#1c6e8c", "#144f64"),
+                domain = estados$n_docs, bins = c(0, 1, 2, 4, 6, Inf), right = FALSE)
+estados$rotulo <- sprintf("%s: %s", estados$name_state,
+                          ifelse(estados$n_docs == 0, "nenhum documento encontrado",
+                                 paste(estados$n_docs, ifelse(estados$n_docs == 1, "documento", "documentos"))))
+
+m <- leaflet(options = leafletOptions(minZoom = 3, maxZoom = 10)) |>
+  addProviderTiles(providers$CartoDB.PositronNoLabels) |>
+  addPolygons(data = estados, fillColor = ~pal(n_docs), fillOpacity = .75,
+              color = "#ffffff", weight = 1, label = ~rotulo,
+              highlightOptions = highlightOptions(weight = 2, color = "#144f64", bringToFront = FALSE)) |>
+  addCircleMarkers(data = inst, lng = ~lng, lat = ~lat,
+                   radius = ~4 + 2 * n, color = "#ffffff", weight = 1.5,
+                   fillColor = "#c0571b", fillOpacity = .95,
+                   popup = ~popup, label = ~paste0(sigla, " (", n, ")"),
+                   popupOptions = popupOptions(maxWidth = 340, closeOnClick = TRUE)) |>
+  addLegend("bottomright", pal = pal, values = estados$n_docs,
+            title = "Documentos<br>por estado", opacity = .9,
+            labFormat = function(type, cuts, p) c("0", "1", "2–3", "4–5", "6 ou mais")) |>
+  setView(lng = -52, lat = -15, zoom = 4)
+
+# Abre o popup ao passar o mouse, para que o link fique clicável
+htmlwidgets::onRender(m, "
+function(el, x) {
+  this.eachLayer(function(l) {
+    if (l instanceof L.CircleMarker && l.getPopup()) {
+      l.on('mouseover', function() { this.openPopup(); });
+    }
+  });
+}")
+```
+
+::: {.callout-note appearance="simple"}
+## Como este mapa foi feito
+Cada documento foi **aberto e conferido** (título, número e assunto) na data indicada na tabela abaixo. Ficaram de fora documentos que não puderam ser abertos e minutas ainda em consulta pública. Os tipos de documento variam muito: só uma parte é **política institucional** aprovada por conselho superior; há normas de pró-reitoria, normas de um único programa, normas de unidade e guias de orientação.
+
+**Sua instituição não está aqui?** Isso não quer dizer que ela não tenha política. Envie o link pelo [repositório do guia](https://github.com/diogoprov/ia-pos-graduacao/issues) e ele entra na próxima atualização.
+
+Contornos estaduais e sedes municipais: pacote [geobr](https://ipeagit.github.io/geobr/) (IPEA), com dados do IBGE. Mapa de fundo: CARTO e OpenStreetMap.
+:::
+
+## Todos os documentos
+
+```{r}
+#| label: tabela
+#| results: asis
+tab <- docs |>
+  arrange(uf, sigla) |>
+  mutate(Documento = sprintf("[%s](%s)", documento, url),
+         Instituição = sprintf("**%s** · %s/%s", sigla, municipio, uf),
+         Ano = ifelse(is.na(ano), "—", as.character(ano))) |>
+  select(Instituição, Documento, Tipo = tipo, Ano)
+knitr::kable(tab, format = "pipe")
+cat(sprintf("\n\n*Links conferidos em %s.*\n",
+            format(as.Date(max(docs$verificado_em)), "%d/%m/%Y")))
+```

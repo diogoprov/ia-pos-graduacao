@@ -1,0 +1,23 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Diogo Borges Provete
+
+Este trabalho (o texto das páginas, o tema, o código em R e Quarto, os dados em
+dados/instituicoes.csv e o README) está licenciado sob a Licença Creative
+Commons Atribuição 4.0 Internacional.
+
+Você tem a liberdade de compartilhar e adaptar o material, para qualquer
+finalidade, inclusive comercial, desde que dê o crédito apropriado, forneça um
+link para a licença e indique se fez mudanças.
+
+Texto completo da licença: https://creativecommons.org/licenses/by/4.0/legalcode.pt
+
+Exceções e materiais de terceiros:
+
+  - Os textos das Portarias CAPES nº 494/2026 e CNPq nº 3.004/2026 e os trechos
+    da Portaria CNPq nº 2.664/2026 são atos oficiais e não são protegidos por
+    direito autoral (Lei nº 9.610/1998, art. 8º, IV).
+  - Os documentos institucionais listados no mapa pertencem às respectivas
+    instituições; o site apenas aponta para eles.
+  - Contornos estaduais e sedes municipais: pacote geobr (IPEA), com dados do
+    IBGE.

@@ -1,0 +1,46 @@
+---
+title: "Portaria CNPq nº 2.664, de 6 de março de 2026"
+subtitle: "Institui a Política de Integridade na Atividade Científica do CNPq"
+---
+
+| | |
+|---|---|
+| **Publicação** | DOU de 11/03/2026, Seção 1, p. 4 |
+| **Vigência** | Sete dias úteis após a publicação (Art. 40) |
+| **Revoga** | Portaria CNPq nº 1.735/2024 e Resolução Normativa nº 006/2012 (Art. 39) |
+| **Texto oficial** | [DOU (Imprensa Nacional)](https://www.in.gov.br/web/dou/-/portaria-cnpq-n-2.664-de-6-de-marco-de-2026-691779232) · [notícia do CNPq](https://www.gov.br/cnpq/pt-br/assuntos/noticias/cnpq-em-acao/cnpq-publica-portaria-que-institui-politica-de-integridade-na-atividade-cientifica) · [documentos da Comissão de Integridade](https://www.gov.br/cnpq/pt-br/composicao/comissao-de-integridade/documentos) |
+
+Esta é a norma-mãe: a [Portaria nº 3.004/2026](cnpq-3004.qmd) se aplica aos mesmos agentes que ela e manda apurar a omissão da declaração de IA "em especial" por ela. Abaixo estão **apenas os dispositivos que tratam de IA** e o que define o alcance e as sanções; a política inteira é bem mais ampla.
+
+## A quem se aplica (Art. 4º)
+
+Proponentes e bolsistas; usuários da Plataforma Lattes e da Plataforma Carlos Chagas; quem acessa dados do CNPq; servidores; e **membros de Comitês de Assessoramento, Comitês de Julgamento e consultores *ad hoc***. Ou seja: vale para você como autor, como bolsista e como parecerista.
+
+## Art. 9º, I: as alíneas sobre IA generativa
+
+::: {.literal}
+> **c)** "declarar o uso de ferramentas de Inteligência Artificial Generativa - IAG, de qualquer espécie e em qualquer fase do desenvolvimento da pesquisa (concepção, redação, análise de dados, submissão) especificando nos respectivos textos e exposições eletrônicas, a ferramenta utilizada e a finalidade;"
+>
+> **d)** "é vedada a submissão de conteúdo gerado por IAG como se fosse de autoria humana, sendo os autores integralmente responsáveis pelo conteúdo final, inclusive por eventuais plágios ou imprecisões geradas pela IAG;"
+>
+> **e)** "é vedada a inserção de projetos de pesquisa de terceiros em ferramentas de IAG para elaboração de pareceres científicos;"
+>
+> **f)** "responsabilizar-se integralmente pelo conteúdo final da pesquisa, inclusive por eventuais plágios ou imprecisões geradas pela IAG;"
+:::
+
+Três leituras que costumam passar batido:
+
+- **"qualquer fase"** inclui a concepção e a análise de dados. Escrever código de análise com IA também entra aqui.
+- **"exposições eletrônicas"** inclui slides, pôsteres e relatórios, e não só o artigo.
+- A alínea **(e)** proíbe, sem exceção, pôr projeto de terceiro em ferramenta de IA generativa para elaborar parecer. A [Portaria nº 3.004](cnpq-3004.qmd#art8) foi além e estendeu a vedação a **qualquer** documento de terceiro, **inclusive para checar plágio**.
+
+## E se descumprir? (Arts. 33 e 34)
+
+A portaria não cria uma infração específica de "uso indevido de IA"; ela funciona pelo resultado.
+
+- **Infrações gravíssimas** (Art. 33): fabricação, falsificação ou manipulação fraudulenta de dados; plágio; submissão ou publicação duplicada; burla de processos avaliativos.
+- **Sanções** (Art. 34), isoladas ou cumuladas: advertência formal; suspensão de bolsas e auxílios; impedimento de participar de ações de fomento; **suspensão do Currículo Lattes de 3 meses a 1 ano**; devolução de recursos; revogação da outorga.
+
+Uma referência fabricada por IA que chega ao texto final não é "erro da ferramenta": pela alínea (d), a responsabilidade é integralmente dos autores.
+
+As denúncias são tratadas segundo a [Instrução Normativa CNPq nº 16, de 17 de abril de 2026](https://www.gov.br/cnpq/pt-br/composicao/comissao-de-integridade/IN16_2026.pdf).

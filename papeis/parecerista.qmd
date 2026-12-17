@@ -1,0 +1,58 @@
+---
+title: "Parecerista de projetos"
+subtitle: "Consultores *ad hoc*, comitês e comissões do CNPq e da CAPES"
+---
+
+::: {.em-uma-frase}
+**Em uma frase:** **nenhum** documento que você recebe para avaliar pode entrar numa ferramenta de IA externa, **nem para checar plágio**, e o parecer é **seu**. Na CAPES, a portaria proíbe expressamente usar IA para redigir o texto do parecer.
+:::
+
+## CNPq
+
+[CNPq]{.norma-tag .cnpq} **Sigilo.** É vedado inserir em IA generativa conteúdo sigiloso ou restrito, "especialmente projetos, propostas, documentos ou quaisquer outros materiais submetidos à avaliação ou análise no âmbito do CNPq" ([Portaria CNPq nº 3.004, Art. 7º](../normas/cnpq-3004.qmd#art7)).
+
+[CNPq]{.norma-tag .cnpq} **Avaliação humana.** O texto da portaria:
+
+::: {.literal}
+> "Art. 8º A avaliação humana e o processo de avaliação por pares não são, em nenhuma hipótese, substituíveis por ferramentas de IAG, mesmo que possam funcionar como ferramentas para ganho de produtividade e otimização de tarefas.
+>
+> § 1º É vedado ao parecerista submeter, total ou parcialmente, projetos de pesquisa, propostas ou demais documentos de terceiros a ferramentas de IAG, inclusive para fins de verificação de plágio ou similaridade textual, em razão do risco de perda da primazia autoral e de exposição indevida de informações originais e não publicadas de propriedade de terceiros." ([Art. 8º](../normas/cnpq-3004.qmd#art8))
+:::
+
+[CNPq]{.norma-tag .cnpq} **Quem apura.** O descumprimento "sujeita o parecerista à responsabilização": o caso vai primeiro ao **Comitê de Assessoramento ou de Julgamento** competente e, conforme a gravidade, à **Comissão de Integridade na Atividade Científica (CIAC)**, nos termos da [Instrução Normativa CNPq nº 16/2026](https://www.gov.br/cnpq/pt-br/composicao/comissao-de-integridade/IN16_2026.pdf) ([Art. 8º, § 2º](../normas/cnpq-3004.qmd#art8)). As sanções possíveis vêm da Política de Integridade e chegam à **suspensão do Lattes** ([Portaria nº 2.664, Arts. 33 e 34](../normas/cnpq-2664.qmd)).
+
+[CNPq]{.norma-tag .cnpq} A Portaria nº 2.664 já vedava "a inserção de projetos de pesquisa de terceiros em ferramentas de IAG para elaboração de pareceres científicos" ([Art. 9º, I, e](../normas/cnpq-2664.qmd)). Ela se aplica expressamente a membros de Comitês de Assessoramento, Comitês de Julgamento e consultores *ad hoc* ([Art. 4º](../normas/cnpq-2664.qmd)).
+
+::: {.callout-note appearance="simple"}
+## O que o CNPq não diz
+A Portaria nº 3.004 **não traz uma proibição geral** de qualquer uso de IA pelo parecerista. O próprio Art. 8º reconhece que as ferramentas de IA generativa "possam funcionar como ferramentas para ganho de produtividade e otimização de tarefas". O que ela veda é pôr documento de terceiro em IA generativa e substituir a avaliação humana. **Leitura deste guia, não do CNPq:** revisar a gramática de um texto **que você escreveu**, sem trechos nem dados da proposta, não parece alcançado pela vedação. Na dúvida, não use. Nos pareceres para a CAPES a regra é mais dura (veja abaixo).
+:::
+
+## CAPES
+
+[CAPES]{.norma-tag .capes} **Quem está abrangido:** avaliadores *ad hoc*, pareceristas, consultores, membros de comissões de área, colegiados e demais participantes de processos de avaliação, análise de mérito ou acompanhamento de propostas, projetos, programas, bolsas ou prestações de contas. Isso inclui as comissões de avaliação da pós-graduação, o CTC-ES e a Câmara Recursal ([Art. 2º, II e III](../normas/capes-494.qmd#art2); [Art. 18](../normas/capes-494.qmd#art18)).
+
+[CAPES]{.norma-tag .capes} **Nada sai da CAPES.** É vedado "inserir ou submeter projetos, planos de trabalho, fichas, pareceres, dados pessoais de terceiros ou quaisquer outros documentos sob avaliação em sistemas de IA externos à infraestrutura da Capes" ([Art. 18](../normas/capes-494.qmd#art18)). A violação "caracteriza quebra de confidencialidade, infração aos direitos de propriedade intelectual e descumprimento do código de conduta da Capes" ([§ 2º](../normas/capes-494.qmd#art18)). A CAPES poderá indicar, em cada processo ou edital, **sistemas de IA próprios** e as condições de uso ([§ 1º](../normas/capes-494.qmd#art18)).
+
+[CAPES]{.norma-tag .capes} **O parecer é exclusivamente humano.** O texto da portaria:
+
+::: {.literal}
+> "Art. 19. A emissão de pareceres, notas e decisões finais sobre aprovação, indeferimento ou classificação de propostas, projetos, bolsas, prêmios, programas ou cursos constitui atribuição exclusiva e indelegável do avaliador, consultor, coordenador de área ou colegiado humano competente, sendo vedada a utilização de sistemas ou ferramentas de IA para a elaboração do texto do parecer ou para fundamentar a própria decisão." ([Art. 19](../normas/capes-494.qmd#art19))
+:::
+
+[CAPES]{.norma-tag .capes} **O que a própria CAPES pode fazer com IA** no processo avaliativo: apoiar a identificação de discrepâncias, a leitura de fichas por critérios pré-definidos, a checagem de conformidade, a priorização de itens e a geração de painéis ([Art. 24](../normas/capes-494.qmd#art24)), **sem** emitir parecer, nota ou recomendação ([Art. 25](../normas/capes-494.qmd#art25)), **sem** preencher fichas automaticamente e **sem** corrigir pareceres sem deliberação do consultor ou da comissão ([Art. 27](../normas/capes-494.qmd#art27)). A CAPES deve tornar públicas as etapas feitas com apoio de IA e as ferramentas usadas ([Art. 36](../normas/capes-494.qmd#art36)).
+
+## O que fazer agora
+
+::: {.acoes}
+- [ ] **Não cole nem anexe** propostas, projetos, fichas, relatórios ou pareceres de outras pessoas em nenhuma ferramenta de IA externa, gratuita ou paga.
+- [ ] **Não use IA para checar plágio** de proposta do CNPq ([Art. 8º, § 1º](../normas/cnpq-3004.qmd#art8)). Se suspeitar, relate no parecer e deixe a apuração ao CNPq.
+- [ ] **Na CAPES, escreva você mesmo o parecer** ([Art. 19](../normas/capes-494.qmd#art19)). Se a CAPES oferecer uma ferramenta própria, use só ela e nas condições indicadas no edital.
+- [ ] **Fundamente a sua decisão** em análise sua, explícita no parecer.
+- [ ] **Se perceber conteúdo oculto** no documento avaliado, como texto invisível ou instruções para sistemas automatizados, registre: isso é vedado ([CAPES, Art. 15](../normas/capes-494.qmd#art15)).
+:::
+
+::: {.callout-tip appearance="simple"}
+## Revisor de periódico?
+A revisão de manuscritos é regida pela política de cada editora, e elas convergem no mesmo ponto: **manuscrito sob revisão é confidencial**. Veja [Editoras](../editoras.qmd).
+:::

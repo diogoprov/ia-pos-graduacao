@@ -1,0 +1,73 @@
+---
+title: "Coordenação de PPG"
+subtitle: "Literacia obrigatória, regimento, termo de responsabilidade e os prazos da Portaria CAPES nº 494"
+---
+
+::: {.em-uma-frase}
+**Em uma frase:** a coordenação tem **180 dias** a partir de 14/12/2026 para pôr o programa em dia com o Capítulo II da portaria da CAPES (**literacia em IA**, **defesa oral sem IA** e normas internas revisadas), além de **assinar um termo de responsabilidade** e **registrar tudo no relatório** da Avaliação de Permanência.
+:::
+
+## Prazos
+
+| O quê | Prazo | Base |
+|---|---|---|
+| Portaria em vigor | 14/12/2026 | [Art. 43](../normas/capes-494.qmd#art43) |
+| Adequar o programa ao Capítulo II (literacia, defesa, normas internas, declaração) | 180 dias da vigência, por volta de meados de junho de 2027 | [Art. 42](../normas/capes-494.qmd#art42) |
+| Regras da defesa oral sem IA | Não se aplicam a defesas em até 180 dias da vigência | [Art. 41](../normas/capes-494.qmd#art41) |
+| Modelo de declaração, termo de responsabilidade e procedimentos de verificação | A CAPES ainda vai publicar | [Arts. 32 e 39](../normas/capes-494.qmd#art39) |
+
+A contagem exata dos 180 dias deve ser confirmada com a pró-reitoria.
+
+## O que as normas dizem
+
+### Literacia em IA: obrigatória para os pós-graduandos
+
+[CAPES]{.norma-tag .capes} "Os programas de pós-graduação stricto sensu deverão assegurar aos pós-graduandos a oferta de um conjunto mínimo de atividades de literacia em IA" ([Art. 7º](../normas/capes-494.qmd#art7)), cobrindo sete temas:
+
+1. fundamentos e funcionamento dos diferentes tipos de IA (generativa, preditiva, analítica, de recomendação) e seus limites;
+2. vieses, erros e riscos;
+3. integridade científica, autoria, originalidade, plágio e transparência na declaração;
+4. proteção de dados pessoais, privacidade, sigilo e propriedade intelectual;
+5. verificação, checagem de fontes e avaliação crítica do que a IA produz;
+6. implicações éticas, sociais, ambientais e epistêmicas;
+7. normas institucionais, nacionais e das agências de fomento.
+
+O formato é livre: disciplina, módulo, curso curto ou atividade equivalente. Mas ele **tem de estar previsto no regimento ou no projeto pedagógico** ([§ 1º](../normas/capes-494.qmd#art7)).
+
+### Regimento e normas internas
+
+[CAPES]{.norma-tag .capes}
+
+- Adequar regimento e normas internas para garantir as regras da **defesa oral** ([Art. 10](../normas/capes-494.qmd#art10)): interação direta e em tempo real, sem IA para formular respostas, ressalvada a tecnologia assistiva, que **deve ser regulada nas normas internas do programa** ([Art. 9º, § 2º](../normas/capes-494.qmd#art9)).
+- **Revisar periodicamente** as normas internas sobre IA ([Art. 12](../normas/capes-494.qmd#art12)), considerando **todos** os sistemas de IA, inclusive os embutidos em bases de dados, buscadores, tradutores, revisores de texto e sistemas de gestão acadêmica ([Art. 11](../normas/capes-494.qmd#art11)).
+- Garantir que teses e dissertações tragam a **declaração de uso** ([Art. 14](../normas/capes-494.qmd#art14)).
+
+### Avaliação da CAPES e dados oficiais
+
+[CAPES]{.norma-tag .capes}
+
+- As ações e os resultados devem ser **registrados no relatório da Avaliação de Permanência** ([Art. 13](../normas/capes-494.qmd#art13)).
+- Usar IA para preencher informações oficiais para a CAPES **não transfere a responsabilidade**, que "permanece integralmente com o coordenador de PPG ou com a instituição declarante" ([Art. 21](../normas/capes-494.qmd#art21)). Nada gerado com IA pode ser enviado "sem leitura integral e validação crítica" ([Arts. 22 e 28](../normas/capes-494.qmd#art22)).
+- **Termo de Responsabilidade:** coordenadores e **secretarias** de programa vão assinar um termo comprometendo-se a não usar IA externa à infraestrutura da CAPES no preenchimento de informações oficiais **quando houver dados pessoais ou restritos**. O termo fundamenta eventual responsabilização ([Art. 23](../normas/capes-494.qmd#art23)).
+
+### Detectores e conteúdo oculto
+
+[CAPES]{.norma-tag .capes} Se o programa usa detector de IA, ele serve só como **triagem**. Nenhum processo pode se apoiar apenas no relatório automatizado, e a caracterização de infração exige revisão humana e evidência concreta, com contraditório e ampla defesa ([Art. 17](../normas/capes-494.qmd#art17)). A instituição deve ter meios de identificar **conteúdo oculto** em documentos ([Arts. 15 e 16](../normas/capes-494.qmd#art15)).
+
+## O que fazer agora
+
+::: {.acoes}
+- [ ] **Decidir o formato da literacia em IA** (disciplina, módulo, curso curto) e incluí-lo no regimento ou no projeto pedagógico. [Até o prazo do Art. 42]{.prazo}
+- [ ] **Alterar o regimento** com as regras da defesa oral e com o procedimento para pedir e justificar tecnologia assistiva. [Até o prazo do Art. 42]{.prazo}
+- [ ] **Exigir a declaração de uso de IA** no depósito de teses e dissertações, com um modelo (sugestão: [o modelo deste guia](discente.qmd#modelo)).
+- [ ] **Orientar as bancas** sobre a arguição e sobre detectores (veja [Banca examinadora](banca.qmd)).
+- [ ] **Rever o fluxo de preenchimento dos dados enviados à CAPES**: quem usa IA, com que dados, e quem revisa tudo antes do envio.
+- [ ] **Preparar coordenação e secretaria** para o termo de responsabilidade, assim que a CAPES publicar o modelo.
+- [ ] **Começar o registro** das ações para o relatório da Avaliação de Permanência.
+- [ ] **Divulgar** este guia e a política da sua instituição (veja o [mapa institucional](../mapa.qmd)).
+:::
+
+::: {.callout-note appearance="simple"}
+## Sugestão de material para a literacia em IA
+Os [slides da palestra *IA na redação científica*](https://provetelab.org/ia-escrita-cientifica/) e as [leituras sugeridas](../leituras.qmd) cobrem boa parte dos temas 2, 3, 5 e 7 do Art. 7º e podem ser reaproveitados (CC BY 4.0).
+:::

@@ -1,0 +1,28 @@
+---
+title: "Leituras sugeridas"
+---
+
+## Para começar
+
+**Sampaio RC, Sabbatini M, Limongi R (2024).** *Diretrizes para o uso ético e responsável da Inteligência Artificial Generativa: um guia prático para pesquisadores.* Intercom, ABCP e Anpocs. [Página do e-book no Portcom/Intercom](https://portcom.intercom.org.br/ebooks/detalheEbook.php?id=57203).
+
+Um guia prático, em português e pensado para a realidade brasileira: explica como funciona a IA generativa e quais são os seus limites (vieses, privacidade, integridade acadêmica), propõe princípios para o seu uso na pesquisa, como a preservação da agência humana, e dá diretrizes por tipo de uso.
+
+## Para declarar o uso de IA
+
+**Drobniak SM et al. (2026).** *A systematic map of generative AI guidelines and reporting in ecology and evolutionary biology: towards the framework of AI disclosure for Improved Transparency (AIdIT).* Research Integrity and Peer Review. [doi:10.1186/s41073-026-00230-1](https://doi.org/10.1186/s41073-026-00230-1)
+
+O framework **AIdIT** organiza a declaração por estágio da pesquisa e tipo de uso, e pede que se diga como a saída foi verificada. É a base do [modelo de declaração para teses e dissertações](papeis/discente.qmd#modelo) deste guia.
+
+## A palestra que deu origem a este guia
+
+**Provete DB (2026).** *IA na redação científica: ética, regras editoriais e boas práticas de reporte.* Slides, CC BY 4.0. <https://provetelab.org/ia-escrita-cientifica/>
+
+Ética e autoria, as políticas das cinco maiores editoras e do COPE, a Portaria CNPq nº 2.664/2026, os limites dos LLMs e o framework AIdIT.
+
+## As normas
+
+- [Portaria CAPES nº 494/2026](normas/capes-494.qmd) (texto integral)
+- [Portaria CNPq nº 3.004/2026](normas/cnpq-3004.qmd) (texto integral)
+- [Portaria CNPq nº 2.664/2026](normas/cnpq-2664.qmd) (dispositivos sobre IA)
+- [Instrução Normativa CNPq nº 16/2026](https://www.gov.br/cnpq/pt-br/composicao/comissao-de-integridade/IN16_2026.pdf): tratamento de denúncias de infrações à Política de Integridade

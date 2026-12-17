@@ -1,0 +1,36 @@
+---
+title: "Portaria CAPES nº 494, de 10 de dezembro de 2026"
+subtitle: "Diretrizes e normas operacionais para o uso de IA na pós-graduação *stricto sensu*, nos processos de avaliação e nos programas e projetos fomentados pela CAPES"
+---
+
+| | |
+|---|---|
+| **Publicação** | DOU de 14/12/2026, Seção 1, nº 234 |
+| **Vigência** | Na data da publicação (Art. 43) |
+| **Prazo de adequação** | 180 dias para instituições e programas se adequarem ao Capítulo II (Art. 42) |
+| **Transição na defesa** | As regras da defesa oral (Cap. II, Seção II) não se aplicam a quem defender em até 180 dias da entrada em vigor (Art. 41) |
+| **Ainda por vir** | Modelo de declaração de uso, termo de responsabilidade e procedimentos de verificação, por normas complementares (Arts. 32, parágrafo único, e 39) |
+| **Texto oficial** | [PDF na página da CAPES](https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/portaria-ia-capes.pdf) · [MEC Normas](https://mecnormas.mec.gov.br/pesquisa/detalhar/16577) · [notícia da CAPES](https://www.gov.br/capes/pt-br/assuntos/noticias/capes-publica-portaria-com-diretrizes-para-o-uso-da-inteligencia-artificial-na-pos-graduacao-e-em-pesquisas) |
+
+## Em resumo
+
+A portaria **não proíbe** o uso de IA. Ela organiza esse uso em torno de quatro ideias, todas ditas no texto:
+
+1. **A responsabilidade é sempre humana.** Responsabilidade "integral e indelegável" de pesquisadores, avaliadores e servidores ([Art. 3º, I](#art3)), e nenhuma decisão de avaliação, fomento ou certificação de etapas da formação pode ser tomada só por IA ([Art. 3º, parágrafo único](#art3)).
+2. **A formação não pode ser terceirizada.** Os programas têm de oferecer atividades de literacia em IA ([Art. 7º](#art7)), a defesa oral é "insubstituível" e sem IA durante a arguição ([Arts. 8º e 9º](#art8)), e o uso de IA em teses e dissertações tem de ser **declarado no próprio trabalho** ([Art. 14](#art14)).
+3. **Confidencialidade.** Avaliadores, pareceristas e consultores não podem pôr documentos sob avaliação em sistemas de IA externos à CAPES ([Art. 18](#art18)), e o texto do parecer não pode ser elaborado com IA ([Art. 19](#art19)).
+4. **Detector não é prova.** Ferramentas de detecção de texto gerado por IA servem só para triagem; nenhum processo pode se basear apenas nelas ([Art. 17](#art17)).
+
+Ela também proíbe **conteúdo oculto** (texto invisível, instruções para manipular sistemas automatizados) em projetos, fichas, pareceres, teses e metadados ([Art. 15](#art15)), lista **usos permitidos** e **vedados** para proponentes e bolsistas ([Arts. 29 e 30](#art29)) e cria um campo obrigatório de "Declaração de Uso de Ferramentas de IA" nos formulários da CAPES ([Art. 32](#art32)).
+
+## Texto integral
+
+::: {.callout-note appearance="simple"}
+Transcrição do texto publicado no DOU, feita a partir do PDF disponibilizado pela CAPES. Os links "Art." levam direto a cada artigo. Em caso de divergência, vale a versão publicada no Diário Oficial.
+:::
+
+::: {.texto-integral}
+{{< include _capes-494-texto.md >}}
+
+ANTONIO GOMES DE SOUZA FILHO
+:::

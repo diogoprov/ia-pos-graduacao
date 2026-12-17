@@ -1,0 +1,114 @@
+---
+title: "Discente"
+subtitle: "Mestrado e doutorado: o que você pode fazer com IA, o que precisa declarar e como fica a defesa"
+---
+
+::: {.em-uma-frase}
+**Em uma frase:** você **pode** usar IA como apoio, mas tem de **declarar** o uso no próprio trabalho, **verificar** tudo o que ela produziu, **não** pode deixar que ela faça o núcleo intelectual da pesquisa e **não** pode usá-la durante a defesa.
+:::
+
+## O que as normas dizem
+
+### Declarar o uso na tese ou dissertação
+
+[CAPES]{.norma-tag .capes} O uso de IA em dissertações, teses e demais trabalhos acadêmicos "deverá ser declarado no próprio trabalho, com indicação dos sistemas utilizados e da finalidade do uso" ([Portaria CAPES nº 494, Art. 14](../normas/capes-494.qmd#art14)).
+
+[CNPq]{.norma-tag .cnpq} Se a sua pesquisa é apoiada pelo CNPq (bolsa, auxílio do orientador, projeto financiado), a declaração deve trazer **a ferramenta e sua versão**, **a fase da pesquisa** e **a finalidade específica**. Sem campo próprio no sistema de submissão, ela vai "em seção específica no próprio documento", e o texto cita expressamente **teses e dissertações** ([Portaria CNPq nº 3.004, Art. 4º, § 1º](../normas/cnpq-3004.qmd#art4)). A omissão injustificada é apurada pela Política de Integridade ([§ 2º](../normas/cnpq-3004.qmd#art4)).
+
+"Qualquer fase" quer dizer qualquer fase: concepção, coleta, análise de dados, **geração de código**, redação, revisão e submissão ([Art. 4º](../normas/cnpq-3004.qmd#art4)). Usou IA para depurar o script em R? Declare.
+
+### O que é permitido
+
+[CAPES]{.norma-tag .capes} A portaria lista exemplos de uso de **apoio** permitidos, sempre "sob supervisão humana" ([Art. 29](../normas/capes-494.qmd#art29)):
+
+- revisão ortográfica e gramatical, melhoria da redação e formatação;
+- tradução, "integralmente revisad[a] pelo autor principal";
+- planejamento inicial: cronogramas, mapas conceituais, esboços;
+- busca preliminar de referências, "cabendo ao pesquisador verificar a existência, a relevância e a precisão de cada citação";
+- sugestão de hipóteses, perguntas e planos de trabalho **a partir dos seus insumos**, "sem delegar à IA o esforço intelectual da concepção".
+
+### O que é vedado
+
+[CAPES]{.norma-tag .capes} É vedado usar IA de forma que "substitua, delegue ou oculte a participação intelectual substancial do autor" ([Art. 30](../normas/capes-494.qmd#art30)). Entre os exemplos:
+
+- redigir automaticamente hipóteses, metodologia inédita, fundamentação teórica ou justificativa **sem participação intelectual substancial** sua;
+- apresentar dados sintéticos ou simulações gerados por algoritmo **sem declarar e fundamentar** o método;
+- pôr a IA como autora ou coautora;
+- incluir **citações falsas, imprecisas** ou geradas por erro da ferramenta;
+- delegar à IA o núcleo do esforço intelectual do trabalho.
+
+"Participação intelectual substancial" tem definição na portaria: concepção, hipóteses, desenho metodológico, análise, interpretação e conclusões ([Art. 4º, VII](../normas/capes-494.qmd#art4)).
+
+[CAPES]{.norma-tag .capes} Também é vedado esconder no documento **texto invisível ou instruções** para manipular sistemas automatizados de avaliação, inclusive em metadados ([Art. 15](../normas/capes-494.qmd#art15)).
+
+### Você responde por tudo
+
+[CNPq]{.norma-tag .cnpq} O pesquisador é "integralmente responsáve[l]" por tudo o que foi produzido com IA, "incluindo afirmações factuais, citações, geração de dados, referências e análises", e a verificação "não pode ser delegada a ferramentas de IAG" ([Portaria CNPq nº 3.004, Art. 6º](../normas/cnpq-3004.qmd#art6)). A Portaria nº 2.664 já dizia o mesmo, inclusive "por eventuais plágios ou imprecisões geradas pela IAG" ([Art. 9º, I, d e f](../normas/cnpq-2664.qmd)).
+
+[CAPES]{.norma-tag .capes} Tudo o que for produzido com IA, como análises, referências, dados, imagens, códigos e traduções, "deverá ser verificado e validado pelo usuário" ([Art. 31](../normas/capes-494.qmd#art31)).
+
+### Dados e sigilo
+
+[CNPq]{.norma-tag .cnpq} Dados pessoais seguem a LGPD, e antes de usar IA generativa é preciso avaliar se dá para **anonimizar** ([Art. 5º](../normas/cnpq-3004.qmd#art5)). Cuidado com **planos gratuitos**, que podem usar o que você insere para treinar modelos ([Art. 6º, § 2º](../normas/cnpq-3004.qmd#art6)). E nunca insira conteúdo sigiloso ou de acesso restrito ([Art. 7º](../normas/cnpq-3004.qmd#art7)).
+
+### A defesa oral
+
+[CAPES]{.norma-tag .capes} A defesa é "etapa fundamental e insubstituível" ([Art. 8º](../normas/capes-494.qmd#art8)). Durante a apresentação e a arguição, "será vedado ao pós-graduando utilizar sistemas de IA para formular, sugerir ou complementar respostas e argumentos", seja a defesa presencial ou híbrida. A exceção são os **recursos de acessibilidade e tecnologia assistiva** para pessoas com deficiência, quando necessários e justificados conforme as normas do programa ([Art. 9º, § 2º](../normas/capes-494.qmd#art9)).
+
+**Transição:** essas regras da defesa **não se aplicam** a quem defender em até **180 dias** da entrada em vigor da portaria, isto é, até meados de junho de 2027 ([Art. 41](../normas/capes-494.qmd#art41)). Confirme a data exata com a sua coordenação.
+
+### Seus direitos
+
+[CAPES]{.norma-tag .capes}
+
+- **Formação em IA.** O programa deve oferecer a você um conjunto mínimo de atividades de **literacia em IA**: funcionamento e limites dos sistemas, vieses, integridade e autoria, proteção de dados, checagem de fontes, implicações éticas e as normas aplicáveis ([Art. 7º](../normas/capes-494.qmd#art7)).
+- **Detector não é prova.** Detectores de texto gerado por IA servem "exclusivamente como instrumentos de triagem e alerta inicial". Nenhum processo pode se basear só em relatório automatizado, a infração exige **revisão humana e evidência concreta** (plágio, falsificação, referências inexistentes), e você tem direito a contraditório e ampla defesa ([Art. 17](../normas/capes-494.qmd#art17)).
+- **Decisão humana.** É vedado decidir exclusivamente por IA a certificação de etapas da sua formação ([Art. 3º, parágrafo único](../normas/capes-494.qmd#art3)).
+
+## O que fazer agora
+
+::: {.acoes}
+- [ ] **Leia as normas do seu programa** sobre IA. Elas têm de ser adequadas à portaria da CAPES em até 180 dias ([Art. 42](../normas/capes-494.qmd#art42)).
+- [ ] **Comece um registro de uso agora**, não na véspera do depósito: ferramenta, versão, mês, capítulo ou etapa, finalidade e como você verificou a saída.
+- [ ] **Converse com quem orienta você** sobre o que vai ser declarado e onde.
+- [ ] **Confira cada referência** que passou por uma ferramenta de IA: existe? diz o que você afirma que diz?
+- [ ] **Não cole dados sensíveis, inéditos ou de terceiros** em ferramentas públicas ou gratuitas.
+- [ ] **Inclua a declaração** na tese ou dissertação, usando o modelo abaixo.
+- [ ] **Prepare-se para defender sem apoio de IA:** você precisa dominar o problema, o método, os resultados e as suas escolhas ([Art. 9º, § 3º](../normas/capes-494.qmd#art9)).
+- [ ] Se tem bolsa CAPES ou CNPq, **declare também nos relatórios**: os formulários da CAPES terão um campo obrigatório para isso ([Art. 32](../normas/capes-494.qmd#art32)), e nos relatórios a IA só pode organizar, formatar, revisar a linguagem e traduzir ([Art. 33](../normas/capes-494.qmd#art33)).
+:::
+
+## Modelo de declaração para tese e dissertação {#modelo}
+
+A CAPES ainda vai publicar o seu modelo oficial de declaração ([Art. 39](../normas/capes-494.qmd#art39)). Até lá, o modelo abaixo atende ao mesmo tempo o [Art. 14 da Portaria CAPES nº 494](../normas/capes-494.qmd#art14) (sistemas e finalidade) e o [Art. 4º da Portaria CNPq nº 3.004](../normas/cnpq-3004.qmd#art4) (ferramenta, versão, fase e finalidade). Ele segue a lógica do framework **AIdIT** (*AI disclosure for Improved Transparency*; [Drobniak et al. 2026](https://doi.org/10.1186/s41073-026-00230-1)) e foi apresentado na palestra [*IA na redação científica*](https://provetelab.org/ia-escrita-cientifica/).
+
+Sugestão de lugar: uma seção própria logo após os agradecimentos, ou no fim do capítulo de métodos gerais.
+
+::: {.modelo-declaracao}
+**Declaração de uso de inteligência artificial**
+
+Na preparação desta [dissertação/tese] foram utilizadas as seguintes ferramentas de inteligência artificial: *[ferramenta, versão, período de uso]*.
+
+**Etapas e finalidade:** *[por exemplo: Redação, refino de linguagem e correção gramatical nos Capítulos 2 e 3; Análise de dados, geração e depuração de código em R para as Figs. 2.1–2.4; Curadoria de dados, padronização de nomes taxonômicos]*.
+
+**Etapas sem uso de IA:** *[por exemplo: concepção do problema, desenho amostral, coleta de campo, interpretação dos resultados e conclusões]*.
+
+**Verificação e supervisão:** todas as saídas foram conferidas por *[iniciais do discente]* contra *[dados brutos, fontes primárias, execução do código]* e revisadas por *[iniciais de quem orienta]*. A responsabilidade pelo conteúdo é integralmente do(a) autor(a).
+
+Nenhum manuscrito, projeto ou dado não publicado de terceiros foi inserido em ferramentas de inteligência artificial. Esta declaração atende ao Art. 14 da Portaria CAPES nº 494/2026 e ao Art. 4º da Portaria CNPq nº 3.004/2026.
+:::
+
+Repare no que faz o modelo funcionar: ele declara **onde não houve uso** tanto quanto onde houve. É isso que dá à banca algo para avaliar.
+
+**Não usou IA?** Diga isso explicitamente. O AIdIT recomenda uma **declaração negativa** ("Nenhuma ferramenta de IA generativa foi utilizada na preparação deste trabalho"), que vale mais que o silêncio.
+
+::: {.callout-tip appearance="simple"}
+## Por que o AIdIT
+O framework de Drobniak et al. (2026) organiza a declaração por **estágio** da pesquisa e **tipo** de uso, e pede que você diga **como a saída foi checada**. Os próprios autores dizem que "the framework's structure makes it particularly suitable for higher education contexts, including bachelor's and master's theses, doctoral dissertations, coursework, and project-based learning". Veja o bloco 6 dos [slides da palestra](https://provetelab.org/ia-escrita-cientifica/) e as [leituras sugeridas](../leituras.qmd).
+
+Drobniak SM et al. (2026). *A systematic map of generative AI guidelines and reporting in ecology and evolutionary biology: towards the framework of AI disclosure for Improved Transparency (AIdIT)*. Research Integrity and Peer Review. [doi:10.1186/s41073-026-00230-1](https://doi.org/10.1186/s41073-026-00230-1)
+:::
+
+## E quando for publicar?
+
+As portarias não substituem a política do periódico. Veja [o que as editoras exigem](../editoras.qmd).

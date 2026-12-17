@@ -1,0 +1,76 @@
+---
+title: "IA na pós-graduação: o que muda para você"
+subtitle: "As portarias da CAPES e do CNPq sobre inteligência artificial, traduzidas em ações para cada papel"
+toc: false
+page-layout: full
+title-block-banner: false
+---
+
+::: {.papel-pergunta}
+Qual é o seu papel?
+:::
+
+::: {.papel-sub}
+Escolha um papel para ver o resumo das normas que valem para você e o que fazer agora.
+:::
+
+```{=html}
+<nav class="papeis" aria-label="Escolha o seu papel">
+  <a class="papel" href="papeis/discente.html">
+    <span class="papel-icone" aria-hidden="true">🎓</span>
+    <span class="papel-nome">Discente</span>
+    <span class="papel-desc">Mestrado e doutorado: o que pode, o que declarar na tese e como é a defesa.</span>
+  </a>
+  <a class="papel" href="papeis/docente.html">
+    <span class="papel-icone" aria-hidden="true">🧑‍🏫</span>
+    <span class="papel-nome">Docente e orientador</span>
+    <span class="papel-desc">Orientar, avaliar disciplinas e pesquisar com IA sem atropelar as regras.</span>
+  </a>
+  <a class="papel" href="papeis/coordenacao.html">
+    <span class="papel-icone" aria-hidden="true">🗂️</span>
+    <span class="papel-nome">Coordenação de PPG</span>
+    <span class="papel-desc">Literacia obrigatória, regimento, termo de responsabilidade e prazos.</span>
+  </a>
+  <a class="papel" href="papeis/gestao.html">
+    <span class="papel-icone" aria-hidden="true">🏛️</span>
+    <span class="papel-nome">Gestão</span>
+    <span class="papel-desc">Reitoria, pró-reitorias e direção de institutos: política, formação e acompanhamento.</span>
+  </a>
+  <a class="papel" href="papeis/banca.html">
+    <span class="papel-icone" aria-hidden="true">⚖️</span>
+    <span class="papel-nome">Banca examinadora</span>
+    <span class="papel-desc">Defesa oral sem IA, arguição que verifica domínio e o que fazer com detectores.</span>
+  </a>
+  <a class="papel" href="papeis/parecerista.html">
+    <span class="papel-icone" aria-hidden="true">📝</span>
+    <span class="papel-nome">Parecerista de projetos</span>
+    <span class="papel-desc">CNPq e CAPES: o que não pode entrar em ferramenta de IA e quem responde.</span>
+  </a>
+</nav>
+```
+
+## As normas por trás deste guia
+
+```{=html}
+<div class="faixa-normas">
+  <a href="normas/capes-494.html">
+    <strong>Portaria CAPES nº 494/2026</strong>
+    <span>10/12/2026 · DOU 14/12/2026 · IA na pós-graduação <em>stricto sensu</em>, na avaliação e no fomento</span>
+  </a>
+  <a href="normas/cnpq-3004.html">
+    <strong>Portaria CNPq nº 3.004/2026</strong>
+    <span>16/11/2026 · DOU 18/11/2026 · IA generativa e preditiva na pesquisa apoiada pelo CNPq</span>
+  </a>
+  <a href="normas/cnpq-2664.html">
+    <strong>Portaria CNPq nº 2.664/2026</strong>
+    <span>06/03/2026 · DOU 11/03/2026 · Política de Integridade na Atividade Científica</span>
+  </a>
+</div>
+```
+
+Quer comparar as três lado a lado? Veja [a visão geral das normas](normas/index.qmd). Quer saber o que **as editoras** exigem quando você publica? Veja [Editoras](editoras.qmd) e os [slides da palestra *IA na redação científica*](https://provetelab.org/ia-escrita-cientifica/). Quer saber se a **sua instituição** já tem política própria? Veja o [mapa institucional](mapa.qmd).
+
+::: {.callout-note appearance="simple"}
+## Como ler este guia
+Cada página de papel traz **o que as normas dizem**, sempre com o artigo citado e um link para o texto integral, e **o que fazer agora**, em forma de lista. Onde a ação é uma recomendação nossa e não uma exigência da norma, isso está dito. Na dúvida, vale o texto publicado no Diário Oficial da União.
+:::

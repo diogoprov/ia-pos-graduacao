@@ -1,0 +1,37 @@
+---
+title: "Sobre este guia"
+---
+
+## O que é
+
+Um guia para quem vive a pós-graduação brasileira (discentes, docentes, coordenações, gestão, bancas e pareceristas) sobre o que mudou com as normas da CAPES e do CNPq sobre inteligência artificial publicadas em 2026. Ele complementa a palestra [*IA na redação científica: ética, regras editoriais e boas práticas de reporte*](https://provetelab.org/ia-escrita-cientifica/).
+
+**Este guia não é parecer jurídico nem posição oficial da CAPES, do CNPq ou da UFMS.** Ele resume e organiza textos oficiais. Onde há interpretação ou recomendação nossa, isso está dito no texto.
+
+## Como foi feito
+
+- **Normas:** o texto da [Portaria CAPES nº 494/2026](normas/capes-494.qmd) foi transcrito do PDF do DOU disponibilizado pela CAPES; o da [Portaria CNPq nº 3.004/2026](normas/cnpq-3004.qmd), da cópia do DOU indicada na página. Os dispositivos da [Portaria CNPq nº 2.664/2026](normas/cnpq-2664.qmd) foram conferidos para a palestra. Toda citação entre aspas é literal.
+- **Mapa:** cada documento institucional foi aberto e conferido antes de entrar. Veja [os critérios](mapa.qmd).
+- **Última verificação:** 17 de dezembro de 2026.
+
+## Erros, sugestões e instituições faltando
+
+Abra uma *issue* no [repositório do guia](https://github.com/diogoprov/ia-pos-graduacao/issues).
+
+## Declaração de uso de inteligência artificial
+
+::: {.modelo-declaracao}
+Este guia foi preparado com apoio de **Claude (Anthropic), dezembro de 2026**, nas etapas de **curadoria de dados** (localização e extração dos textos das portarias e dos documentos institucionais a partir das fontes oficiais), **redação** (estruturação das páginas e redação dos resumos por papel a partir do texto das normas) e **programação** (código em R e Quarto do site e do mapa).
+
+**Verificação e supervisão:** as citações literais foram conferidas contra os documentos-fonte; cada link do mapa foi aberto e o documento conferido. O autor revisou e editou o conteúdo e assume integral responsabilidade por ele.
+
+Nenhum manuscrito, projeto ou dado não publicado de terceiros foi inserido em ferramentas de IA generativa.
+:::
+
+*Declaração no formato AIdIT ([Drobniak et al. 2026](https://doi.org/10.1186/s41073-026-00230-1)).*
+
+## Licença
+
+Texto e código sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Os textos das portarias são atos oficiais e não são protegidos por direito autoral (Lei nº 9.610/1998, art. 8º, IV). Dados geográficos: [geobr](https://ipeagit.github.io/geobr/) (IPEA/IBGE).
+
+**Como citar:** Provete DB (2026). *IA na pós-graduação: o que muda para você.* <https://provetelab.org/ia-pos-graduacao/>

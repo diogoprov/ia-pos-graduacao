@@ -1,0 +1,51 @@
+---
+title: "Docente e orientador"
+subtitle: "Orientar, avaliar e pesquisar com IA dentro das regras"
+---
+
+::: {.em-uma-frase}
+**Em uma frase:** como **pesquisador**, você declara e responde por todo uso de IA, como o seu orientando. Como **orientador e professor**, você ajuda a garantir que a IA complemente a formação, e não a substitua, e não pode avaliar ninguém com base só em IA ou em detector.
+:::
+
+## O que as normas dizem
+
+### Como orientador e professor
+
+[CAPES]{.norma-tag .capes} O objetivo declarado da portaria é que a IA **complemente** o desenvolvimento das capacidades intelectuais do pós-graduando, "e não as substitua" ([Art. 5º](../normas/capes-494.qmd#art5)). As instituições devem acompanhar os efeitos da IA, inclusive sobre as **práticas de orientação e os critérios de avaliação** dos programas e sobre as **práticas dos docentes** no ensino, na pesquisa, na orientação e na avaliação ([Art. 6º, II e III](../normas/capes-494.qmd#art6)).
+
+[CAPES]{.norma-tag .capes} O orientando é obrigado a **declarar** o uso de IA no próprio trabalho ([Art. 14](../normas/capes-494.qmd#art14)). Quem orienta é quem está em melhor posição para ajudar a fazer isso direito, e o [modelo de declaração](discente.qmd#modelo) prevê que você assine embaixo da verificação.
+
+[CAPES]{.norma-tag .capes} **Avaliar com IA tem limites.** É vedado tomar exclusivamente por IA decisões de avaliação acadêmica e de certificação de etapas da formação ([Art. 3º, parágrafo único](../normas/capes-494.qmd#art3)). Corrigir prova, trabalho ou qualificação só com IA não cabe.
+
+[CAPES]{.norma-tag .capes} **Detector não é prova.** Ferramentas que apontam "texto gerado por IA" servem "exclusivamente como instrumentos de triagem e alerta inicial". Uma acusação precisa de revisão humana e de **evidência concreta**, como plágio, falsificação de dados ou referências inexistentes, e o aluno tem direito a contraditório e ampla defesa ([Art. 17](../normas/capes-494.qmd#art17)).
+
+[CAPES]{.norma-tag .capes} **Formação para você também.** As instituições devem promover formação continuada em literacia em IA para docentes e pesquisadores ([Art. 7º, § 2º](../normas/capes-494.qmd#art7)).
+
+### Como pesquisador
+
+[CNPq]{.norma-tag .cnpq} Declare todo uso de IA generativa, com ferramenta e versão, fase e finalidade, em projetos, relatórios e artigos ([Portaria CNPq nº 3.004, Art. 4º](../normas/cnpq-3004.qmd#art4)). IA **preditiva** também se declara quando o projeto envolve treinamento de modelos ([Art. 9º](../normas/cnpq-3004.qmd#art9)).
+
+[CNPq]{.norma-tag .cnpq} A responsabilidade é integral, a verificação não se delega à IA ([Art. 6º](../normas/cnpq-3004.qmd#art6)), e não se insere conteúdo sigiloso em ferramentas de IA generativa ([Art. 7º](../normas/cnpq-3004.qmd#art7)).
+
+[CAPES]{.norma-tag .capes} Em propostas e relatórios à CAPES, os usos permitidos e vedados são os dos [Arts. 29 e 30](../normas/capes-494.qmd#art29), e os formulários terão campo obrigatório de declaração ([Art. 32](../normas/capes-494.qmd#art32)). Em **relatórios e prestações de contas**, a IA fica restrita a organizar, formatar, revisar a linguagem e traduzir o que você produziu ([Art. 33](../normas/capes-494.qmd#art33)).
+
+### Na banca e no parecer
+
+Quando você participa de uma banca ou emite um parecer, valem regras próprias: veja [Banca examinadora](banca.qmd) e [Parecerista de projetos](parecerista.qmd).
+
+## O que fazer agora
+
+::: {.acoes}
+- [ ] **Combine com cada orientando**, por escrito, o que pode e o que não pode, e como o uso será registrado e declarado.
+- [ ] **Peça o registro de uso de IA** junto com os rascunhos dos capítulos, e não só no fim.
+- [ ] **Revise a declaração** antes do depósito e assine a parte de verificação.
+- [ ] **Ajuste as suas disciplinas:** deixe claro, no plano de ensino, o que se pode fazer com IA em cada atividade, e não use detector como prova.
+- [ ] **Prepare os orientandos para a defesa sem IA** ([Art. 9º](../normas/capes-494.qmd#art9)): a arguição vai testar domínio do problema, do método, dos resultados e das escolhas.
+- [ ] **Declare o seu próprio uso** em projetos, relatórios, artigos e também em slides e pôsteres ("exposições eletrônicas", na [Portaria CNPq nº 2.664](../normas/cnpq-2664.qmd)).
+- [ ] **Nunca suba manuscrito, projeto ou dado de terceiros** em ferramenta de IA externa.
+:::
+
+::: {.callout-tip appearance="simple"}
+## Para quem orienta
+Exigir a declaração converte "não use IA", que ninguém consegue fiscalizar, em "use e documente", que dá para verificar e ensinar. E ela protege o aluno numa arguição. As [leituras sugeridas](../leituras.qmd) trazem dois bons pontos de partida.
+:::

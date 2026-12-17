@@ -1,0 +1,134 @@
+/*-- scss:defaults --*/
+
+// Paleta do site provetelab.org (a mesma dos slides da palestra)
+$bsl-accent:      #1c6e8c;
+$bsl-accent-dark: #144f64;
+$bsl-bg-page:     #faf7f0;
+$bsl-bg-soft:     #f3eee3;
+$bsl-border:      #e3dccd;
+$bsl-ink:         #2d3748;
+$bsl-muted:       #59616b;
+
+$body-bg:      $bsl-bg-page;
+$body-color:   $bsl-ink;
+$primary:      $bsl-accent;
+$link-color:   $bsl-accent;
+$navbar-bg:    $bsl-accent-dark;
+$navbar-fg:    #ffffff;
+$footer-bg:    $bsl-bg-soft;
+$headings-color: $bsl-accent-dark;
+$headings-font-weight: 600;
+
+$font-family-sans-serif: -apple-system, BlinkMacSystemFont, "Segoe UI",
+  "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif;
+
+/*-- scss:rules --*/
+
+h1, h2, h3 { letter-spacing: -0.01em; }
+h2 { border-bottom: 1px solid $bsl-border; padding-bottom: .25rem; }
+
+// ---- Página inicial: escolha do papel ------------------------------------
+.papel-pergunta {
+  text-align: center;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  color: $bsl-accent-dark;
+  font-weight: 650;
+  margin: 1.5rem 0 .25rem;
+}
+.papel-sub { text-align: center; color: $bsl-muted; margin-bottom: 2rem; }
+
+.papeis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+a.papel {
+  display: flex; flex-direction: column; gap: .35rem;
+  background: #fff;
+  border: 1px solid $bsl-border;
+  border-left: 5px solid $bsl-accent;
+  border-radius: 10px;
+  padding: 1.1rem 1.2rem;
+  color: $bsl-ink;
+  text-decoration: none;
+  transition: transform .12s ease, box-shadow .12s ease, border-color .12s;
+  &:hover, &:focus-visible {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(20, 79, 100, .15);
+    border-left-color: $bsl-accent-dark;
+  }
+  .papel-icone { font-size: 1.8rem; line-height: 1; }
+  .papel-nome  { font-size: 1.2rem; font-weight: 650; color: $bsl-accent-dark; }
+  .papel-desc  { font-size: .92rem; color: $bsl-muted; }
+}
+
+.faixa-normas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: .8rem;
+  margin: 1rem 0 2rem;
+  a {
+    display: block; background: $bsl-bg-soft; border-radius: 8px;
+    padding: .8rem 1rem; text-decoration: none; color: $bsl-ink;
+    border: 1px solid $bsl-border;
+    strong { color: $bsl-accent-dark; display: block; }
+    span { font-size: .9rem; color: $bsl-muted; }
+    &:hover { border-color: $bsl-accent; }
+  }
+}
+
+// ---- Páginas de papel ----------------------------------------------------
+.em-uma-frase {
+  background: $bsl-bg-soft;
+  border-left: 5px solid $bsl-accent;
+  border-radius: 6px;
+  padding: 1rem 1.2rem;
+  font-size: 1.12rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.norma-tag {
+  display: inline-block;
+  font-size: .78rem; font-weight: 600;
+  padding: .1rem .5rem; border-radius: 999px;
+  margin-right: .3rem; vertical-align: middle;
+  &.capes { background: #e3f0f5; color: $bsl-accent-dark; }
+  &.cnpq  { background: #f3ead8; color: #6b4b12; }
+}
+
+// Checklist de ações
+ul.task-list li, .acoes li { margin-bottom: .4rem; }
+
+.prazo {
+  font-size: .85rem; font-weight: 600; color: #8a4b08;
+  background: #fff3df; border-radius: 4px; padding: 0 .35rem;
+}
+
+// Texto literal das normas
+blockquote.literal, .literal {
+  border-left: 4px solid $bsl-border;
+  color: #3b4352;
+  font-size: .98rem;
+}
+
+.modelo-declaracao {
+  background: #fff;
+  border: 1px dashed $bsl-accent;
+  border-radius: 8px;
+  padding: 1rem 1.3rem;
+  margin: 1rem 0;
+}
+
+// ---- Texto integral ------------------------------------------------------
+.texto-integral {
+  h2 { font-size: 1.15rem; margin-top: 2.2rem; }
+  h3 { font-size: 1.02rem; color: $bsl-muted; margin-top: 1.4rem; }
+  p  { margin-bottom: .55rem; }
+  span[id^="art"] { scroll-margin-top: 80px; }
+}
+:target + strong, span[id^="art"]:target { background: #fff3c4; }
+
+// ---- Mapa ----------------------------------------------------------------
+.leaflet-container { border-radius: 10px; border: 1px solid $bsl-border; }
+.leaflet-tooltip { font-size: .85rem; }

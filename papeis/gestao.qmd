@@ -1,0 +1,58 @@
+---
+title: "Gestão"
+subtitle: "Reitoria, pró-reitorias e direção de institutos, faculdades e escolas"
+---
+
+::: {.em-uma-frase}
+**Em uma frase:** a Portaria CAPES nº 494 dá à **instituição** obrigações próprias: **acompanhar os efeitos** da IA na formação, **formar os docentes**, **rever as normas** periodicamente, manter meios de detectar **conteúdo oculto** e garantir que **detector não vire prova**. Tudo isso dentro da autonomia universitária e da LGPD.
+:::
+
+## O que as normas dizem
+
+### Acompanhamento institucional
+
+[CAPES]{.norma-tag .capes} As instituições com pós-graduação *stricto sensu* devem "buscar a adoção de medidas para assegurar que o uso de sistemas de IA complemente o desenvolvimento das capacidades intelectuais próprias do pós-graduando, e não as substituam" ([Art. 5º](../normas/capes-494.qmd#art5)), e adotar **mecanismos de acompanhamento** dos efeitos da IA, observando no mínimo ([Art. 6º](../normas/capes-494.qmd#art6)):
+
+1. as habilidades dos pós-graduandos, "notadamente as de leitura crítica, escrita, raciocínio, formulação de hipóteses e argumentação";
+2. as práticas dos programas: currículos, métodos de ensino, orientação e critérios de avaliação;
+3. as práticas de pesquisadores, docentes e servidores no ensino, na pesquisa, na orientação, na avaliação, na extensão e na gestão.
+
+O acompanhamento deve incluir a IA **embutida** em plataformas, bases de dados, buscadores, ferramentas de análise, tradutores, revisores de texto e sistemas de gestão acadêmica ([Art. 11, parágrafo único](../normas/capes-494.qmd#art11)).
+
+### Formação e normas
+
+[CAPES]{.norma-tag .capes}
+
+- Promover **formação continuada em literacia em IA** para docentes e pesquisadores ([Art. 7º, § 2º](../normas/capes-494.qmd#art7)).
+- **Revisar periodicamente** as normas internas sobre IA, junto com os programas ([Art. 12](../normas/capes-494.qmd#art12)).
+- O prazo de **180 dias** para se adequar ao Capítulo II vale para **instituições e programas** ([Art. 42](../normas/capes-494.qmd#art42)).
+
+### Integridade dos processos
+
+[CAPES]{.norma-tag .capes}
+
+- Empregar mecanismos para identificar **conteúdo oculto**, como texto invisível ou instruções para manipular sistemas automatizados ([Art. 16](../normas/capes-494.qmd#art16), com a vedação no [Art. 15](../normas/capes-494.qmd#art15)).
+- **Detectores de IA** só como triagem. Processo administrativo não pode se fundar apenas neles, a infração exige revisão humana e evidência documental, e o contraditório e a ampla defesa são assegurados ([Art. 17](../normas/capes-494.qmd#art17)).
+- Nenhuma decisão de avaliação acadêmica ou administrativa, de concessão de fomento ou de certificação de etapas da formação pode ser tomada **exclusivamente** por IA ([Art. 3º, parágrafo único](../normas/capes-494.qmd#art3)).
+- Toda a aplicação observa a **LGPD** e as orientações da ANPD ([Art. 2º, parágrafo único](../normas/capes-494.qmd#art2)).
+
+### Dados, contratos e ferramentas
+
+[CNPq]{.norma-tag .cnpq} A Portaria CNPq nº 3.004 manda avaliar **anonimização** antes de usar IA generativa com dados pessoais, inclusive em ferramentas executadas **localmente ou *on premise*** ([Art. 5º](../normas/cnpq-3004.qmd#art5)), e alerta que **planos gratuitos** podem usar os dados inseridos para treinar modelos ([Art. 6º, § 2º](../normas/cnpq-3004.qmd#art6)). Isso fala diretamente com a decisão institucional de **contratar** ou oferecer ferramentas com garantias de confidencialidade, um papel que a CAPES chama, para si, de "ambiente controlado" ([Art. 4º, V](../normas/capes-494.qmd#art4)).
+
+## O que fazer agora
+
+::: {.acoes}
+- [ ] **Ter, ou atualizar, uma política institucional de IA** que já incorpore as duas portarias. Veja no [mapa](../mapa.qmd) como outras instituições fizeram.
+- [ ] **Definir quem acompanha** os efeitos da IA (comissão, pró-reitoria, observatório) e com quais indicadores, cobrindo os três eixos do Art. 6º.
+- [ ] **Oferecer formação continuada** em literacia em IA para docentes, e apoiar os PPGs na oferta obrigatória aos pós-graduandos.
+- [ ] **Orientar as unidades** sobre detectores: triagem, nunca prova.
+- [ ] **Incluir a verificação de conteúdo oculto** nos fluxos de depósito e de submissão.
+- [ ] **Avaliar ferramentas institucionais** com garantias contratuais de confidencialidade e LGPD, em vez de deixar cada pessoa recorrer a planos gratuitos.
+- [ ] **Coordenar o prazo de 180 dias** com os programas, para que regimentos e projetos pedagógicos sejam alterados a tempo.
+:::
+
+::: {.callout-note appearance="simple"}
+## Direção de institutos e faculdades
+Muitas das medidas acima acontecem, na prática, na unidade: é lá que estão os colegiados de curso, as secretarias que alimentam os dados para a CAPES e as bancas. Algumas unidades já publicaram normas próprias, como a ENSP/Fiocruz e a Faculdade de Direito da USP (veja o [mapa](../mapa.qmd)).
+:::

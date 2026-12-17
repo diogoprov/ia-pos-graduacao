@@ -1,0 +1,32 @@
+---
+title: "As normas, lado a lado"
+subtitle: "O que cada portaria exige, de quem, e onde as três se sobrepõem"
+---
+
+Em 2026 saíram três normas federais que mudam o uso de inteligência artificial na pesquisa e na pós-graduação. Elas **se somam**: um doutorando com bolsa CNPq que defende num programa avaliado pela CAPES está sob as três ao mesmo tempo.
+
+| | [CNPq nº 2.664/2026](cnpq-2664.qmd) | [CNPq nº 3.004/2026](cnpq-3004.qmd) | [CAPES nº 494/2026](capes-494.qmd) |
+|---|---|---|---|
+| **O que é** | Política de Integridade na Atividade Científica | Diretrizes para IA generativa e preditiva na pesquisa | Diretrizes para IA na pós-graduação, na avaliação e no fomento |
+| **Vigência** | 7 dias úteis após 11/03/2026 | 18/11/2026 | 14/12/2026 (+180 dias para os programas) |
+| **Quem** | Proponentes, bolsistas, usuários do Lattes, servidores, comitês e consultores *ad hoc* | Os mesmos da 2.664, "no que couber" | Instituições, PPGs, pós-graduandos, pesquisadores, avaliadores, consultores, coordenadores, proponentes e bolsistas CAPES |
+| **Declarar o uso de IA** | Ferramenta e finalidade, em qualquer fase (Art. 9º, I, c) | Ferramenta **e versão**, **fase** e finalidade; seção própria no documento, inclusive em teses (Art. 4º) | Sistemas e finalidade, **no próprio trabalho** (teses e dissertações, Art. 14); campo obrigatório nos formulários CAPES (Art. 32) |
+| **Responsabilidade** | Integral dos autores, inclusive por plágio e imprecisão da IA (alíneas d, f) | Integral; verificação não pode ser delegada à IA (Art. 6º) | Integral e indelegável (Art. 3º, I); verificar tudo o que a IA produziu (Art. 31) |
+| **Pareceristas** | Proibido pôr projeto de terceiro em IA generativa para elaborar parecer (alínea e) | Proibido submeter qualquer documento de terceiro a IA generativa, **inclusive para checar plágio**; avaliação humana insubstituível (Art. 8º) | Proibido inserir documentos sob avaliação em IA externa à CAPES (Art. 18); proibido usar IA para elaborar o texto do parecer (Art. 19) |
+| **Sigilo e dados** | — | Proibido inserir conteúdo sigiloso; LGPD e anonimização (Arts. 5º e 7º) | LGPD e ANPD (Art. 2º, parágrafo único); termo de responsabilidade para coordenadores (Art. 23) |
+| **Formação** | — | — | Literacia em IA obrigatória nos PPGs (Art. 7º); formação continuada de docentes (Art. 7º, § 2º) |
+| **Defesa oral** | — | — | Insubstituível, sem IA durante apresentação e arguição (Arts. 8º e 9º) |
+| **Detectores de IA** | — | — | Só triagem; nada de processo baseado só em detector (Art. 17) |
+| **Conteúdo oculto** | — | — | Proibido inserir texto ou instruções ocultas para manipular sistemas (Art. 15) |
+| **Sanções** | Advertência a suspensão do Lattes e devolução de recursos (Arts. 33 e 34) | Omissão vai à apuração da 2.664; parecerista responde ao CA/CJ e à CIAC (Arts. 4º e 8º) | As de editais, termos de outorga e regimentos: cancelamento de bolsa, devolução de recursos, suspensão de programas CAPES (Art. 38) |
+
+## Onde elas mais se diferenciam
+
+- **Quanto detalhe declarar.** A CNPq nº 3.004 é a mais exigente: pede a **versão** da ferramenta e a **fase** da pesquisa. Quem declara no padrão do CNPq cumpre também a CAPES e, em geral, as editoras.
+- **Quanto o parecerista pode usar.** A CAPES proíbe expressamente usar IA para **redigir** o parecer (Art. 19). O CNPq proíbe pôr documentos de terceiros em IA generativa e diz que a avaliação humana não é substituível, mas não traz uma proibição geral de qualquer uso de IA pelo parecerista.
+- **Para onde a regra olha.** As do CNPq falam de **pesquisa e fomento**. A da CAPES é a primeira a falar de **formação**: literacia, defesa oral e acompanhamento dos efeitos da IA sobre as habilidades dos pós-graduandos (Art. 6º).
+
+::: {.callout-tip appearance="simple"}
+## E as editoras?
+As normas da CAPES e do CNPq não substituem as políticas dos periódicos. Veja [o que as editoras exigem](../editoras.qmd) e como conciliar tudo.
+:::

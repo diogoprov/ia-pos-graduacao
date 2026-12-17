@@ -1,0 +1,36 @@
+---
+title: "Acessos"
+subtitle: "Quantas pessoas estão usando este guia"
+toc: false
+---
+
+```{=html}
+<div class="faixa-normas" id="contadores">
+  <a href="https://ia-pos-graduacao.goatcounter.com" aria-label="Visitas na última semana">
+    <strong id="vc-semana">…</strong><span>visitas nos últimos 7 dias</span>
+  </a>
+  <a href="https://ia-pos-graduacao.goatcounter.com" aria-label="Visitas no último mês">
+    <strong id="vc-mes">…</strong><span>visitas nos últimos 30 dias</span>
+  </a>
+  <a href="https://ia-pos-graduacao.goatcounter.com" aria-label="Visitas desde o lançamento">
+    <strong id="vc-total">…</strong><span>visitas desde o lançamento</span>
+  </a>
+</div>
+<script>
+(function () {
+  var base = 'https://ia-pos-graduacao.goatcounter.com/counter/TOTAL.json';
+  [['vc-semana', '?start=week'], ['vc-mes', '?start=month'], ['vc-total', '']].forEach(function (p) {
+    fetch(base + p[1]).then(function (r) { return r.ok ? r.json() : Promise.reject(); })
+      .then(function (d) { document.getElementById(p[0]).textContent = d.count; })
+      .catch(function () { document.getElementById(p[0]).textContent = '—'; });
+  });
+})();
+</script>
+```
+
+Os números são atualizados com até quatro horas de atraso. O **[painel público completo](https://ia-pos-graduacao.goatcounter.com)** mostra o gráfico de visitas ao longo do tempo, as páginas mais lidas, de onde vêm os acessos e a lista por país.
+
+::: {.callout-note appearance="simple"}
+## Privacidade
+A contagem é feita com o [GoatCounter](https://www.goatcounter.com), um serviço de análise de acesso de [código aberto](https://github.com/arp242/goatcounter) que se propõe a não rastrear dados pessoais. Se o seu bloqueador de anúncios impedir a contagem, o site funciona normalmente.
+:::

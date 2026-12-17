@@ -1,0 +1,53 @@
+---
+title: "Banca examinadora"
+subtitle: "Defesa oral, arguição e o que fazer (e não fazer) com detectores de IA"
+---
+
+::: {.em-uma-frase}
+**Em uma frase:** a defesa oral passou a ser, por norma, o momento de verificar que o trabalho é **do candidato**. A banca conduz uma arguição que teste **domínio**, sem IA para o candidato e sem avaliação automatizada, e **não** reprova nem acusa ninguém com base em detector.
+:::
+
+## O que as normas dizem
+
+### A defesa oral
+
+[CAPES]{.norma-tag .capes} "A defesa oral do trabalho de conclusão constitui etapa fundamental e insubstituível para aferir os resultados do processo formativo e investigativo do pós-graduando" ([Art. 8º](../normas/capes-494.qmd#art8)). Ela se dá "mediante interação direta e em tempo real entre o pós-graduando e a banca examinadora" ([Art. 9º](../normas/capes-494.qmd#art9)), presencialmente ou em formato híbrido ([§ 1º](../normas/capes-494.qmd#art9)).
+
+**O papel da banca, nas palavras da portaria:**
+
+::: {.literal}
+> "§3º A banca examinadora deverá conduzir a arguição de modo a verificar o domínio do pós-graduando sobre o problema investigado, a metodologia empregada, os resultados obtidos e as escolhas intelectuais realizadas." ([Art. 9º, § 3º](../normas/capes-494.qmd#art9))
+:::
+
+- Durante a apresentação e a arguição, o candidato **não pode usar IA** para formular, sugerir ou complementar respostas e argumentos, ressalvados os **recursos de acessibilidade e tecnologia assistiva** justificados conforme as normas do programa ([§ 2º](../normas/capes-494.qmd#art9)).
+- A defesa "não poderá ser substituída por mecanismos de avaliação automatizada" ([§ 4º](../normas/capes-494.qmd#art9)), e a certificação da etapa não pode ser decidida exclusivamente por IA ([Art. 3º, parágrafo único](../normas/capes-494.qmd#art3)).
+- **Transição:** essas regras não se aplicam a defesas em até 180 dias da entrada em vigor da portaria ([Art. 41](../normas/capes-494.qmd#art41)).
+
+### A declaração de uso no trabalho
+
+[CAPES]{.norma-tag .capes} A tese ou dissertação deve declarar os sistemas de IA usados e a finalidade ([Art. 14](../normas/capes-494.qmd#art14)). A declaração é **material de arguição**: ela diz onde houve uso e, se bem feita, onde **não** houve. Pergunte sobre ela.
+
+### Detectores e suspeitas
+
+[CAPES]{.norma-tag .capes} Detectores de texto gerado por IA são "exclusivamente [...] instrumentos de triagem e alerta inicial". Pelo [Art. 17](../normas/capes-494.qmd#art17):
+
+- um relatório automatizado **não basta** para instaurar processo (§ 1º);
+- a infração depende de **revisão humana** e de **comprovação documental**, "mediante evidências concretas, tais como plágio, falsificação de dados ou utilização de referências inexistentes" (§ 2º);
+- o contraditório e a ampla defesa são assegurados (§ 3º).
+
+Uma **referência inexistente** é evidência concreta; um "87% de probabilidade de IA" não é.
+
+### O texto do candidato e a sua ferramenta de IA
+
+As portarias não tratam expressamente de membros de banca que inserem a tese em ferramentas de IA. Mas o trabalho é, até a defesa, **inédito e de terceiro**, e as normas tratam esse tipo de material como confidencial em todos os contextos de avaliação ([CNPq nº 3.004, Arts. 7º e 8º](../normas/cnpq-3004.qmd#art7); [CAPES nº 494, Art. 18](../normas/capes-494.qmd#art18)), assim como as editoras fazem com manuscritos sob revisão ([Editoras](../editoras.qmd)). **Recomendação deste guia** (não é texto de norma): não suba a tese de outra pessoa em ferramenta de IA externa.
+
+## O que fazer agora
+
+::: {.acoes}
+- [ ] **Leia a declaração de uso de IA** antes da defesa e prepare perguntas sobre ela.
+- [ ] **Monte a arguição em torno dos quatro eixos do § 3º:** problema, metodologia, resultados e escolhas intelectuais. Peça que o candidato justifique decisões, e não só que as descreva.
+- [ ] **Confira algumas referências** por amostragem: existem? dizem o que o texto afirma?
+- [ ] **Combine com a presidência da banca** como será garantida a ausência de IA durante a arguição, inclusive em defesas híbridas, e como tratar pedidos de tecnologia assistiva.
+- [ ] **Não use detector como prova** e não emita parecer da defesa com base em IA.
+- [ ] **Não insira a tese** em ferramentas de IA externas.
+:::

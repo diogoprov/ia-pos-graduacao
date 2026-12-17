@@ -1,0 +1,75 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "papeis/*.qmd"
+    - "normas/*.qmd"
+
+# Project site do GitHub Pages, servido sob o domínio do repositório
+# diogoprov.github.io (CNAME: provetelab.org):
+website:
+  title: "IA na pós-graduação"
+  site-url: https://provetelab.org/ia-pos-graduacao/
+  repo-url: https://github.com/diogoprov/ia-pos-graduacao
+  description: "O que as portarias da CAPES e do CNPq sobre inteligência artificial mudam para quem estuda, orienta, coordena, gere, avalia e emite pareceres na pós-graduação brasileira."
+  open-graph: true
+  page-navigation: true
+  back-to-top-navigation: true
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    left:
+      - text: "Seu papel"
+        href: index.qmd
+      - text: "As normas"
+        menu:
+          - text: "Visão geral e comparação"
+            href: normas/index.qmd
+          - text: "Portaria CAPES nº 494/2026"
+            href: normas/capes-494.qmd
+          - text: "Portaria CNPq nº 3.004/2026"
+            href: normas/cnpq-3004.qmd
+          - text: "Portaria CNPq nº 2.664/2026"
+            href: normas/cnpq-2664.qmd
+      - text: "Editoras"
+        href: editoras.qmd
+      - text: "Mapa institucional"
+        href: mapa.qmd
+      - text: "Leituras"
+        href: leituras.qmd
+      - text: "Sobre"
+        href: sobre.qmd
+    right:
+      - text: "Acessos"
+        href: acessos.qmd
+  page-footer:
+    left: |
+      Material de orientação: **não substitui o texto oficial** das normas.
+    right: |
+      © Diogo B. Provete · [Biodiversity Synthesis Lab](https://provetelab.org) (UFMS) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br)
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+    toc: true
+    toc-title: "Nesta página"
+    toc-depth: 3
+    smooth-scroll: true
+    link-external-newwindow: true
+    link-external-icon: false
+    anchor-sections: true
+    include-after-body:
+      - text: |
+          <script data-goatcounter="https://ia-pos-graduacao.goatcounter.com/count"
+                  async src="//gc.zgo.at/count.js"></script>
+
+execute:
+  freeze: auto
+  echo: false
+  warning: false
+  message: false
+
+lang: pt-BR

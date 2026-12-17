@@ -1,0 +1,31 @@
+---
+title: "Portaria CNPq nº 3.004, de 16 de novembro de 2026"
+subtitle: "Diretrizes para o uso de modelos de Inteligência Artificial Generativa (IAG) e Inteligência Preditiva (IAP) na pesquisa científica apoiada pelo CNPq"
+---
+
+| | |
+|---|---|
+| **Publicação** | DOU de 18/11/2026, Edição 217-A, Seção 1 – Extra A, p. 1 |
+| **Vigência** | Na data da publicação (Art. 12) |
+| **A quem se aplica** | No que couber, a todos os agentes do art. 4º da Portaria CNPq nº 2.664/2026, quando usarem IA (Art. 2º) |
+| **Texto oficial** | [DOU (Imprensa Nacional)](https://www.in.gov.br/web/dou/-/portaria-cnpq-n-3.004-de-16-de-novembro-de-2026-745254401) · cópia em PDF disponibilizada pelo [PPGECA/UESC](https://www.uesc.br/ppgeca/2026/portaria-cnpq-3004-2026.pdf) |
+
+## Em resumo
+
+1. **Declarar sempre, e com detalhe.** Todo uso de IA generativa deve ser declarado, em qualquer fase da pesquisa, com **ferramenta e versão**, **fase** e **finalidade específica** ([Art. 4º](#art4)). Sem campo próprio no sistema, a declaração vai numa **seção específica do próprio documento**, o que inclui teses e dissertações ([§ 1º](#art4)). A omissão injustificada é apurada pela Política de Integridade ([§ 2º](#art4)).
+2. **Responsabilidade integral.** O pesquisador responde por tudo o que foi produzido com IA, inclusive citações, dados e referências, e a verificação **não pode ser delegada** à própria IA ([Art. 6º](#art6)). Atenção aos planos gratuitos, que podem usar os dados inseridos para treinar modelos ([Art. 6º, § 2º](#art6)).
+3. **Sigilo.** É vedado inserir em IA generativa conteúdo sob sigilo, em especial projetos e documentos submetidos à avaliação do CNPq ([Art. 7º](#art7)).
+4. **Parecer é humano.** A avaliação por pares não é substituível por IA, e o parecerista não pode submeter documentos de terceiros a ferramentas de IA generativa, **nem para checar plágio** ([Art. 8º](#art8)). O descumprimento vai ao Comitê de Assessoramento ou de Julgamento e, conforme a gravidade, à Comissão de Integridade (CIAC) ([§ 2º](#art8)).
+5. **IA preditiva também se declara** em projetos que envolvam treinamento de modelos ([Art. 9º](#art9)).
+
+## Texto integral
+
+::: {.callout-note appearance="simple"}
+Transcrição a partir da cópia do DOU indicada acima. Em caso de divergência, vale a versão certificada publicada no Diário Oficial.
+:::
+
+::: {.texto-integral}
+{{< include _cnpq-3004-texto.md >}}
+
+OLIVAL FREIRE JÚNIOR
+:::
