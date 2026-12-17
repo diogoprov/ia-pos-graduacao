@@ -82,7 +82,6 @@ estados$rotulo <- sprintf("%s: %s", estados$name_state,
                                  paste(estados$n_docs, ifelse(estados$n_docs == 1, "documento", "documentos"))))
 
 m <- leaflet(options = leafletOptions(minZoom = 3, maxZoom = 10)) |>
-  addProviderTiles(providers$CartoDB.PositronNoLabels) |>
   addPolygons(data = estados, fillColor = ~pal(n_docs), fillOpacity = .75,
               color = "#ffffff", weight = 1, label = ~rotulo,
               highlightOptions = highlightOptions(weight = 2, color = "#144f64", bringToFront = FALSE)) |>
@@ -113,7 +112,7 @@ Cada documento foi **aberto e conferido** (título, número e assunto) na data i
 
 **Sua instituição não está aqui?** Isso não quer dizer que ela não tenha política. Envie o link pelo [repositório do guia](https://github.com/diogoprov/ia-pos-graduacao/issues) e ele entra na próxima atualização.
 
-Contornos estaduais e sedes municipais: pacote [geobr](https://ipeagit.github.io/geobr/) (IPEA), com dados do IBGE. Mapa de fundo: CARTO e OpenStreetMap.
+Contornos estaduais e sedes municipais: pacote [geobr](https://ipeagit.github.io/geobr/) (IPEA), com dados do IBGE. O mapa não usa camada de fundo de terceiros.
 :::
 
 ## Todos os documentos

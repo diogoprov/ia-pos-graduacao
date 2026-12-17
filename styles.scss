@@ -130,5 +130,5 @@ blockquote.literal, .literal {
 :target + strong, span[id^="art"]:target { background: #fff3c4; }
 
 // ---- Mapa ----------------------------------------------------------------
-.leaflet-container { border-radius: 10px; border: 1px solid $bsl-border; }
+.leaflet-container { border-radius: 10px; border: 1px solid $bsl-border; background: #ffffff; }
 .leaflet-tooltip { font-size: .85rem; }
