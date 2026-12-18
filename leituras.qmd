@@ -10,6 +10,10 @@ date-modified: 2026-12-18
 
 Um guia prático, em português e pensado para a realidade brasileira: explica como funciona a IA generativa e quais são os seus limites (vieses, privacidade, integridade acadêmica), propõe princípios para o seu uso na pesquisa, como a preservação da agência humana, e dá diretrizes por tipo de uso.
 
+**Andifes – GT de Inteligência Artificial na Educação Superior (2025).** *Diretrizes para o uso de Inteligência Artificial nas Instituições de Ensino Superior do Brasil.* [PDF no repositório institucional da UFAM](https://edoc.ufam.edu.br/bitstream/123456789/11159/1/DIRETRIZES%2018%20NOV%20-%20Revisada.pdf) (versão revisada de 18/11/2025; arquivo grande, cerca de 59 MB).
+
+Preparado por reitores, pró-reitores e gestores das universidades federais a pedido do MEC, para subsidiar o Referencial de IA na educação. Sistematiza as políticas já adotadas por algumas universidades e propõe recomendações para as instituições, entre elas comitês de IA, políticas institucionais, modelos de declaração de uso para trabalhos acadêmicos e formação de docentes e técnicos. Não é norma: serve de base para as políticas de cada instituição.
+
 ## Para declarar o uso de IA
 
 **Drobniak SM et al. (2026).** *A systematic map of generative AI guidelines and reporting in ecology and evolutionary biology: towards the framework of AI disclosure for Improved Transparency (AIdIT).* Research Integrity and Peer Review. [doi:10.1186/s41073-026-00230-1](https://doi.org/10.1186/s41073-026-00230-1)
