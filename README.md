@@ -72,6 +72,10 @@ Encontrou um erro, uma norma nova ou a política de IA da sua instituição? Abr
 
 Este guia é material de orientação. Não é parecer jurídico nem posição oficial da CAPES, do CNPq ou de qualquer instituição. Em caso de dúvida, vale o texto publicado no Diário Oficial da União.
 
+## Uso de IA
+
+Este guia foi feito com apoio de IA generativa. A declaração está na página [*Sobre*](https://provetelab.org/ia-pos-graduacao/sobre.html), e o passo a passo, em [`AI-interaction-log.md`](AI-interaction-log.md).
+
 ## Como citar
 
 Provete DB (2026). *IA na pós-graduação: o que muda para você.* <https://provetelab.org/ia-pos-graduacao/>

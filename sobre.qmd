@@ -28,7 +28,7 @@ Este guia foi preparado com apoio de **Claude (Anthropic), dezembro de 2026**, n
 Nenhum manuscrito, projeto ou dado não publicado de terceiros foi inserido em ferramentas de IA generativa.
 :::
 
-*Declaração no formato AIdIT ([Drobniak et al. 2026](https://doi.org/10.1186/s41073-026-00230-1)).*
+*Declaração no formato AIdIT ([Drobniak et al. 2026](https://doi.org/10.1186/s41073-026-00230-1)). O passo a passo da interação com a IA está no [registro de interação](https://github.com/diogoprov/ia-pos-graduacao/blob/main/AI-interaction-log.md).*
 
 ## Licença
 
