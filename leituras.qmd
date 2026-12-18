@@ -122,6 +122,10 @@ Pesquisas feitas no Brasil sobre o uso de IA na pós-graduação e sobre as norm
 
 *Levantamento em 33 associações científicas e 50 periódicos brasileiros (maio–junho de 2023).* Nenhuma associação se opunha à IA generativa e só 3 periódicos tinham orientação a autores: um retrato do ponto de partida, antes das normas de 2026.
 
+## O que isso significa para quem orienta {#orientadores}
+
+{{< include _quadro-orientadores.md >}}
+
 ## A palestra que deu origem a este guia
 
 **Provete DB (2026).** *IA na redação científica: ética, regras editoriais e boas práticas de reporte.* Slides, CC BY 4.0. <https://provetelab.org/ia-escrita-cientifica/>

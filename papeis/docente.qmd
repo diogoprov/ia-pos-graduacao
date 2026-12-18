@@ -47,9 +47,13 @@ Quando você participa de uma banca ou emite um parecer, valem regras próprias:
 - [ ] **Nunca suba manuscrito, projeto ou dado de terceiros** em ferramenta de IA externa.
 :::
 
+## O que os estudos dizem para a orientação {#estudos}
+
+{{< include ../_quadro-orientadores.md >}}
+
 ::: {.callout-tip appearance="simple"}
 ## Para quem orienta
-Exigir a declaração converte "não use IA", que ninguém consegue fiscalizar, em "use e documente", que dá para verificar e ensinar. E ela protege o aluno numa arguição. As [leituras sugeridas](../leituras.qmd) trazem dois bons pontos de partida.
+Exigir a declaração converte "não use IA", que ninguém consegue fiscalizar, em "use e documente", que dá para verificar e ensinar. E ela protege o aluno numa arguição. As [leituras sugeridas](../leituras.qmd) reúnem os estudos por trás do [quadro acima](#estudos), incluindo [pesquisas brasileiras](../leituras.qmd#brasil).
 :::
 
 {{< include _outros.md >}}

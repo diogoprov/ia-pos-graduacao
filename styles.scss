@@ -269,3 +269,10 @@ details.origem { background: $bsl-bg-soft; border: 1px solid $bsl-border; border
 /* Rodapé: "Achou um erro nesta página?" */
 .nav-footer-left .corrigir-pagina { margin: .35rem 0 0; font-size: .85em; }
 details.tabela-docs > summary { color: #3b4352; cursor: pointer; }
+
+/* Quadro para orientadores */
+.quadro-orientadores table { font-size: .9em; }
+@media (min-width: 768px) {
+  .quadro-orientadores th:nth-child(1), .quadro-orientadores td:nth-child(1) { width: 34%; }
+  .quadro-orientadores th:nth-child(3), .quadro-orientadores td:nth-child(3) { width: 26%; }
+}

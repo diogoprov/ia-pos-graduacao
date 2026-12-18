@@ -73,6 +73,7 @@ Horários em UTC. As instruções do autor estão transcritas literalmente.
 | 18/12 | "Acrescente o About e tags no repositório" | Alteração recusada pelo ambiente (erro 403 em configurações do repositório); texto de descrição, site e tópicos entregue para o autor colar. |
 | 18/12 | "Gostei dessa página […] acho que podeis ter um subheading ou algo assim para literatura sobre uso de IA para pesquisa e na pós-graduação […] aceito sugestões" | Nova seção em *Leituras*. Cada referência (autores, título, revista, volume, páginas, DOI) conferida na OpenAlex; resumos escritos a partir dos resumos dos trabalhos, com o tipo de evidência indicado. |
 | 18/12 | "Busque os estudos brasileiros sobre IA na pós-graduação" | Busca na OpenAlex (palavras-chave em português e inglês, filtro de país). Selecionados 12 trabalhos com dados próprios ou análise documental; excluídas revisões bibliográficas sem dados. Metadados e desenho de cada estudo conferidos no registro completo da OpenAlex; resumos escritos a partir dos resumos dos trabalhos. |
+| 18/12 | "Gostei da ideia do quadro para orientadores. Implemente" | Quadro em `_quadro-orientadores.md`, incluído em *Leituras* e em *Docente e orientador*. Cada linha resume achados dos estudos já conferidos e aponta o artigo da norma correspondente, conferido no texto integral; as práticas sugeridas estão marcadas como sugestão do guia. |
 
 ## Dados e privacidade
 
