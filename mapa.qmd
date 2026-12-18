@@ -131,7 +131,7 @@ function(el, x) {
 
 ::: {.callout-note appearance="simple"}
 ## Como este mapa foi feito
-Cada documento foi **aberto e conferido** (título, número e assunto) na data indicada na tabela abaixo. Ficaram de fora documentos que não puderam ser abertos e minutas ainda em consulta pública. Os tipos de documento variam muito: só uma parte é **política institucional** aprovada por conselho superior; há normas de pró-reitoria, normas de um único programa, normas de unidade e guias de orientação.
+Cada documento foi **aberto e conferido** (título, número e assunto) na data indicada na tabela abaixo. Ficaram de fora documentos que não puderam ser abertos e minutas ainda em consulta pública. Os tipos de documento variam muito: só uma parte é **política institucional** aprovada por conselho superior; há normas da reitoria e de pró-reitoria, normas de um único programa, normas de unidade e guias de orientação.
 
 **Sua instituição não está aqui?** Isso não quer dizer que ela não tenha política. Envie o link [pelo formulário](https://github.com/diogoprov/ia-pos-graduacao/issues/new?template=nova-instituicao.yml) (ou toque no estado, no mapa, para abrir o formulário já com a UF) ou, sem conta no GitHub, por e-mail para [diogo.provete@ufms.br](mailto:diogo.provete@ufms.br). Cada sugestão é registrada em `dados/sugestoes.csv` e o documento é aberto e conferido antes de entrar no mapa.
 
