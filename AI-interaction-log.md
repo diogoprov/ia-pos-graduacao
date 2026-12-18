@@ -81,6 +81,7 @@ Horários em UTC. As instruções do autor estão transcritas literalmente.
 | 18/12 | PDF das Recomendações da CRIA/UFRJ e notícias do Conexão UFRJ (18/3/2026 e 23/9/2026) enviados pelo autor | Lidos. As notícias oficiais confirmam que a revisão das Diretrizes ainda é minuta em consulta pública e que as recomendações da CRIA são consultivas. UFRJ segue em `pendentes.csv`; nenhum PDF foi publicado no repositório. |
 | 18/12 | Link do regulamento do PPG em Zoologia (Museu Nacional/UFRJ) | Não aberto: o certificado TLS do site não pôde ser verificado, e a verificação não foi desativada. Registrado como pista em `pendentes.csv`. |
 | 18/12 | PDF do regulamento do PPG em Zoologia (Museu Nacional/UFRJ) enviado pelo autor | Lido na íntegra (diretrizes de IA generativa do programa, 2026; declaração de uso ou de não uso obrigatória). Incluído no mapa como guia de programa, com o link oficial indicado pelo autor; o PDF não foi publicado no repositório. |
+| 18/12 | PDFs da Resolução Consepe/UFPB nº 57/2025, da Resolução Consuni/UFDPar nº 157/2025 e do Guia de IA generativa da UFBA enviados pelo autor | Lidos. Os três estavam em `pendentes.csv` por falha de download e entraram no mapa. Para a UFPB, o link antigo dá 404, e o mapa aponta para a verificação de autenticidade no SIPAC indicada no próprio documento. Nenhum PDF foi publicado no repositório. |
 
 ## Dados e privacidade
 
