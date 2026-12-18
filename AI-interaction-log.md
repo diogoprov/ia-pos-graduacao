@@ -86,6 +86,7 @@ Horários em UTC. As instruções do autor estão transcritas literalmente.
 | 18/12 | Link do Guia para o Uso Ético e Responsável da IA na UFPel | Aberto e lido (o endereço, que antes dava 404, agora responde). Incluído no mapa como guia institucional e retirado de `pendentes.csv`. |
 | 18/12 | PDFs da Portaria Normativa GR-Ufes nº 310/2026 (com link oficial), das Diretrizes de IA da UCPel, do Plano de Trabalho do GT-IA da UFF e do guia da UFPel | Lidos. Ufes (idêntica ao PDF oficial) e UCPel entraram no mapa; a UFF segue em `pendentes.csv` como plano de trabalho, sem regras de uso; a UFPel já tinha entrado pelo link oficial. Nenhum PDF foi publicado no repositório. |
 | 18/12 | Link das Diretrizes para o uso de IA nas IES (repositório da UFAM) | Aberto e lido: é o documento do GT de IA da Andifes (versão revisada de 18/11/2025), não uma norma da UFAM. Não entrou no mapa; entrou em Leituras como referência nacional e saiu de `pendentes.csv`. |
+| 18/12 | PDFs da Portaria GR-Ufes nº 310/2026 (de novo) e da Resolução FD/UFG nº 02/2026 | Ufes: cópia idêntica à já conferida, nada a mudar. UFG: lida na íntegra; regula o TCC da graduação em Direito, segue fora do mapa por escopo, com o registro do que ela traz sobre IA em `pendentes.csv`. Nenhum PDF foi publicado no repositório. |
 
 ## Dados e privacidade
 
