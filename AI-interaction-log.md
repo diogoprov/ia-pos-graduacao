@@ -78,6 +78,8 @@ Horários em UTC. As instruções do autor estão transcritas literalmente.
 | 18/12 | Link da Resolução nº 17/2025/PROPGPQ da Unifesp | O site exige verificação anti-robô; a tentativa de abri-lo com navegador automatizado foi bloqueada e não foi contornada. Documento não incluído até ser lido. |
 | 18/12 | PDF da Resolução nº 17/2025/PROPGPQ enviado pelo autor | PDF lido na íntegra (despacho de 11/12/2025 e resolução de 08/12/2025, com códigos verificadores do SEI). Incluído no mapa; retirado de `pendentes.csv`. |
 | 18/12 | PDF da revisão (2026) das Diretrizes sobre Integridade Acadêmica da UFRJ enviado pelo autor | Lido na íntegra. Não incluído no mapa: sem data de aprovação nem ato de publicação, com marcas de texto inacabado. Registrado em `pendentes.csv`; o PDF não foi publicado no repositório. |
+| 18/12 | PDF das Recomendações da CRIA/UFRJ e notícias do Conexão UFRJ (18/3/2026 e 23/9/2026) enviados pelo autor | Lidos. As notícias oficiais confirmam que a revisão das Diretrizes ainda é minuta em consulta pública e que as recomendações da CRIA são consultivas. UFRJ segue em `pendentes.csv`; nenhum PDF foi publicado no repositório. |
+| 18/12 | Link do regulamento do PPG em Zoologia (Museu Nacional/UFRJ) | Não aberto: o certificado TLS do site não pôde ser verificado, e a verificação não foi desativada. Registrado como pista em `pendentes.csv`. |
 
 ## Dados e privacidade
 
