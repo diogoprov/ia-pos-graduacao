@@ -44,8 +44,12 @@ jobs:
             --issue "$NUMERO" \
             --mensagem "$RUNNER_TEMP/mensagem.md"
 
+      # Se o PR falhar (por exemplo, sem a permissão "Allow GitHub Actions to
+      # create and approve pull requests"), o comentário na issue sai mesmo assim.
       - name: Abrir ou atualizar o pull request
+        id: pr
         if: steps.ler.outputs.status == 'ok'
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NUMERO: ${{ github.event.issue.number }}
@@ -70,8 +74,13 @@ jobs:
           fi
 
       - name: Responder na issue
-        if: steps.ler.outputs.status != ''
+        if: always() && steps.ler.outputs.status != ''
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NUMERO: ${{ github.event.issue.number }}
-        run: gh issue comment "$NUMERO" --body-file "$RUNNER_TEMP/mensagem.md"
+          PR_RESULTADO: ${{ steps.pr.outcome }}
+        run: |
+          if [ "$PR_RESULTADO" = "failure" ]; then
+            printf '\n\n> A sugestão foi registrada no ramo `sugestao/issue-%s`, mas o pull request não pôde ser aberto automaticamente. Quem mantém o guia vai conferir a partir da própria issue.\n' "$NUMERO" >> "$RUNNER_TEMP/mensagem.md"
+          fi
+          gh issue comment "$NUMERO" --body-file "$RUNNER_TEMP/mensagem.md"
