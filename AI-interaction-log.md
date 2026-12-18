@@ -89,6 +89,7 @@ Horários em UTC. As instruções do autor estão transcritas literalmente.
 | 18/12 | PDFs da Portaria GR-Ufes nº 310/2026 (de novo) e da Resolução FD/UFG nº 02/2026 | Ufes: cópia idêntica à já conferida, nada a mudar. UFG: lida na íntegra; regula o TCC da graduação em Direito, segue fora do mapa por escopo, com o registro do que ela traz sobre IA em `pendentes.csv`. Nenhum PDF foi publicado no repositório. |
 | 18/12 | "O link da Unesp no pendências era de uma pós lato sensu. O da Embrapa não abre e também não está no escopo do site" | As duas linhas de `pendentes.csv` passaram para fora do escopo, com o motivo informado pelo autor. |
 | 18/12 | "Atualize o pendentes" | Revisão de todas as linhas. Nova busca achou a Deliberação CONSU-A-005/2026 da Unicamp (texto oficial lido na página da Procuradoria Geral), que entrou no mapa. A pista da Unicamp passou a ser a regulamentação prevista no art. 7º; o link do Brasil Participativo (Unifesp) está inativo; UFRJ e UFF sem novidade. |
+| 18/12 | Sugestão de leituras: Nature d41586-025-03572-w e Chronicle "Your students need an AI-aware professor" | Nature: metadados conferidos no OpenAlex (Sen Gupta 2025, 647:27–28); texto integral não acessível (login), descrição baseada em resumos encontrados na busca. Chronicle: site bloqueia acesso automático (403); autor e data conferidos em duas fontes da busca. Ambos entraram em Leituras. |
 
 ## Dados e privacidade
 

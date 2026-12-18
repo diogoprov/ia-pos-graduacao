@@ -62,6 +62,14 @@ O que se sabe, até aqui, sobre os efeitos do uso de IA em quem aprende e em que
 
 *Reportagem.* Sobre o uso de IA por doutorandos na escrita, na programação e na busca de literatura, e o que isso significa para a formação de quem pesquisa.
 
+**Sen Gupta A (2025).** *PhD training needs a reboot in an AI world.* Nature 647: 27–28. [doi:10.1038/d41586-025-03572-w](https://doi.org/10.1038/d41586-025-03572-w)
+
+*Comentário.* Um orientador simula o trabalho de um doutorando com um assistente de IA e mostra quanto do processo convencional do doutorado já pode ser acelerado pela ferramenta. Argumenta que a IA muda o que conta como contribuição original e que a formação doutoral precisa ser repensada.
+
+**Watkins M (2025).** *Your students need an AI-aware professor.* The Chronicle of Higher Education, 5 maio 2025. [Página do artigo](https://www.chronicle.com/article/your-students-need-an-ai-aware-professor) (acesso pago).
+
+*Ensaio para docentes.* Propõe um plano de poucos minutos por semana para o professor se manter atualizado sobre IA (ler, experimentar e refletir), sem precisar adotá-la, e recomenda cuidado com os próprios dados ao testar ferramentas.
+
 **Van Noorden R, Perkel JM (2023).** *AI and science: what 1,600 researchers think.* Nature 621: 672–675. [doi:10.1038/d41586-023-02980-0](https://doi.org/10.1038/d41586-023-02980-0)
 
 *Levantamento com cerca de 1.600 pesquisadores.* Como cientistas usavam IA e o que esperavam e temiam dela.
