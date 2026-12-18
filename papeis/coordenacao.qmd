@@ -1,6 +1,8 @@
 ---
 title: "Coordenação de PPG"
 subtitle: "Literacia obrigatória, regimento, termo de responsabilidade e os prazos da Portaria CAPES nº 494"
+description: "Prazos, literacia obrigatória em IA, regimento e termo de responsabilidade: o que a Portaria CAPES nº 494/2026 exige da coordenação de PPG."
+date-modified: 2026-12-18
 ---
 
 ::: {.em-uma-frase}
@@ -59,7 +61,7 @@ O formato é livre: disciplina, módulo, curso curto ou atividade equivalente. M
 ::: {.acoes}
 - [ ] **Decidir o formato da literacia em IA** (disciplina, módulo, curso curto) e incluí-lo no regimento ou no projeto pedagógico. [Até o prazo do Art. 42]{.prazo}
 - [ ] **Alterar o regimento** com as regras da defesa oral e com o procedimento para pedir e justificar tecnologia assistiva. [Até o prazo do Art. 42]{.prazo}
-- [ ] **Exigir a declaração de uso de IA** no depósito de teses e dissertações, com um modelo (sugestão: [o modelo deste guia](discente.qmd#modelo)).
+- [ ] **Exigir a declaração de uso de IA** no depósito de teses e dissertações, com um modelo (sugestão: o [gerador de declaração](../declaracao.qmd) ou o [modelo deste guia](discente.qmd#modelo)).
 - [ ] **Orientar as bancas** sobre a arguição e sobre detectores (veja [Banca examinadora](banca.qmd)).
 - [ ] **Rever o fluxo de preenchimento dos dados enviados à CAPES**: quem usa IA, com que dados, e quem revisa tudo antes do envio.
 - [ ] **Preparar coordenação e secretaria** para o termo de responsabilidade, assim que a CAPES publicar o modelo.
@@ -71,3 +73,44 @@ O formato é livre: disciplina, módulo, curso curto ou atividade equivalente. M
 ## Sugestão de material para a literacia em IA
 Os [slides da palestra *IA na redação científica*](https://provetelab.org/ia-escrita-cientifica/) e as [leituras sugeridas](../leituras.qmd) cobrem boa parte dos temas 2, 3, 5 e 7 do Art. 7º e podem ser reaproveitados (CC BY 4.0).
 :::
+
+## Roteiro sugerido para a literacia em IA {#roteiro-literacia}
+
+O [Art. 7º](../normas/capes-494.qmd#art7) define **o que** a literacia deve cobrir, mas não **como**. O roteiro abaixo é uma **sugestão deste guia**, não da CAPES: uma atividade prática por tema, que cabe num módulo de 15 a 30 horas ou se distribui por disciplinas que o programa já oferece.
+
+::: {.empilhar}
+| Tema do Art. 7º | Atividade sugerida |
+|---|---|
+| **I.** Fundamentos e limitações dos sistemas de IA | Comparar respostas de duas ferramentas à mesma pergunta da área e discutir por que diferem |
+| **II.** Vieses, erros e riscos | Pedir referências sobre um tema que a turma domina e conferir quais existem |
+| **III.** Integridade, autoria, plágio e declaração | Redigir a declaração de uso de um trabalho real da turma com o [gerador](../declaracao.qmd) |
+| **IV.** Dados pessoais, sigilo e propriedade intelectual | Classificar os dados dos projetos da turma: o que pode, o que não pode e o que precisa ser anonimizado antes |
+| **V.** Verificação e checagem de fontes | Reescrever um parágrafo gerado por IA conferindo cada afirmação contra a fonte primária |
+| **VI.** Implicações éticas, sociais, ambientais e epistêmicas | Debate a partir de um caso da área; inclui o custo ambiental e a soberania epistêmica ([Art. 4º, XII](../normas/capes-494.qmd#art4)) |
+| **VII.** Normas e diretrizes aplicáveis | Ler as [três portarias](../normas/index.qmd), a política da instituição e a de dois periódicos da área |
+:::
+
+## Minuta de dispositivos para o regimento {#minuta}
+
+::: {.callout-warning appearance="simple"}
+## Antes de usar
+Texto-base **sugerido por este guia** para discussão no colegiado. Não é modelo da CAPES nem parecer jurídico: adapte à estrutura do seu regimento e submeta à pró-reitoria e à procuradoria da instituição.
+:::
+
+::: {.modelo-declaracao}
+**Art. X.** O uso de sistemas de inteligência artificial na elaboração de dissertações, teses e demais trabalhos acadêmicos deverá ser declarado no próprio trabalho, em seção específica, com indicação dos sistemas e versões utilizados, das etapas e da finalidade do uso, nos termos do Art. 14 da Portaria CAPES nº 494/2026 e do Art. 4º da Portaria CNPq nº 3.004/2026.
+
+**Art. Y.** Durante a apresentação e a arguição da defesa, é vedado ao pós-graduando utilizar sistemas de inteligência artificial para formular, sugerir ou complementar respostas e argumentos, em qualquer modalidade de defesa.
+
+§ 1º Excetua-se o uso de recursos de acessibilidade e de tecnologia assistiva por pessoas com deficiência, mediante solicitação justificada à coordenação com antecedência mínima de [__] dias da data da defesa.
+
+§ 2º A banca examinadora conduzirá a arguição de modo a verificar o domínio do pós-graduando sobre o problema investigado, a metodologia empregada, os resultados obtidos e as escolhas intelectuais realizadas.
+
+**Art. Z.** O programa oferecerá aos pós-graduandos atividades de literacia em inteligência artificial na forma de [disciplina / módulo / atividade formativa], abrangendo os conteúdos previstos no Art. 7º da Portaria CAPES nº 494/2026.
+
+**Art. W.** Relatórios de ferramentas de detecção de conteúdo gerado por inteligência artificial serão usados exclusivamente como triagem e alerta inicial, não podendo fundamentar, isoladamente, a abertura de processo ou a reprovação.
+:::
+
+Base de cada dispositivo: Art. X, [Art. 14](../normas/capes-494.qmd#art14) da CAPES e [Art. 4º](../normas/cnpq-3004.qmd#art4) do CNPq; Art. Y, [Arts. 9º e 10](../normas/capes-494.qmd#art9); Art. Z, [Art. 7º](../normas/capes-494.qmd#art7); Art. W, [Art. 17](../normas/capes-494.qmd#art17). O prazo do pedido de tecnologia assistiva é escolha do programa: a portaria pede apenas que o uso seja "devidamente justificados, em conformidade com as normas internas do programa" ([Art. 9º, § 2º](../normas/capes-494.qmd#art9)).
+
+{{< include _outros.md >}}

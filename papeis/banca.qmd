@@ -1,6 +1,8 @@
 ---
 title: "Banca examinadora"
 subtitle: "Defesa oral, arguição e o que fazer (e não fazer) com detectores de IA"
+description: "Defesa oral sem IA, arguição e detectores: o que a Portaria CAPES nº 494/2026 diz para bancas examinadoras."
+date-modified: 2026-12-18
 ---
 
 ::: {.em-uma-frase}
@@ -51,3 +53,5 @@ As portarias não tratam expressamente de membros de banca que inserem a tese em
 - [ ] **Não use detector como prova** e não emita parecer da defesa com base em IA.
 - [ ] **Não insira a tese** em ferramentas de IA externas.
 :::
+
+{{< include _outros.md >}}

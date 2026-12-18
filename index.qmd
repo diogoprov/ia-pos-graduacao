@@ -4,6 +4,7 @@ subtitle: "As portarias da CAPES e do CNPq sobre inteligência artificial, tradu
 toc: false
 page-layout: full
 title-block-banner: false
+description: "Guia por papel das portarias da CAPES e do CNPq sobre inteligência artificial: o que muda para discentes, docentes, coordenação de PPG, gestão, bancas e pareceristas."
 ---
 
 ::: {.papel-pergunta}
@@ -47,6 +48,14 @@ Escolha um papel para ver o resumo das normas que valem para você e o que fazer
     <span class="papel-desc">CNPq e CAPES: o que não pode entrar em ferramenta de IA e quem responde.</span>
   </a>
 </nav>
+```
+
+```{=html}
+<div class="atalhos">
+  <a href="declaracao.html"><strong>✍️ Gerador de declaração</strong><span>Monte a declaração de uso de IA da tese, do artigo ou do projeto</span></a>
+  <a href="faq.html"><strong>❓ Perguntas frequentes</strong><span>Corretor, tradução, defesa, detectores, dados de pesquisa</span></a>
+  <a href="normas/index.html#pendencias"><strong>⏳ O que falta publicar</strong><span>Modelos e atos que a CAPES ainda vai editar</span></a>
+</div>
 ```
 
 ## As normas por trás deste guia

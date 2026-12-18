@@ -1,0 +1,30 @@
+{
+  "title": "IA na pós-graduação: o que muda para você",
+  "description": "<p>Guia, em forma de site, que traduz por papel (discente, docente, coordenação de PPG, gestão, banca examinadora e parecerista) as normas da CAPES e do CNPq sobre inteligência artificial publicadas em 2026: Portaria CAPES nº 494/2026, Portaria CNPq nº 3.004/2026 e Portaria CNPq nº 2.664/2026. Inclui o texto integral das duas primeiras, perguntas frequentes, um gerador de declaração de uso de IA adaptado do framework AIdIT e um mapa das políticas institucionais de IA no Brasil.</p><p>Site: <a href=\"https://provetelab.org/ia-pos-graduacao/\">https://provetelab.org/ia-pos-graduacao/</a>. Material de orientação: não substitui o texto oficial das normas.</p>",
+  "upload_type": "publication",
+  "publication_type": "other",
+  "creators": [
+    {
+      "name": "Provete, Diogo B.",
+      "affiliation": "Universidade Federal de Mato Grosso do Sul"
+    }
+  ],
+  "keywords": [
+    "inteligência artificial",
+    "pós-graduação",
+    "CAPES",
+    "CNPq",
+    "integridade científica",
+    "declaração de uso de IA",
+    "AIdIT"
+  ],
+  "license": "cc-by-4.0",
+  "language": "por",
+  "related_identifiers": [
+    {
+      "identifier": "10.1186/s41073-026-00230-1",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

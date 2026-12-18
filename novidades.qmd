@@ -1,0 +1,23 @@
+---
+title: "Novidades e atualizações"
+subtitle: "O que mudou no guia e nas normas que ele acompanha"
+description: "Histórico de atualizações do guia IA na pós-graduação e das normas da CAPES e do CNPq sobre inteligência artificial."
+date-modified: 2026-12-18
+toc: false
+---
+
+Para receber avisos de atualização, acompanhe o [repositório no GitHub](https://github.com/diogoprov/ia-pos-graduacao) (botão *Watch*). Cada versão do guia é arquivada no [Zenodo](https://zenodo.org), com DOI.
+
+## 18 de dezembro de 2026
+
+- **Gerador de declaração de uso de IA**, adaptado do aplicativo do AIdIT ([Drobniak et al. 2026](https://doi.org/10.1186/s41073-026-00230-1)) para atender à CAPES e ao CNPq: [abrir o gerador](declaracao.qmd).
+- **Perguntas frequentes** e **glossário**: [ver](faq.qmd).
+- **O que ainda falta publicar**: quadro dos atos que a CAPES vai editar ([ver](normas/index.qmd#pendencias)).
+- Para a coordenação: **roteiro sugerido para a literacia em IA** e **minuta de dispositivos para o regimento** ([ver](papeis/coordenacao.qmd#roteiro-literacia)).
+- Texto do artigo ao passar o mouse (ou tocar) nos links "Art."; seletor de artigos nas portarias; botão de copiar nos modelos.
+- Ajustes para celular (página inicial, tabelas, mapa) e de acessibilidade (contraste e cabeçalhos de tabela).
+- Mapa sem camada de fundo de terceiros e com formulário para indicar instituições.
+
+## 17 de dezembro de 2026
+
+- Primeira versão do guia: páginas por papel, texto integral das Portarias CAPES nº 494/2026 e CNPq nº 3.004/2026, resumo da CNPq nº 2.664/2026, editoras, mapa institucional, leituras e contador de acessos.

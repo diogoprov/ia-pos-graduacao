@@ -1,6 +1,8 @@
 ---
 title: "Portaria CNPq nº 2.664, de 6 de março de 2026"
 subtitle: "Institui a Política de Integridade na Atividade Científica do CNPq"
+description: "Os dispositivos sobre IA da Portaria CNPq nº 2.664/2026, que institui a Política de Integridade na Atividade Científica do CNPq."
+date-modified: 2026-12-18
 ---
 
 | | |

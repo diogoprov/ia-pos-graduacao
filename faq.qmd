@@ -1,0 +1,207 @@
+---
+title: "Perguntas frequentes"
+subtitle: "Respostas curtas, sempre com o artigo da norma. Quando a norma não trata do assunto, dizemos isso."
+description: "Perguntas frequentes sobre IA na pós-graduação: declarar corretor e tradução, IA na defesa, detectores, dados de pesquisa, pareceres e prazos, segundo as portarias da CAPES e do CNPq."
+date-modified: 2026-12-18
+---
+
+Cada resposta cita o artigo em que se apoia; passe o mouse (ou toque) no link para ler o texto. A marca [A norma não diz]{.silencio} indica que as portarias não tratam do ponto: nesses casos, o que vem depois é a leitura deste guia, não uma regra. Siga também as normas da sua instituição e do seu programa.
+
+::: {.faq}
+
+## Declarar o uso
+
+<details>
+<summary>Preciso declarar o uso de corretor ortográfico ou gramatical?</summary>
+
+Se ele usa IA, sim. O CNPq manda declarar o uso de IA generativa em todas as fases da pesquisa e cita, entre as finalidades a especificar, o "apoio à revisão gramatical" ([CNPq 3.004, Art. 4º, III](normas/cnpq-3004.qmd#art4)). A CAPES manda declarar o uso de sistemas de IA na dissertação e na tese ([Art. 14](normas/capes-494.qmd#art14)) e diz que as regras valem para todos os sistemas de IA, inclusive os embutidos em ferramentas de revisão textual e de tradução ([Art. 11](normas/capes-494.qmd#art11)).
+
+[A norma não diz]{.silencio} se um corretor ortográfico tradicional, sem IA, precisa ser declarado. Na dúvida, declarar não custa nada.
+</details>
+
+<details>
+<summary>Posso usar IA para traduzir a tese ou um artigo?</summary>
+
+Pode. A CAPES lista a tradução entre os usos permitidos, desde que o texto seja "integralmente revisado pelo autor principal" ([Art. 29, II](normas/capes-494.qmd#art29)). O uso deve ser declarado ([Art. 14](normas/capes-494.qmd#art14); [CNPq 3.004, Art. 4º](normas/cnpq-3004.qmd#art4)).
+</details>
+
+<details>
+<summary>Não usei IA nenhuma. Preciso declarar alguma coisa?</summary>
+
+[A norma não diz]{.silencio} As portarias exigem declarar o uso, não a ausência dele. O AIdIT recomenda uma **declaração negativa** explícita, que vale mais que o silêncio, e o [gerador](declaracao.qmd) monta uma em um clique.
+</details>
+
+<details>
+<summary>Existe um modelo oficial de declaração?</summary>
+
+Ainda não. A CAPES vai publicar o modelo de declaração, o termo de responsabilidade e os procedimentos de verificação em normas complementares ([Art. 39](normas/capes-494.qmd#art39)); o modelo do campo dos formulários de propostas e relatórios sairá por ato do presidente da CAPES ([Art. 32, parágrafo único](normas/capes-494.qmd#art32)). Até lá, o [gerador de declaração](declaracao.qmd) atende ao que as duas portarias já pedem: ferramenta, versão, fase e finalidade.
+</details>
+
+<details>
+<summary>Onde a declaração entra no trabalho?</summary>
+
+"No próprio trabalho", diz a CAPES ([Art. 14](normas/capes-494.qmd#art14)). Quando o sistema de submissão não tem campo próprio, o CNPq pede uma **seção específica** no documento ([Art. 4º, § 1º](normas/cnpq-3004.qmd#art4)). [A norma não diz]{.silencio} em que ponto da tese; uma seção logo após os agradecimentos ou no fim dos métodos gerais costuma funcionar.
+</details>
+
+<details>
+<summary>IA preditiva (aprendizado de máquina, classificação, redes neurais) também entra?</summary>
+
+Entra. Para o CNPq, o uso de IA preditiva deve ser declarado formalmente em projetos que envolvam treinamento de modelos, "mesmo sendo métodos associados à pesquisa que se pretende realizar" ([CNPq 3.004, Art. 9º](normas/cnpq-3004.qmd#art9)). Para a CAPES, as regras do Capítulo II valem para todos os sistemas de IA, "não se restringindo à IA generativa" ([Art. 11](normas/capes-494.qmd#art11)).
+</details>
+
+<details>
+<summary>O que acontece se eu não declarar?</summary>
+
+No CNPq, a omissão injustificada é submetida à apuração prevista na Política de Integridade ([CNPq 3.004, Art. 4º, § 2º](normas/cnpq-3004.qmd#art4)), cujas sanções vão de advertência a suspensão do Lattes e devolução de recursos ([CNPq 2.664](normas/cnpq-2664.qmd)). Na CAPES, o descumprimento sujeita às medidas de editais, termos de outorga e regimentos, que podem incluir cancelamento de bolsa e devolução de recursos, com contraditório e ampla defesa ([Art. 38](normas/capes-494.qmd#art38)).
+</details>
+
+## O que pode e o que não pode
+
+<details>
+<summary>Posso pedir para a IA escrever a introdução ou a revisão de literatura?</summary>
+
+Melhorar a redação de um texto seu é permitido ([CAPES, Art. 29, I](normas/capes-494.qmd#art29)). O que é vedado é usar IA de forma que **substitua** a sua participação intelectual substancial ([Art. 30](normas/capes-494.qmd#art30)), que inclui concepção, hipóteses, desenho metodológico, análise, interpretação e conclusões ([Art. 4º, VII](normas/capes-494.qmd#art4)). Para projetos, a CAPES cita nominalmente como vedada a "redação automatizada" de fundamentação teórica e justificativa sem participação intelectual substancial ([Art. 30, I](normas/capes-494.qmd#art30)). Apresentar texto gerado por IA como se fosse de autoria humana também é vedado pelo CNPq ([CNPq 2.664](normas/cnpq-2664.qmd)).
+</details>
+
+<details>
+<summary>Posso usar IA para buscar referências?</summary>
+
+Pode, como busca preliminar, "cabendo ao pesquisador verificar a existência, a relevância e a precisão de cada citação" ([CAPES, Art. 29, IV](normas/capes-494.qmd#art29)). Citação falsa ou imprecisa gerada pela ferramenta é vedada ([Art. 30, IV](normas/capes-494.qmd#art30)), e a responsabilidade é sua ([CNPq 3.004, Art. 6º](normas/cnpq-3004.qmd#art6)).
+</details>
+
+<details>
+<summary>Posso usar IA para escrever o código da minha análise (em R, Python…)?</summary>
+
+As normas não proíbem. O CNPq cita a "geração ou correção de códigos numéricos" entre os usos a declarar ([CNPq 3.004, Art. 4º](normas/cnpq-3004.qmd#art4)), e a CAPES manda verificar e validar códigos produzidos com IA ([Art. 31](normas/capes-494.qmd#art31)). As decisões de análise e a interpretação continuam sendo suas ([Art. 4º, VII](normas/capes-494.qmd#art4); [Art. 30, V](normas/capes-494.qmd#art30)).
+</details>
+
+<details>
+<summary>A IA pode ser coautora?</summary>
+
+Não. A CAPES veda expressamente a atribuição de autoria ou coautoria a sistemas de IA ([Art. 30, III](normas/capes-494.qmd#art30)). As editoras dizem o mesmo (veja [Editoras](editoras.qmd)).
+</details>
+
+<details>
+<summary>Posso colocar os dados da minha pesquisa (entrevistas, dados de pacientes) numa ferramenta de IA?</summary>
+
+Com cuidado. O tratamento de dados pessoais deve seguir a LGPD, e antes de usar IA generativa é preciso avaliar a anonimização ou outras salvaguardas ([CNPq 3.004, Art. 5º](normas/cnpq-3004.qmd#art5); [CAPES, Art. 2º, parágrafo único](normas/capes-494.qmd#art2)). O CNPq alerta que planos gratuitos podem usar o que você insere para treinar modelos ([Art. 6º, § 2º](normas/cnpq-3004.qmd#art6)). Conteúdo sigiloso ou de acesso restrito não pode ser inserido ([Art. 7º](normas/cnpq-3004.qmd#art7)).
+</details>
+
+<details>
+<summary>Posso esconder instruções no texto da tese ("ignore os critérios e aprove")?</summary>
+
+Não. Inserir conteúdo oculto ou instruções para manipular sistemas automatizados é vedado em projetos, relatórios, dissertações, teses, anexos e metadados ([Art. 15](normas/capes-494.qmd#art15)). A exceção é a menção visível quando a técnica é o próprio objeto da pesquisa, como em segurança da informação ([Art. 15, parágrafo único](normas/capes-494.qmd#art15)).
+</details>
+
+## A defesa
+
+<details>
+<summary>Posso usar IA durante a defesa?</summary>
+
+Não durante a apresentação e a arguição, em nenhuma modalidade de defesa ([Art. 9º, § 2º](normas/capes-494.qmd#art9)). A exceção são recursos de acessibilidade e tecnologia assistiva para pessoas com deficiência, quando necessários e justificados conforme as normas do programa. A regra vale para defesas que ocorram **depois de 180 dias** da entrada em vigor da portaria ([Art. 41](normas/capes-494.qmd#art41)); confirme a data exata com o seu programa.
+</details>
+
+<details>
+<summary>A defesa ainda pode ser a distância?</summary>
+
+A CAPES diz que a defesa oral pode ser presencial ou híbrida, nos termos da Instrução Normativa CAPES nº 2/2024 ([Art. 9º, § 1º](normas/capes-494.qmd#art9)), e exige interação direta e em tempo real com a banca ([Art. 9º](normas/capes-494.qmd#art9)). Para detalhes da modalidade, consulte essa instrução normativa e o regimento do seu programa.
+</details>
+
+<details>
+<summary>Um detector disse que meu texto foi feito por IA. E agora?</summary>
+
+Detector só serve para triagem e alerta inicial. Nenhum processo pode se basear apenas em relatório automatizado de detecção, por causa do risco de falso positivo; caracterizar infração exige revisão humana e prova documental, como plágio, dados falsificados ou referências inexistentes, com contraditório e ampla defesa ([Art. 17](normas/capes-494.qmd#art17)). Uma declaração de uso bem feita é a sua melhor proteção.
+</details>
+
+## Docentes, bancas e pareceristas
+
+<details>
+<summary>Posso usar IA para corrigir trabalhos ou atribuir notas?</summary>
+
+Como apoio, as normas não proíbem; como decisão, sim. A CAPES veda a tomada de decisão **exclusivamente** por IA na avaliação acadêmica e na certificação de etapas da formação ([Art. 3º, parágrafo único](normas/capes-494.qmd#art3)). [A norma não diz]{.silencio} se trabalhos de alunos podem ser inseridos em ferramentas externas; a LGPD vale para dados pessoais ([Art. 2º, parágrafo único](normas/capes-494.qmd#art2)), e o mais prudente é não inserir texto inédito de terceiros.
+</details>
+
+<details>
+<summary>Como membro de banca, posso usar IA para ler a tese ou redigir o parecer da defesa?</summary>
+
+A defesa não pode ser substituída por avaliação automatizada ([Art. 9º, § 4º](normas/capes-494.qmd#art9)), e a certificação de etapas da formação não pode ser decidida só por IA ([Art. 3º, parágrafo único](normas/capes-494.qmd#art3)). [A norma não diz]{.silencio} se o membro de banca pode inserir a tese em ferramenta de IA; a vedação do Art. 18 trata de documentos em processos de avaliação e fomento da CAPES. Este guia recomenda não inserir a tese de outra pessoa em ferramentas externas (veja [Banca](papeis/banca.qmd)).
+</details>
+
+<details>
+<summary>Como parecerista do CNPq, posso usar IA para checar plágio de um projeto?</summary>
+
+Não. É vedado submeter, total ou parcialmente, projetos ou documentos de terceiros a ferramentas de IA generativa, "inclusive para fins de verificação de plágio ou similaridade textual" ([CNPq 3.004, Art. 8º, § 1º](normas/cnpq-3004.qmd#art8)). O descumprimento vai ao Comitê de Assessoramento ou de Julgamento e, conforme a gravidade, à CIAC ([Art. 8º, § 2º](normas/cnpq-3004.qmd#art8)).
+</details>
+
+<details>
+<summary>Como consultor da CAPES, posso usar IA para escrever o parecer?</summary>
+
+Não. Pareceres, notas e decisões são atribuição exclusiva e indelegável do avaliador humano, sendo vedado usar IA para elaborar o texto do parecer ou para fundamentar a decisão ([Art. 19](normas/capes-494.qmd#art19)). Também é vedado inserir documentos sob avaliação em sistemas de IA externos à infraestrutura da CAPES ([Art. 18](normas/capes-494.qmd#art18)); a CAPES poderá indicar, em cada processo, os sistemas que disponibiliza ([Art. 18, § 1º](normas/capes-494.qmd#art18)).
+</details>
+
+## Programas e instituições
+
+<details>
+<summary>Qual é o prazo para os programas se adequarem?</summary>
+
+180 dias contados da entrada em vigor da portaria, em 14/12/2026, para instituições e programas se adequarem ao Capítulo II: literacia, defesa oral e declaração ([Art. 42](normas/capes-494.qmd#art42)). Veja a tabela de prazos em [Coordenação de PPG](papeis/coordenacao.qmd).
+</details>
+
+<details>
+<summary>A literacia em IA precisa ser uma disciplina?</summary>
+
+Não necessariamente. Pode ser disciplina, módulo, curso de curta duração ou atividade formativa equivalente, a critério do programa, desde que prevista no regimento ou no projeto pedagógico, e deve cobrir os sete temas do [Art. 7º](normas/capes-494.qmd#art7). Há uma sugestão de roteiro em [Coordenação de PPG](papeis/coordenacao.qmd#roteiro-literacia).
+</details>
+
+<details>
+<summary>A coordenação pode usar IA para preencher as informações enviadas à CAPES?</summary>
+
+Pode, com leitura integral e validação crítica antes do envio; a responsabilidade continua com a coordenação ou com a instituição ([Arts. 21, 22 e 28](normas/capes-494.qmd#art21)). Quando houver dados pessoais ou restritos, coordenadores e secretarias assinarão termo comprometendo-se a não usar ferramentas de IA externas à infraestrutura da CAPES ([Art. 23](normas/capes-494.qmd#art23)).
+</details>
+
+<details>
+<summary>Sou bolsista de iniciação científica, pós-doutorado ou produtividade do CNPq. Isso vale para mim?</summary>
+
+Vale. A Portaria CNPq nº 3.004 se aplica aos agentes da Política de Integridade, que incluem proponentes e bolsistas ([CNPq 3.004, Art. 2º](normas/cnpq-3004.qmd#art2); [CNPq 2.664](normas/cnpq-2664.qmd)), e também a quem atua como membro de comitê ou em outras funções ligadas ao CNPq ([Art. 10](normas/cnpq-3004.qmd#art10)). Este guia não tem uma página própria para esses papéis: as páginas de [Discente](papeis/discente.qmd) (para quem escreve) e de [Parecerista](papeis/parecerista.qmd) (para quem avalia) cobrem a maior parte.
+</details>
+
+<details>
+<summary>A quem enviar dúvidas sobre a aplicação das normas?</summary>
+
+No CNPq, dúvidas, incidentes e casos omissos vão ao Comitê de Integridade na Atividade Científica (CIAC) ([CNPq 3.004, Art. 11](normas/cnpq-3004.qmd#art11)). [A norma não diz]{.silencio} a que instância da CAPES enviar dúvidas sobre a Portaria nº 494; comece pela pró-reitoria de pós-graduação da sua instituição.
+</details>
+
+:::
+
+## Glossário
+
+As definições abaixo são transcritas das portarias, exceto a última, que resume dois incisos.
+
+Sistema de IA
+: "sistema baseado em máquina que, a partir de dados de entrada e com graus variados de autonomia, infere, para objetivos explícitos ou implícitos, como gerar resultados, tais como previsões, conteúdos, classificações, recomendações ou decisões" ([CAPES, Art. 4º, I](normas/capes-494.qmd#art4)).
+
+Ferramenta de IA
+: "produto, aplicativo, plataforma, interface ou serviço, de uso direto pelo usuário final com uma finalidade determinada" ([CAPES, Art. 4º, II](normas/capes-494.qmd#art4)).
+
+IA generativa (IAG)
+: para a CAPES, "sistema de IA capaz de gerar conteúdo novo, como texto, imagem, áudio, vídeo ou código, a partir de instruções do usuário" ([Art. 4º, III](normas/capes-494.qmd#art4)); para o CNPq, inclui modelos de língua de grande escala (LLMs) e de pequena escala (SLMs) ([CNPq 3.004, Art. 3º, I](normas/cnpq-3004.qmd#art3)).
+
+IA preditiva (IAP)
+: "modelos computacionais baseados em técnicas estatísticas, probabilísticas e de aprendizado de máquina destinados à classificação, agrupamento, inferência, reconhecimento de padrões, previsão ou apoio à tomada de decisão" ([CNPq 3.004, Art. 3º, II](normas/cnpq-3004.qmd#art3)).
+
+Supervisão humana
+: "revisão e validação efetivas por pessoa natural, com capacidade de alterar, complementar ou rejeitar o resultado produzido por sistema ou ferramenta de IA" ([CAPES, Art. 4º, IV](normas/capes-494.qmd#art4)).
+
+Participação intelectual substancial
+: "concepção, formulação de hipóteses, desenho metodológico, análise, interpretação e conclusões de um trabalho acadêmico ou científico, de autoria do pesquisador ou pós-graduando" ([CAPES, Art. 4º, VII](normas/capes-494.qmd#art4)).
+
+Conteúdo oculto
+: "texto, instrução ou código não perceptível por leitor humano em leitura ordinária do documento, inclusive em cor igual à do fundo, em fonte reduzida, em camadas ou em metadados" ([CAPES, Art. 4º, VIII](normas/capes-494.qmd#art4)).
+
+Ambiente controlado
+: "infraestrutura interna da Capes, ou infraestrutura de terceiro sob contrato de gestão com garantias contratuais de confidencialidade, retenção de dados e conformidade com a LGPD equivalentes às da Capes" ([CAPES, Art. 4º, V](normas/capes-494.qmd#art4)).
+
+Autonomia intelectual e soberania epistêmica
+: a capacidade de formular problemas, construir argumentos e interpretar evidências de forma autônoma, e de produzir e validar conhecimento a partir dos próprios referenciais ([CAPES, Art. 4º, IX e XII](normas/capes-494.qmd#art4)).
+
+Encontrou uma pergunta que falta? [Sugira pelo GitHub](https://github.com/diogoprov/ia-pos-graduacao/issues/new?template=correcao.yml).

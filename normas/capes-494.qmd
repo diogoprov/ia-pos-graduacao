@@ -1,6 +1,8 @@
 ---
 title: "Portaria CAPES nº 494, de 10 de dezembro de 2026"
 subtitle: "Diretrizes e normas operacionais para o uso de IA na pós-graduação *stricto sensu*, nos processos de avaliação e nos programas e projetos fomentados pela CAPES"
+description: "Texto integral e resumo da Portaria CAPES nº 494/2026, sobre IA na pós-graduação stricto sensu, na avaliação e no fomento."
+date-modified: 2026-12-18
 ---
 
 | | |
@@ -28,6 +30,10 @@ Ela também proíbe **conteúdo oculto** (texto invisível, instruções para ma
 ::: {.callout-note appearance="simple"}
 Transcrição do texto publicado no DOU, feita a partir do PDF disponibilizado pela CAPES. Os links "Art." levam direto a cada artigo. Em caso de divergência, vale a versão publicada no Diário Oficial.
 :::
+
+```{=html}
+<div id="ir-artigo"></div>
+```
 
 ::: {.texto-integral}
 {{< include _capes-494-texto.md >}}

@@ -1,0 +1,53 @@
+name: Política de IA de uma instituição
+description: Indique uma norma, política ou guia de IA de uma universidade ou instituição de pesquisa para entrar no mapa.
+title: "[Mapa] "
+labels: ["mapa"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado! Só entram no mapa documentos **oficiais e abertos ao público** (resolução, portaria, instrução normativa, guia ou política publicada pela instituição). Antes de entrar, o link é aberto e o documento é conferido.
+  - type: input
+    id: instituicao
+    attributes:
+      label: Instituição (nome e sigla)
+      placeholder: "ex.: Universidade Federal de Mato Grosso do Sul (UFMS)"
+    validations:
+      required: true
+  - type: input
+    id: municipio
+    attributes:
+      label: Município e UF da sede
+      placeholder: "ex.: Campo Grande/MS"
+    validations:
+      required: true
+  - type: input
+    id: documento
+    attributes:
+      label: Título e número do documento
+      placeholder: "ex.: Resolução nº 455-COUN/UFMS, de 2025"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link para o documento oficial
+      placeholder: "https://"
+    validations:
+      required: true
+  - type: dropdown
+    id: abrangencia
+    attributes:
+      label: A quem o documento se aplica
+      options:
+        - Toda a instituição
+        - Pós-graduação da instituição
+        - Um programa de pós-graduação
+        - Uma unidade (instituto, faculdade, escola)
+        - Outro
+    validations:
+      required: true
+  - type: textarea
+    id: obs
+    attributes:
+      label: Observações (opcional)

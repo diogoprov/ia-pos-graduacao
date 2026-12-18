@@ -1,6 +1,8 @@
 ---
 title: "Parecerista de projetos"
 subtitle: "Consultores *ad hoc*, comitês e comissões do CNPq e da CAPES"
+description: "O que pareceristas e consultores do CNPq e da CAPES podem e não podem fazer com ferramentas de IA."
+date-modified: 2026-12-18
 ---
 
 ::: {.em-uma-frase}
@@ -56,3 +58,5 @@ A Portaria nº 3.004 **não traz uma proibição geral** de qualquer uso de IA p
 ## Revisor de periódico?
 A revisão de manuscritos é regida pela política de cada editora, e elas convergem no mesmo ponto: **manuscrito sob revisão é confidencial**. Veja [Editoras](../editoras.qmd).
 :::
+
+{{< include _outros.md >}}

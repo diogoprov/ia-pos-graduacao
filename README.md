@@ -26,6 +26,8 @@ Os textos integrais foram transcritos das publicações oficiais e conferidos co
 
 ## O que mais o site tem
 
+- **Gerador de declaração:** formulário que monta, no navegador, a declaração de uso de IA no formato AIdIT, adaptado do [aplicativo de Drobniak et al.](https://github.com/szymekdr/AI_reporting) para atender à CAPES e ao CNPq.
+- **Perguntas frequentes e glossário:** respostas curtas com o artigo da norma; quando a norma não trata do ponto, isso é dito.
 - **Editoras:** resumo das políticas das editoras científicas, com os slides da palestra [*IA na redação científica*](https://provetelab.org/ia-escrita-cientifica/).
 - **Mapa institucional:** universidades e instituições de pesquisa com normas, políticas ou guias próprios sobre IA. Ao passar o mouse sobre um ponto, aparecem os links dos documentos.
 - **Leituras:** materiais recomendados, como o guia de Sampaio, Sabbatini e Limongi (2024) e o AIdIT (Drobniak et al. 2026).
@@ -35,6 +37,10 @@ Os textos integrais foram transcritos das publicações oficiais e conferidos co
 
 ```
 index.qmd               # "Qual é o seu papel?"
+faq.qmd                 # perguntas frequentes e glossário
+declaracao.qmd          # gerador de declaração (JavaScript em assets/declaracao.js)
+novidades.qmd           # histórico de atualizações
+assets/site.js          # texto dos artigos ao passar o mouse, botão copiar, tabelas no celular
 papeis/*.qmd            # uma página por papel
 normas/*.qmd            # visão geral e páginas de cada portaria
 normas/_*-texto.md      # transcrição das portarias (incluída nas páginas)
@@ -66,7 +72,7 @@ A cada push em `main`, o workflow `.github/workflows/publish.yml` renderiza o si
 
 ## Correções e sugestões
 
-Encontrou um erro, uma norma nova ou a política de IA da sua instituição? Abra uma [*issue*](https://github.com/diogoprov/ia-pos-graduacao/issues) com o link do documento oficial.
+Encontrou um erro, uma norma nova ou a política de IA da sua instituição? Use os formulários: [política de uma instituição](https://github.com/diogoprov/ia-pos-graduacao/issues/new?template=nova-instituicao.yml) ou [correção e sugestão](https://github.com/diogoprov/ia-pos-graduacao/issues/new?template=correcao.yml), sempre com o link do documento oficial.
 
 ## Aviso
 
@@ -79,6 +85,8 @@ Este guia foi feito com apoio de IA generativa. A declaração está na página 
 ## Como citar
 
 Provete DB (2026). *IA na pós-graduação: o que muda para você.* <https://provetelab.org/ia-pos-graduacao/>
+
+Cada versão publicada (*release*) é arquivada no Zenodo, com DOI. O GitHub também oferece a citação pronta em "Cite this repository", a partir do `CITATION.cff`.
 
 ## Licença
 

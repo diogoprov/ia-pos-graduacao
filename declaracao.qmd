@@ -1,0 +1,124 @@
+---
+title: "Gerador de declaração de uso de IA"
+subtitle: "Monte a declaração da sua tese, dissertação, artigo ou projeto no formato AIdIT, atendendo à CAPES e ao CNPq"
+description: "Formulário que monta, no navegador, a declaração de uso de inteligência artificial exigida pela Portaria CAPES nº 494/2026 (Art. 14) e pela Portaria CNPq nº 3.004/2026 (Art. 4º), no formato AIdIT."
+date-modified: 2026-12-18
+toc: false
+page-layout: full
+include-after-body:
+  - text: '<script src="assets/declaracao.js"></script>'
+---
+
+Preencha os campos e a declaração vai se formando ao lado. **Nada é enviado para servidor algum**: tudo roda no seu navegador, e o preenchimento fica guardado só neste navegador até você limpar.
+
+<details class="origem">
+<summary>De onde vem este formulário</summary>
+
+É uma adaptação do aplicativo do **AIdIT** (*AI disclosure for Improved Transparency*), de [Drobniak et al. (2026)](https://doi.org/10.1186/s41073-026-00230-1), cujo código está em [github.com/szymekdr/AI_reporting](https://github.com/szymekdr/AI_reporting). As categorias de uso são as do AIdIT, traduzidas, organizadas em três áreas (geração, refinamento e comparação de conteúdo) e nas categorias de contribuição do CRediT.
+
+O que foi acrescentado para o contexto brasileiro:
+
+- o tipo de trabalho, para a frase sair certa;
+- o uso de **tradução** em "Redação" (marcado com \*), que a CAPES cita expressamente ([Art. 29, II](normas/capes-494.qmd#art29));
+- as **etapas sem uso de IA**, que mostram à banca onde está a sua participação intelectual ([Art. 4º, VII](normas/capes-494.qmd#art4));
+- quem verificou e contra o quê ([CAPES, Art. 31](normas/capes-494.qmd#art31); [CNPq, Art. 6º](normas/cnpq-3004.qmd#art6));
+- a declaração sobre dados de terceiros ([CNPq, Art. 7º](normas/cnpq-3004.qmd#art7));
+- avisos quando falta algo que as normas exigem: ferramenta, versão e finalidade ([CAPES, Art. 14](normas/capes-494.qmd#art14); [CNPq, Art. 4º](normas/cnpq-3004.qmd#art4)).
+
+A CAPES ainda vai publicar o seu modelo oficial de declaração ([Art. 39](normas/capes-494.qmd#art39)). Quando sair, este gerador será ajustado.
+</details>
+
+```{=html}
+<form id="gerador-declaracao" class="gerador" onsubmit="return false">
+ <div class="gerador-grade">
+  <div class="gerador-campos">
+
+   <section>
+    <h2 class="gerador-h">1. O trabalho</h2>
+    <label class="campo">Tipo de trabalho
+     <select id="d-trabalho">
+      <option value="dissertacao">Dissertação</option>
+      <option value="tese">Tese</option>
+      <option value="artigo">Artigo</option>
+      <option value="projeto">Projeto</option>
+      <option value="relatorio">Relatório</option>
+      <option value="trabalho">Outro trabalho acadêmico</option>
+     </select>
+    </label>
+    <label class="chk forte"><input type="checkbox" id="d-negativa"> Não usei nenhuma ferramenta de IA neste trabalho</label>
+    <div id="d-embutidas-wrap" hidden>
+     <label class="chk"><input type="checkbox" id="d-embutidas"> Acrescentar: recursos de IA embutidos nos programas (corretor ortográfico, buscador) não puderam ser desativados</label>
+     <p class="dica">A CAPES considera também a IA embutida em plataformas, buscadores, tradutores e revisores de texto (<a href="normas/capes-494.html#art11">Art. 11</a>).</p>
+    </div>
+   </section>
+
+   <section id="d-bloco-ferr">
+    <h2 class="gerador-h">2. Ferramentas e usos</h2>
+    <p class="dica">Uma ficha por ferramenta. Marque cada uso: a área (geração, refinamento, comparação) e a categoria mostram a <strong>fase</strong> e a <strong>finalidade</strong> que o CNPq pede.</p>
+    <div id="d-ferramentas"></div>
+    <button type="button" id="d-add" class="btn btn-outline-primary btn-sm">+ Adicionar outra ferramenta</button>
+
+    <h2 class="gerador-h">3. Onde não houve IA</h2>
+    <div class="chk-grade">
+     <label class="chk"><input type="checkbox" name="semia" value="concepção do problema"> Concepção do problema</label>
+     <label class="chk"><input type="checkbox" name="semia" value="formulação das hipóteses"> Formulação das hipóteses</label>
+     <label class="chk"><input type="checkbox" name="semia" value="desenho metodológico e amostral"> Desenho metodológico e amostral</label>
+     <label class="chk"><input type="checkbox" name="semia" value="coleta de dados"> Coleta de dados</label>
+     <label class="chk"><input type="checkbox" name="semia" value="análise dos dados"> Análise dos dados</label>
+     <label class="chk"><input type="checkbox" name="semia" value="interpretação dos resultados"> Interpretação dos resultados</label>
+     <label class="chk"><input type="checkbox" name="semia" value="conclusões"> Conclusões</label>
+    </div>
+    <label class="campo">Outras etapas sem IA <input type="text" id="d-semia-outro" placeholder="ex.: trabalho de campo, identificação taxonômica"></label>
+
+    <h2 class="gerador-h">4. Verificação</h2>
+    <fieldset class="radios">
+     <legend>O conteúdo gerado ou modificado com IA foi verificado por uma pessoa?</legend>
+     <label class="chk"><input type="radio" name="verif" value="sim"> Sim, todo</label>
+     <label class="chk"><input type="radio" name="verif" value="embutidas"> Sim, exceto recursos de IA embutidos em programas, que não puderam ser supervisionados</label>
+     <label class="chk"><input type="radio" name="verif" value="nao"> Não</label>
+    </fieldset>
+    <label class="campo">Por quem <input type="text" id="d-quem" placeholder="ex.: pelo autor (A.B.C.) e revisado pela orientadora (D.E.F.)"></label>
+    <label class="campo">Contra o quê <input type="text" id="d-contra" placeholder="ex.: dados brutos, fontes primárias e execução do código"></label>
+
+    <h2 class="gerador-h">5. Dados, instruções e normas</h2>
+    <label class="chk"><input type="checkbox" id="d-sigilo"> Nenhum dado pessoal, sigiloso ou não publicado de terceiros foi inserido em ferramentas de IA</label>
+    <fieldset class="radios">
+     <legend>As instruções (prompts) representativas estão disponíveis?</legend>
+     <label class="chk"><input type="radio" name="prompts" value="apendice"> Sim, em apêndice</label>
+     <label class="chk"><input type="radio" name="prompts" value="solicitacao"> Sim, mediante solicitação</label>
+     <label class="chk"><input type="radio" name="prompts" value="nao"> Não</label>
+    </fieldset>
+    <fieldset class="radios">
+     <legend>Citar as normas atendidas</legend>
+     <label class="chk"><input type="checkbox" name="norma" value="ao Art. 14 da Portaria CAPES nº 494/2026"> Portaria CAPES nº 494/2026, Art. 14</label>
+     <label class="chk"><input type="checkbox" name="norma" value="ao Art. 4º da Portaria CNPq nº 3.004/2026"> Portaria CNPq nº 3.004/2026, Art. 4º</label>
+    </fieldset>
+    <label class="campo">Outros comentários (entram como estão) <textarea id="d-comentarios" rows="2"></textarea></label>
+   </section>
+  </div>
+
+  <div class="gerador-saida" role="region" aria-label="Declaração gerada" aria-live="polite">
+   <h2 class="gerador-h">Sua declaração</h2>
+   <textarea id="d-saida" rows="14" readonly aria-label="Declaração gerada"></textarea>
+   <ul id="d-avisos" class="gerador-avisos" hidden></ul>
+   <div class="gerador-botoes">
+    <button type="button" id="d-copiar" class="btn btn-primary">Copiar texto</button>
+    <button type="button" id="d-txt" class="btn btn-outline-primary">Baixar .txt</button>
+   </div>
+   <details class="gerador-mais">
+    <summary>Salvar e continuar depois</summary>
+    <p class="dica">O arquivo .json guarda o preenchimento para você retomar em outro computador ou guardar junto com a tese.</p>
+    <button type="button" id="d-json" class="btn btn-sm btn-outline-secondary">Salvar preenchimento (.json)</button>
+    <label class="btn btn-sm btn-outline-secondary">Carregar .json <input type="file" id="d-carregar" accept=".json,application/json" hidden></label>
+    <button type="button" id="d-limpar" class="btn btn-sm btn-outline-danger">Limpar tudo</button>
+   </details>
+  </div>
+ </div>
+</form>
+```
+
+## Onde colocar a declaração
+
+Na tese ou dissertação, numa seção própria, logo após os agradecimentos ou no fim do capítulo de métodos gerais. Quando o sistema de submissão não tiver campo próprio, o CNPq pede a declaração em seção específica no próprio documento ([Art. 4º, § 1º](normas/cnpq-3004.qmd#art4)). Em artigos, siga também as regras do periódico (veja [Editoras](editoras.qmd)).
+
+Não usou IA? Marque a primeira opção: a **declaração negativa** vale mais que o silêncio. Prefere um texto para editar à mão? Use o [modelo da página do discente](papeis/discente.qmd#modelo).

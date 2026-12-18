@@ -1,6 +1,8 @@
 ---
 title: "Docente e orientador"
 subtitle: "Orientar, avaliar e pesquisar com IA dentro das regras"
+description: "Como orientar, avaliar e pesquisar com IA dentro das Portarias CAPES nº 494/2026 e CNPq nº 3.004/2026."
+date-modified: 2026-12-18
 ---
 
 ::: {.em-uma-frase}
@@ -49,3 +51,5 @@ Quando você participa de uma banca ou emite um parecer, valem regras próprias:
 ## Para quem orienta
 Exigir a declaração converte "não use IA", que ninguém consegue fiscalizar, em "use e documente", que dá para verificar e ensinar. E ela protege o aluno numa arguição. As [leituras sugeridas](../leituras.qmd) trazem dois bons pontos de partida.
 :::
+
+{{< include _outros.md >}}

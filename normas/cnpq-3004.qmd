@@ -1,6 +1,8 @@
 ---
 title: "Portaria CNPq nº 3.004, de 16 de novembro de 2026"
 subtitle: "Diretrizes para o uso de modelos de Inteligência Artificial Generativa (IAG) e Inteligência Preditiva (IAP) na pesquisa científica apoiada pelo CNPq"
+description: "Texto integral e resumo da Portaria CNPq nº 3.004/2026, sobre o uso responsável de IA generativa e preditiva na pesquisa."
+date-modified: 2026-12-18
 ---
 
 | | |
@@ -23,6 +25,10 @@ subtitle: "Diretrizes para o uso de modelos de Inteligência Artificial Generati
 ::: {.callout-note appearance="simple"}
 Transcrição a partir da cópia do DOU indicada acima. Em caso de divergência, vale a versão certificada publicada no Diário Oficial.
 :::
+
+```{=html}
+<div id="ir-artigo"></div>
+```
 
 ::: {.texto-integral}
 {{< include _cnpq-3004-texto.md >}}

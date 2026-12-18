@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - assets/
   render:
     - "*.qmd"
     - "papeis/*.qmd"
@@ -13,7 +15,9 @@ website:
   site-url: https://provetelab.org/ia-pos-graduacao/
   repo-url: https://github.com/diogoprov/ia-pos-graduacao
   description: "O que as portarias da CAPES e do CNPq sobre inteligência artificial mudam para quem estuda, orienta, coordena, gere, avalia e emite pareceres na pós-graduação brasileira."
+  image: assets/og.png
   open-graph: true
+  twitter-card: true
   page-navigation: true
   back-to-top-navigation: true
   search:
@@ -33,20 +37,27 @@ website:
             href: normas/cnpq-3004.qmd
           - text: "Portaria CNPq nº 2.664/2026"
             href: normas/cnpq-2664.qmd
+      - text: "Perguntas frequentes"
+        href: faq.qmd
+      - text: "Gerador de declaração"
+        href: declaracao.qmd
       - text: "Editoras"
         href: editoras.qmd
       - text: "Mapa institucional"
         href: mapa.qmd
-      - text: "Leituras"
-        href: leituras.qmd
-      - text: "Sobre"
-        href: sobre.qmd
-    right:
-      - text: "Acessos"
-        href: acessos.qmd
+      - text: "Mais"
+        menu:
+          - text: "Leituras sugeridas"
+            href: leituras.qmd
+          - text: "Novidades e atualizações"
+            href: novidades.qmd
+          - text: "Sobre este guia"
+            href: sobre.qmd
+          - text: "Acessos ao site"
+            href: acessos.qmd
   page-footer:
     left: |
-      Material de orientação: **não substitui o texto oficial** das normas.
+      Material de orientação: **não substitui o texto oficial** das normas. · [Novidades](/novidades.qmd) · [Acessos](/acessos.qmd)
     right: |
       © Diogo B. Provete · [Biodiversity Synthesis Lab](https://provetelab.org) (UFMS) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br)
 
@@ -63,6 +74,7 @@ format:
     anchor-sections: true
     include-after-body:
       - text: |
+          <script src="/assets/site.js"></script>
           <script data-goatcounter="https://ia-pos-graduacao.goatcounter.com/count"
                   async src="//gc.zgo.at/count.js"></script>
 

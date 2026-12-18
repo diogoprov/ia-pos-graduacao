@@ -1,5 +1,7 @@
 ---
 title: "Leituras sugeridas"
+description: "Leituras sugeridas sobre o uso ético e responsável de IA na pesquisa e sobre como declarar esse uso."
+date-modified: 2026-12-18
 ---
 
 ## Para começar

@@ -1,9 +1,13 @@
 ---
 title: "Mapa das políticas institucionais"
 subtitle: "Universidades e instituições de pesquisa brasileiras com normas, políticas ou guias próprios sobre IA"
+description: "Mapa das universidades e instituições de pesquisa brasileiras com normas, políticas ou guias próprios sobre inteligência artificial."
+date-modified: 2026-12-18
 ---
 
-Passe o mouse sobre um ponto para ver os documentos da instituição e clique no link para abri-los. Os estados estão coloridos pelo número de documentos encontrados.
+Toque num ponto (ou passe o mouse sobre ele) para ver os documentos da instituição e abra o link. Os estados estão coloridos pelo número de documentos **encontrados e conferidos**: um estado sem cor não quer dizer que nenhuma instituição dele tenha política, só que ainda não encontramos ou não conseguimos conferir.
+
+Conhece uma política que falta? [Envie pelo formulário do GitHub](https://github.com/diogoprov/ia-pos-graduacao/issues/new?template=nova-instituicao.yml) com o link do documento oficial.
 
 ```{r}
 #| label: dados
@@ -92,7 +96,7 @@ m <- leaflet(options = leafletOptions(minZoom = 3, maxZoom = 10)) |>
                    popupOptions = popupOptions(maxWidth = 340, closeOnClick = TRUE)) |>
   addLegend("bottomright", pal = pal, values = estados$n_docs,
             title = "Documentos<br>por estado", opacity = .9,
-            labFormat = function(type, cuts, p) c("0", "1", "2–3", "4–5", "6 ou mais")) |>
+            labFormat = function(type, cuts, p) c("nenhum encontrado", "1", "2–3", "4–5", "6 ou mais")) |>
   setView(lng = -52, lat = -15, zoom = 4)
 
 # Abre o popup ao passar o mouse, para que o link fique clicável
@@ -117,6 +121,9 @@ Contornos estaduais e sedes municipais: pacote [geobr](https://ipeagit.github.io
 
 ## Todos os documentos
 
+<details class="tabela-docs">
+<summary>Ver a lista completa dos documentos</summary>
+
 ```{r}
 #| label: tabela
 #| results: asis
@@ -130,3 +137,5 @@ knitr::kable(tab, format = "pipe")
 cat(sprintf("\n\n*Links conferidos em %s.*\n",
             format(as.Date(max(docs$verificado_em)), "%d/%m/%Y")))
 ```
+
+</details>

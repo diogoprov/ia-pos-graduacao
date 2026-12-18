@@ -1,6 +1,8 @@
 ---
 title: "Gestão"
 subtitle: "Reitoria, pró-reitorias e direção de institutos, faculdades e escolas"
+description: "O que reitorias, pró-reitorias e direções de institutos precisam fazer diante das portarias da CAPES e do CNPq sobre IA."
+date-modified: 2026-12-18
 ---
 
 ::: {.em-uma-frase}
@@ -56,3 +58,5 @@ O acompanhamento deve incluir a IA **embutida** em plataformas, bases de dados, 
 ## Direção de institutos e faculdades
 Muitas das medidas acima acontecem, na prática, na unidade: é lá que estão os colegiados de curso, as secretarias que alimentam os dados para a CAPES e as bancas. Algumas unidades já publicaram normas próprias, como a ENSP/Fiocruz e a Faculdade de Direito da USP (veja o [mapa](../mapa.qmd)).
 :::
+
+{{< include _outros.md >}}

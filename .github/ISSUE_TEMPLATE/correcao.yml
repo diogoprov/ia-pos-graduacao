@@ -1,0 +1,22 @@
+name: Correção ou sugestão
+description: Aponte um erro, uma informação desatualizada ou sugira uma melhoria no guia.
+title: "[Correção] "
+labels: ["correção"]
+body:
+  - type: input
+    id: pagina
+    attributes:
+      label: Página do guia
+      placeholder: "https://provetelab.org/ia-pos-graduacao/..."
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que está errado ou pode melhorar
+    validations:
+      required: true
+  - type: input
+    id: fonte
+    attributes:
+      label: Fonte oficial que sustenta a correção (link)

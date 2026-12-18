@@ -1,6 +1,8 @@
 ---
 title: "Discente"
 subtitle: "Mestrado e doutorado: o que você pode fazer com IA, o que precisa declarar e como fica a defesa"
+description: "O que mestrandos e doutorandos podem fazer com IA, o que precisam declarar na tese ou dissertação e como fica a defesa, segundo a CAPES e o CNPq."
+date-modified: 2026-12-18
 ---
 
 ::: {.em-uma-frase}
@@ -82,6 +84,11 @@ subtitle: "Mestrado e doutorado: o que você pode fazer com IA, o que precisa de
 
 A CAPES ainda vai publicar o seu modelo oficial de declaração ([Art. 39](../normas/capes-494.qmd#art39)). Até lá, o modelo abaixo atende ao mesmo tempo o [Art. 14 da Portaria CAPES nº 494](../normas/capes-494.qmd#art14) (sistemas e finalidade) e o [Art. 4º da Portaria CNPq nº 3.004](../normas/cnpq-3004.qmd#art4) (ferramenta, versão, fase e finalidade). Ele segue a lógica do framework **AIdIT** (*AI disclosure for Improved Transparency*; [Drobniak et al. 2026](https://doi.org/10.1186/s41073-026-00230-1)) e foi apresentado na palestra [*IA na redação científica*](https://provetelab.org/ia-escrita-cientifica/).
 
+::: {.callout-tip appearance="simple"}
+## Prefere preencher um formulário?
+O [**gerador de declaração**](../declaracao.qmd) monta o texto a partir das suas respostas, no formato AIdIT, e avisa quando falta algo que a CAPES ou o CNPq exigem.
+:::
+
 Sugestão de lugar: uma seção própria logo após os agradecimentos, ou no fim do capítulo de métodos gerais.
 
 ::: {.modelo-declaracao}
@@ -112,3 +119,5 @@ Drobniak SM et al. (2026). *A systematic map of generative AI guidelines and rep
 ## E quando for publicar?
 
 As portarias não substituem a política do periódico. Veja [o que as editoras exigem](../editoras.qmd).
+
+{{< include _outros.md >}}

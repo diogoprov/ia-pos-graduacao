@@ -1,11 +1,14 @@
 ---
 title: "As normas, lado a lado"
 subtitle: "O que cada portaria exige, de quem, e onde as três se sobrepõem"
+description: "Comparação lado a lado das Portarias CNPq nº 2.664/2026, CNPq nº 3.004/2026 e CAPES nº 494/2026 sobre inteligência artificial."
+date-modified: 2026-12-18
 ---
 
 Em 2026 saíram três normas federais que mudam o uso de inteligência artificial na pesquisa e na pós-graduação. Elas **se somam**: um doutorando com bolsa CNPq que defende num programa avaliado pela CAPES está sob as três ao mesmo tempo.
 
-| | [CNPq nº 2.664/2026](cnpq-2664.qmd) | [CNPq nº 3.004/2026](cnpq-3004.qmd) | [CAPES nº 494/2026](capes-494.qmd) |
+::: {.empilhar}
+| Aspecto | [CNPq nº 2.664/2026](cnpq-2664.qmd) | [CNPq nº 3.004/2026](cnpq-3004.qmd) | [CAPES nº 494/2026](capes-494.qmd) |
 |---|---|---|---|
 | **O que é** | Política de Integridade na Atividade Científica | Diretrizes para IA generativa e preditiva na pesquisa | Diretrizes para IA na pós-graduação, na avaliação e no fomento |
 | **Vigência** | 7 dias úteis após 11/03/2026 | 18/11/2026 | 14/12/2026 (+180 dias para os programas) |
@@ -19,12 +22,30 @@ Em 2026 saíram três normas federais que mudam o uso de inteligência artificia
 | **Detectores de IA** | — | — | Só triagem; nada de processo baseado só em detector (Art. 17) |
 | **Conteúdo oculto** | — | — | Proibido inserir texto ou instruções ocultas para manipular sistemas (Art. 15) |
 | **Sanções** | Advertência a suspensão do Lattes e devolução de recursos (Arts. 33 e 34) | Omissão vai à apuração da 2.664; parecerista responde ao CA/CJ e à CIAC (Arts. 4º e 8º) | As de editais, termos de outorga e regimentos: cancelamento de bolsa, devolução de recursos, suspensão de programas CAPES (Art. 38) |
+:::
 
 ## Onde elas mais se diferenciam
 
 - **Quanto detalhe declarar.** A CNPq nº 3.004 é a mais exigente: pede a **versão** da ferramenta e a **fase** da pesquisa. Quem declara no padrão do CNPq cumpre também a CAPES e, em geral, as editoras.
 - **Quanto o parecerista pode usar.** A CAPES proíbe expressamente usar IA para **redigir** o parecer (Art. 19). O CNPq proíbe pôr documentos de terceiros em IA generativa e diz que a avaliação humana não é substituível, mas não traz uma proibição geral de qualquer uso de IA pelo parecerista.
 - **Para onde a regra olha.** As do CNPq falam de **pesquisa e fomento**. A da CAPES é a primeira a falar de **formação**: literacia, defesa oral e acompanhamento dos efeitos da IA sobre as habilidades dos pós-graduandos (Art. 6º).
+
+## O que ainda falta publicar {#pendencias}
+
+As portarias já estão em vigor, mas deixam peças para atos posteriores. Este quadro é atualizado quando algo sai; veja também [Novidades](../novidades.qmd).
+
+::: {.empilhar}
+| O quê | Quem publica | Base | Situação em 18/12/2026 |
+|---|---|---|---|
+| Modelo de declaração de uso de IA em trabalhos acadêmicos | CAPES, em normas complementares | [CAPES, Art. 39](capes-494.qmd#art39) | Não localizado |
+| Modelo do campo "Declaração de Uso de Ferramentas de IA" e hipóteses de dispensa nos formulários de propostas e relatórios | Presidente da CAPES | [CAPES, Art. 32, parágrafo único](capes-494.qmd#art32) | Não localizado |
+| Termo de responsabilidade de coordenadores e secretarias | CAPES, em normas complementares | [CAPES, Arts. 23 e 39](capes-494.qmd#art23) | Não localizado |
+| Procedimentos de verificação | CAPES, em normas complementares | [CAPES, Art. 39](capes-494.qmd#art39) | Não localizado |
+| Aplicação a editais e instrumentos em curso | CAPES, por ato complementar | [CAPES, Art. 40](capes-494.qmd#art40) | Não localizado |
+| Sistemas de IA disponibilizados a avaliadores, em cada processo ou edital | CAPES | [CAPES, Art. 18, § 1º](capes-494.qmd#art18) | Depende de cada edital |
+:::
+
+"Não localizado" quer dizer que este guia não encontrou o ato até a data indicada. Se você souber de um ato publicado, [avise pelo GitHub](https://github.com/diogoprov/ia-pos-graduacao/issues/new?template=correcao.yml).
 
 ::: {.callout-tip appearance="simple"}
 ## E as editoras?

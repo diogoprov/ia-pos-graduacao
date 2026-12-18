@@ -1,6 +1,8 @@
 ---
 title: "E as editoras?"
 subtitle: "As portarias valem para a pesquisa e a formação; o periódico tem as suas próprias regras"
+description: "O que as grandes editoras científicas exigem sobre IA e como conciliar com as portarias da CAPES e do CNPq."
+date-modified: 2026-12-18
 ---
 
 As normas da CAPES e do CNPq **não substituem** a política do periódico onde você vai publicar: as duas se somam. Este resumo vem do bloco 2 da palestra [*IA na redação científica: ética, regras editoriais e boas práticas de reporte*](https://provetelab.org/ia-escrita-cientifica/), que traz as citações literais e os links para cada política.
@@ -15,23 +17,27 @@ Elsevier, Springer Nature, Wiley, Taylor & Francis e Sage concordam em três coi
 
 Onde elas **divergem** é justamente no que mais pesa no dia a dia: *o que* precisa ser declarado, *onde* e *com que detalhe*.
 
-| | IA como autor | Onde declarar | Revisão por pares |
+::: {.empilhar}
+| Editora | IA como autor | Onde declarar | Revisão por pares |
 |---|---|---|---|
 | **Elsevier** | Não listar nem citar como autor | Seção própria, com texto padronizado | Não subir manuscrito a ferramenta de IA |
 | **Springer Nature** | Atribuir autoria a IA é "vermelho" | Declaração transparente do uso | Apoio permitido, **sem** subir conteúdo a ferramentas públicas |
 | **Wiley** | Direito autoral exige autoria humana | Conforme o FAQ de declaração de uso | Manuscrito sob revisão não pode ser subido, nem em parte |
 | **Taylor & Francis** | Ver política de autoria | Declaração na submissão ou nos métodos | — |
 | **Sage** | — | Métodos ou agradecimentos | Parecer gerado por IA é descartado |
+:::
 
 *Páginas oficiais das editoras, consultadas em setembro de 2026. Os links estão no slide de referências da palestra.*
 
 ## Portarias × editoras: quem exige mais?
 
+::: {.empilhar}
 | Situação | Editoras | CAPES e CNPq |
 |---|---|---|
 | **Correção gramatical simples** | A Elsevier dispensa declaração para "basic checks of grammar, spelling and punctuation" | O CNPq pede declarar **qualquer** uso, inclusive "apoio à revisão gramatical" ([Art. 4º, III](normas/cnpq-3004.qmd#art4)) |
 | **Código de análise** | Em geral, declarar nos métodos | O CNPq cita "geração de códigos numéricos" nominalmente ([Art. 4º](normas/cnpq-3004.qmd#art4)) |
 | **Versão da ferramenta** | Varia | O CNPq exige, "quando disponível" ([Art. 4º, I](normas/cnpq-3004.qmd#art4)) |
+:::
 
 **Regra prática:** declare no padrão do CNPq (ferramenta, versão, fase e finalidade). Assim você cumpre as portarias e, em geral, também o periódico. Na dúvida, siga a política mais restritiva e **anote a data** em que consultou cada política, porque elas mudam.
 

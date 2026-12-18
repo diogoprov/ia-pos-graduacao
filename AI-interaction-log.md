@@ -12,7 +12,7 @@ Este arquivo registra como a inteligência artificial foi usada para construir e
 
 ## Divisão do trabalho
 
-**Decidido pelo autor:** o objetivo do site; a página inicial organizada por "Qual é o seu papel?"; os papéis (incluindo a fusão de "revisor" e "parecerista" e a inclusão de diretores de institutos em "gestão"); as três portarias; o uso de Quarto, GitHub Pages e do pacote `geobr` (IPEA); o vínculo com a palestra *IA na redação científica*; o modelo de declaração para teses com referência ao AIdIT; a inclusão do e-book de Sampaio, Sabbatini e Limongi (2024); o contador de acessos; a retirada do mapa de fundo; a autorização de cada ação no repositório.
+**Decidido pelo autor:** o objetivo do site; a página inicial organizada por "Qual é o seu papel?"; os papéis (incluindo a fusão de "revisor" e "parecerista" e a inclusão de diretores de institutos em "gestão"); as três portarias; o uso de Quarto, GitHub Pages e do pacote `geobr` (IPEA); o vínculo com a palestra *IA na redação científica*; o modelo de declaração para teses com referência ao AIdIT; a inclusão do e-book de Sampaio, Sabbatini e Limongi (2024); o contador de acessos; a retirada do mapa de fundo; as perguntas frequentes; a adaptação do aplicativo do AIdIT; o arquivamento no Zenodo e a autorização do repositório lá; a autorização de cada ação no repositório.
 
 **Feito pela IA, sob essas instruções:**
 
@@ -21,7 +21,9 @@ Este arquivo registra como a inteligência artificial foi usada para construir e
 - Adaptar o modelo de declaração de uso de IA do slide da palestra.
 - Buscar políticas institucionais de IA, abrir cada documento e montar `dados/instituicoes.csv`. Os que não puderam ser conferidos foram para `dados/pendentes.csv`.
 - Escrever o código: site em Quarto, estilos, mapa em R (`sf` e `leaflet`, contornos do `geobr`), contador do GoatCounter e workflow de publicação.
-- Auditar o site (acessibilidade, links e uso no celular) e propor melhorias.
+- Auditar o site (acessibilidade, links e uso no celular), propor melhorias e implementá-las.
+- Escrever as perguntas frequentes e o gerador de declaração, adaptado do aplicativo do AIdIT.
+- Preparar os metadados de arquivamento no Zenodo.
 
 ## Como o resultado foi conferido
 
@@ -59,6 +61,7 @@ Horários em UTC. As instruções do autor estão transcritas literalmente.
 | 17/12 23:32 | "Apaguei a branch, confira" | Conferido: só o `main` permanece. |
 | 18/12 00:06 | "Faça uma auditoria do site e me diga como ele pode ser melhorado, pense tanto nas informações quanto UX" | Auditoria de acessibilidade (axe, WCAG AA), dos 45 links externos e do uso no celular; recomendações por prioridade. |
 | 18/12 00:10 | "Crie um AI InTeraction log.md e guarde no repo publico" | Este arquivo. |
+| 18/12 00:15 | "Implemente as mudanças. Gostei dessa ideia da FAQ, para o modelo, tente adaptar o ShinyApp do repo do AIdiT. Ligue o site no Zenodo. Já autorizei o repo no Zenodo" | Melhorias da auditoria implementadas: descrições e imagem de prévia, contraste, cabeçalhos de tabela, navegação entre papéis, data de atualização, texto do artigo ao passar o mouse ou tocar, tabelas e página inicial para celular, mapa com legenda e formulário. Página de perguntas frequentes com glossário, escrita a partir do texto integral das portarias, com a marca "A norma não diz" onde elas silenciam. Gerador de declaração reescrito em JavaScript a partir da lógica do app Shiny do AIdIT (`code/app.R` do repositório `szymekdr/AI_reporting`, que não tem arquivo de licença: o código não foi copiado, só a taxonomia, traduzida e creditada). Quadro do que falta a CAPES publicar, roteiro de literacia e minuta para regimento (rotulados como sugestão do guia), página de novidades, formulários de *issue*. Metadados para o Zenodo (`.zenodo.json`, `CITATION.cff`) e primeira versão publicada. Testes no navegador: gerador, janelas dos artigos, celular e acessibilidade (axe). |
 
 ## Dados e privacidade
 
