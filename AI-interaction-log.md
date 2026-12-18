@@ -77,6 +77,7 @@ Horários em UTC. As instruções do autor estão transcritas literalmente.
 | 18/12 | "Confira o Behr & Menezes e o dataset do Zenodo" | Behr & Menezes: metadados conferidos na OpenAlex; os materiais no OSF exigem login (erro 401) e não foram lidos. Conjunto de dados de Santos et al. (Zenodo): planilha baixada e lida. Documentos apontados nela abertos nos sites oficiais: Resolução Unesp nº 13/2025, Portaria Unesp nº 125/2025 e Guia de Boas Práticas Científicas da USP (3ª ed.) conferidos e incluídos no mapa; Unifesp (erro 403) e UFRJ (Google Drive) registrados em `pendentes.csv`; Informação CAD nº 5/2025 da Unicamp lida e descartada por não ser norma. |
 | 18/12 | Link da Resolução nº 17/2025/PROPGPQ da Unifesp | O site exige verificação anti-robô; a tentativa de abri-lo com navegador automatizado foi bloqueada e não foi contornada. Documento não incluído até ser lido. |
 | 18/12 | PDF da Resolução nº 17/2025/PROPGPQ enviado pelo autor | PDF lido na íntegra (despacho de 11/12/2025 e resolução de 08/12/2025, com códigos verificadores do SEI). Incluído no mapa; retirado de `pendentes.csv`. |
+| 18/12 | PDF da revisão (2026) das Diretrizes sobre Integridade Acadêmica da UFRJ enviado pelo autor | Lido na íntegra. Não incluído no mapa: sem data de aprovação nem ato de publicação, com marcas de texto inacabado. Registrado em `pendentes.csv`; o PDF não foi publicado no repositório. |
 
 ## Dados e privacidade
 
