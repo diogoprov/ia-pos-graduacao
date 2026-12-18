@@ -70,6 +70,8 @@ Horários em UTC. As instruções do autor estão transcritas literalmente.
 | 18/12 00:39 | "Para que serviria o formulário do Google?" | Explicado: alternativa às *issues* do GitHub para quem não tem conta. |
 | 18/12 00:40 | "Veja o que o repo Brazilian tadpole fez nesse sentido, ele criou um modelo de issue que não exige conta do GitHub" | Repositório lido. Constatado que o modelo de lá também exige conta (o próprio site avisa); o que ele tem é formulário de *issue*, links pré-preenchidos e um bot que transforma a *issue* em *pull request*. Proposta de adaptação. |
 | 18/12 00:46 | "Implemente todos e inclua o meu endereço de e-mail diogo.provete@ufms.br" | Links pré-preenchidos no mapa (por instituição e por estado) e no rodapé ("Achou um erro nesta página?"); bot `sugestao-para-pr.yml` que registra a sugestão em `dados/sugestoes.csv` e abre PR, sem pôr nada no mapa automaticamente; e-mail institucional como via sem conta no GitHub. |
+| 18/12 | "Acrescente o About e tags no repositório" | Alteração recusada pelo ambiente (erro 403 em configurações do repositório); texto de descrição, site e tópicos entregue para o autor colar. |
+| 18/12 | "Gostei dessa página […] acho que podeis ter um subheading ou algo assim para literatura sobre uso de IA para pesquisa e na pós-graduação […] aceito sugestões" | Nova seção em *Leituras*. Cada referência (autores, título, revista, volume, páginas, DOI) conferida na OpenAlex; resumos escritos a partir dos resumos dos trabalhos, com o tipo de evidência indicado. |
 
 ## Dados e privacidade
 

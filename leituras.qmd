@@ -1,6 +1,6 @@
 ---
 title: "Leituras sugeridas"
-description: "Leituras sugeridas sobre o uso ético e responsável de IA na pesquisa e sobre como declarar esse uso."
+description: "Leituras sugeridas sobre o uso ético e responsável de IA na pesquisa, sobre como declarar esse uso e sobre os efeitos da IA na aprendizagem e na prática científica."
 date-modified: 2026-12-18
 ---
 
@@ -15,6 +15,56 @@ Um guia prático, em português e pensado para a realidade brasileira: explica c
 **Drobniak SM et al. (2026).** *A systematic map of generative AI guidelines and reporting in ecology and evolutionary biology: towards the framework of AI disclosure for Improved Transparency (AIdIT).* Research Integrity and Peer Review. [doi:10.1186/s41073-026-00230-1](https://doi.org/10.1186/s41073-026-00230-1)
 
 O framework **AIdIT** organiza a declaração por estágio da pesquisa e tipo de uso, e pede que se diga como a saída foi verificada. É a base do [modelo de declaração para teses e dissertações](papeis/discente.qmd#modelo) deste guia.
+
+## IA na pesquisa e na formação de pesquisadores {#pesquisa}
+
+O que se sabe, até aqui, sobre os efeitos do uso de IA em quem aprende e em quem faz ciência. O tipo de evidência vem indicado em cada item: um experimento controlado, um levantamento por questionário e um *preprint* ainda não revisado por pares não pesam o mesmo.
+
+### Aprender e persistir com IA
+
+**Liu G, Christian B, Dumbalska T, Bakker MA, Dubey R (2026).** *AI Assistance Reduces Persistence and Hurts Independent Performance.* Conference on Language Modeling (COLM 2026). [doi:10.52202/087202-0651](https://doi.org/10.52202/087202-0651) · [arXiv:2604.04721](https://arxiv.org/abs/2604.04721) · Reportagem: [Berkeley News](https://news.berkeley.edu/2026/10/09/using-ai-for-just-10-minutes-erodes-your-ability-to-persist-at-hard-things/)
+
+*Experimentos aleatorizados, 1.222 participantes.* Em tarefas de raciocínio matemático e de compreensão de texto, a ajuda da IA melhorou o desempenho enquanto estava disponível; sem ela, as pessoas foram pior e desistiram mais. Os autores atribuem o efeito ao hábito de esperar respostas imediatas, o que tira de quem aprende a experiência de resolver sozinho.
+
+**Bastani H, Bastani O, Sungu A, Ge H, Kabakcı Ö, Mariman R (2025).** *Generative AI without guardrails can harm learning: Evidence from high school mathematics.* PNAS 122(26): e2422633122. [doi:10.1073/pnas.2422633122](https://doi.org/10.1073/pnas.2422633122)
+
+*Experimento de campo, cerca de mil estudantes do ensino médio.* Com acesso ao GPT-4 as notas subiram; quando o acesso foi retirado, quem usou a versão sem salvaguardas foi pior do que quem nunca teve acesso. Uma versão desenhada como tutor, que não entrega a resposta pronta, praticamente eliminou esse prejuízo: o desenho do uso importa.
+
+**Kosmyna N et al. (2025).** *Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task.* arXiv. [doi:10.48550/arXiv.2506.08872](https://doi.org/10.48550/arXiv.2506.08872)
+
+*Preprint, 54 participantes (18 na última sessão), com eletroencefalografia.* Quem escreveu redações com um LLM mostrou menor conectividade cerebral que quem usou buscador ou nenhuma ferramenta, menor sensação de autoria do texto e mais dificuldade para citar o que acabara de escrever. Amostra pequena e ainda sem revisão por pares: leia como sinal, não como conclusão.
+
+**Lee H-P et al. (2025).** *The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers.* CHI 2025. [doi:10.1145/3706598.3713778](https://doi.org/10.1145/3706598.3713778)
+
+*Levantamento, 319 profissionais e 936 exemplos de uso.* Quanto mais a pessoa confia na IA, menos pensamento crítico relata aplicar; quanto mais confia em si mesma, mais. O trabalho crítico muda de natureza: passa a ser verificar, integrar e supervisionar o que a ferramenta produz.
+
+### IA na prática da ciência
+
+**Messeri L, Crockett MJ (2024).** *Artificial intelligence and illusions of understanding in scientific research.* Nature 627: 49–58. [doi:10.1038/s41586-024-07146-0](https://doi.org/10.1038/s41586-024-07146-0)
+
+*Perspectiva.* Discute como a confiança em ferramentas de IA pode dar a cientistas a ilusão de entender mais do que entendem e estreitar as perguntas e os métodos de uma área.
+
+**Hao Q, Xu F, Li Y, Evans JA (2026).** *Artificial intelligence tools expand scientists' impact but contract science's focus.* Nature 649: 1237–1243. [doi:10.1038/s41586-025-09922-y](https://doi.org/10.1038/s41586-025-09922-y)
+
+*Análise bibliométrica em larga escala.* Como diz o título: o uso de ferramentas de IA amplia o impacto individual de quem as usa (mais publicações e citações), mas a ciência feita com elas se concentra num conjunto mais estreito de temas.
+
+**Kobak D, González-Márquez R, Horvát E-Á, Lause J (2025).** *Delving into LLM-assisted writing in biomedical publications through excess vocabulary.* Science Advances 11(27): eadt3813. [doi:10.1126/sciadv.adt3813](https://doi.org/10.1126/sciadv.adt3813)
+
+*Análise de mais de 15 milhões de resumos do PubMed (2010–2024).* O aumento abrupto de certas palavras de estilo indica que pelo menos 13,5% dos resumos de 2024 passaram por um LLM, chegando a 40% em alguns subconjuntos.
+
+### Na pós-graduação e na avaliação por pares
+
+**Nordling L (2026).** *AI and the PhD student: friend or foe?* Nature 651: 842–844. [doi:10.1038/d41586-026-00843-y](https://doi.org/10.1038/d41586-026-00843-y)
+
+*Reportagem.* Sobre o uso de IA por doutorandos na escrita, na programação e na busca de literatura, e o que isso significa para a formação de quem pesquisa.
+
+**Van Noorden R, Perkel JM (2023).** *AI and science: what 1,600 researchers think.* Nature 621: 672–675. [doi:10.1038/d41586-023-02980-0](https://doi.org/10.1038/d41586-023-02980-0)
+
+*Levantamento com cerca de 1.600 pesquisadores.* Como cientistas usavam IA e o que esperavam e temiam dela.
+
+**Hosseini M, Horbach SPJM (2023).** *Fighting reviewer fatigue or amplifying bias? Considerations and recommendations for use of ChatGPT and other large language models in scholarly peer review.* Research Integrity and Peer Review 8: 4. [doi:10.1186/s41073-023-00133-5](https://doi.org/10.1186/s41073-023-00133-5)
+
+*Ensaio com recomendações.* Riscos e cuidados no uso de LLMs na avaliação por pares; útil para quem emite parecer (veja também a página de [pareceristas](papeis/parecerista.qmd)).
 
 ## A palestra que deu origem a este guia
 
