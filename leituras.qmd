@@ -70,6 +70,10 @@ O que se sabe, até aqui, sobre os efeitos do uso de IA em quem aprende e em que
 
 *Ensaio para docentes.* Propõe um plano de poucos minutos por semana para o professor se manter atualizado sobre IA (ler, experimentar e refletir), sem precisar adotá-la, e recomenda cuidado com os próprios dados ao testar ferramentas.
 
+**AAUP – Committee on Technology and Higher Education (2026).** *The State of AI in Higher Education.* American Association of University Professors, dezembro de 2026. [Página do relatório](https://www.aaup.org/reports-publications/aaup-policies-reports/topical-reports/state-ai-higher-education)
+
+*Relatório baseado em questionário qualitativo com pouco mais de 200 docentes associados, de tempo integral e parcial (taxa de resposta de cerca de 10%; não generalizável, como o próprio relatório adverte).* Descreve docentes que adotam a IA para "fazer mais com menos", diante de sobrecarga e de pouca participação nas decisões sobre tecnologia, e discute os efeitos sobre o ensino, a pesquisa e o trabalho docente.
+
 **Van Noorden R, Perkel JM (2023).** *AI and science: what 1,600 researchers think.* Nature 621: 672–675. [doi:10.1038/d41586-023-02980-0](https://doi.org/10.1038/d41586-023-02980-0)
 
 *Levantamento com cerca de 1.600 pesquisadores.* Como cientistas usavam IA e o que esperavam e temiam dela.
@@ -141,6 +145,22 @@ Pesquisas feitas no Brasil sobre o uso de IA na pós-graduação e sobre as norm
 ## O que isso significa para quem orienta {#orientadores}
 
 {{< include _quadro-orientadores.md >}}
+
+## Cursos sobre IA para docentes {#cursos}
+
+Cursos on-line e gratuitos oferecidos por empresas que desenvolvem ferramentas de IA. Os exemplos práticos usam as ferramentas da própria empresa; vale fazê-los com esse olhar crítico.
+
+**Anthropic – AI Fluency for Educators.** Claude Academy. [Página do curso](https://academy.claude.com/courses/ai-fluency-for-educators) (em inglês).
+
+*Curso de nível intermediário, com quatro aulas em vídeo e um teste final.* Voltado a docentes, designers instrucionais e gestores do ensino. Aplica o arcabouço de fluência em IA das "4 Ds" (delegação, descrição, discernimento e diligência) ao planejamento de disciplinas, objetivos de aprendizagem, materiais e avaliações, e trata de verificar o que a IA produz e documentar o seu papel.
+
+**Google for Education – Série do Google para educadores sobre ensino com IA.** [Página da série](https://edu.google.com/intl/ALL_br/learning-center/google-ai-educator-series/) (em português).
+
+*Sessões curtas, de 15 a 45 minutos, ao vivo ou no próprio ritmo, com selos digitais.* Inclui o ensino superior. Introduz o letramento em IA e o uso responsável com foco no Gemini e no Gemini Notebook.
+
+**Grow with Google – Generative AI for Educators with Gemini.** [Página do curso](https://grow.google/ai-for-educators/) (em inglês).
+
+*Curso no próprio ritmo, com certificado.* Pensado para professores da educação básica (anos finais do fundamental e ensino médio), mas útil como introdução: o que é a IA generativa, seus limites e como usá-la com responsabilidade no preparo de aulas.
 
 ## A palestra que deu origem a este guia
 

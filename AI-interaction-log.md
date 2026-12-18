@@ -90,6 +90,7 @@ Horários em UTC. As instruções do autor estão transcritas literalmente.
 | 18/12 | "O link da Unesp no pendências era de uma pós lato sensu. O da Embrapa não abre e também não está no escopo do site" | As duas linhas de `pendentes.csv` passaram para fora do escopo, com o motivo informado pelo autor. |
 | 18/12 | "Atualize o pendentes" | Revisão de todas as linhas. Nova busca achou a Deliberação CONSU-A-005/2026 da Unicamp (texto oficial lido na página da Procuradoria Geral), que entrou no mapa. A pista da Unicamp passou a ser a regulamentação prevista no art. 7º; o link do Brasil Participativo (Unifesp) está inativo; UFRJ e UFF sem novidade. |
 | 18/12 | Sugestão de leituras: Nature d41586-025-03572-w e Chronicle "Your students need an AI-aware professor" | Nature: metadados conferidos no OpenAlex (Sen Gupta 2025, 647:27–28); texto integral não acessível (login), descrição baseada em resumos encontrados na busca. Chronicle: site bloqueia acesso automático (403); autor e data conferidos em duas fontes da busca. Ambos entraram em Leituras. |
+| 18/12 | Pedido de subseção com cursos sobre IA para docentes (Claude Academy, Grow with Google, Google for Education) e o relatório da AAUP | As quatro páginas foram abertas e lidas (a da Academy pelo conector da Claude Academy). Nova seção "Cursos sobre IA para docentes" em Leituras, com os três cursos e um aviso de que são de empresas de IA; o relatório da AAUP, que não é curso, foi para "Na pós-graduação e na avaliação por pares". Link na página de docentes. |
 
 ## Dados e privacidade
 
