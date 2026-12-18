@@ -80,6 +80,7 @@ Horários em UTC. As instruções do autor estão transcritas literalmente.
 | 18/12 | PDF da revisão (2026) das Diretrizes sobre Integridade Acadêmica da UFRJ enviado pelo autor | Lido na íntegra. Não incluído no mapa: sem data de aprovação nem ato de publicação, com marcas de texto inacabado. Registrado em `pendentes.csv`; o PDF não foi publicado no repositório. |
 | 18/12 | PDF das Recomendações da CRIA/UFRJ e notícias do Conexão UFRJ (18/3/2026 e 23/9/2026) enviados pelo autor | Lidos. As notícias oficiais confirmam que a revisão das Diretrizes ainda é minuta em consulta pública e que as recomendações da CRIA são consultivas. UFRJ segue em `pendentes.csv`; nenhum PDF foi publicado no repositório. |
 | 18/12 | Link do regulamento do PPG em Zoologia (Museu Nacional/UFRJ) | Não aberto: o certificado TLS do site não pôde ser verificado, e a verificação não foi desativada. Registrado como pista em `pendentes.csv`. |
+| 18/12 | PDF do regulamento do PPG em Zoologia (Museu Nacional/UFRJ) enviado pelo autor | Lido na íntegra (diretrizes de IA generativa do programa, 2026; declaração de uso ou de não uso obrigatória). Incluído no mapa como guia de programa, com o link oficial indicado pelo autor; o PDF não foi publicado no repositório. |
 
 ## Dados e privacidade
 
