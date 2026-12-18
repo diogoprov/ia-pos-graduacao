@@ -72,6 +72,7 @@ Horários em UTC. As instruções do autor estão transcritas literalmente.
 | 18/12 00:46 | "Implemente todos e inclua o meu endereço de e-mail diogo.provete@ufms.br" | Links pré-preenchidos no mapa (por instituição e por estado) e no rodapé ("Achou um erro nesta página?"); bot `sugestao-para-pr.yml` que registra a sugestão em `dados/sugestoes.csv` e abre PR, sem pôr nada no mapa automaticamente; e-mail institucional como via sem conta no GitHub. |
 | 18/12 | "Acrescente o About e tags no repositório" | Alteração recusada pelo ambiente (erro 403 em configurações do repositório); texto de descrição, site e tópicos entregue para o autor colar. |
 | 18/12 | "Gostei dessa página […] acho que podeis ter um subheading ou algo assim para literatura sobre uso de IA para pesquisa e na pós-graduação […] aceito sugestões" | Nova seção em *Leituras*. Cada referência (autores, título, revista, volume, páginas, DOI) conferida na OpenAlex; resumos escritos a partir dos resumos dos trabalhos, com o tipo de evidência indicado. |
+| 18/12 | "Busque os estudos brasileiros sobre IA na pós-graduação" | Busca na OpenAlex (palavras-chave em português e inglês, filtro de país). Selecionados 12 trabalhos com dados próprios ou análise documental; excluídas revisões bibliográficas sem dados. Metadados e desenho de cada estudo conferidos no registro completo da OpenAlex; resumos escritos a partir dos resumos dos trabalhos. |
 
 ## Dados e privacidade
 

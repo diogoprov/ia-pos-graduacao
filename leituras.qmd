@@ -66,6 +66,62 @@ O que se sabe, até aqui, sobre os efeitos do uso de IA em quem aprende e em que
 
 *Ensaio com recomendações.* Riscos e cuidados no uso de LLMs na avaliação por pares; útil para quem emite parecer (veja também a página de [pareceristas](papeis/parecerista.qmd)).
 
+## Estudos brasileiros {#brasil}
+
+Pesquisas feitas no Brasil sobre o uso de IA na pós-graduação e sobre as normas que vêm sendo publicadas. A lista saiu de uma busca na [OpenAlex](https://openalex.org) em 18 de dezembro de 2026 e não é exaustiva. Ficaram de fora as revisões bibliográficas sem dados próprios. Conhece um estudo que falta? [Sugira pelo formulário de correção](https://github.com/diogoprov/ia-pos-graduacao/issues/new?template=correcao.yml) ou por [e-mail](mailto:diogo.provete@ufms.br).
+
+### Com pós-graduandos e orientadores
+
+**Maciel RC, Lópes C (2026).** *Admissibilidade condicionada da inteligência artificial generativa na Pós-Graduação em Educação: critérios éticos, formativos e institucionais.* Práxis Educativa 21. [doi:10.5212/praxeduc.v.21.26948.082](https://doi.org/10.5212/praxeduc.v.21.26948.082)
+
+*Estudo qualitativo, 24 orientadores e pós-graduandos de dois programas de Educação de universidades públicas.* Os participantes não aceitam nem recusam a IA em bloco: admitem seu uso na dissertação e na tese sob condições (éticas, formativas e institucionais), que os autores chamam de *admissibilidade condicionada*.
+
+**Santos AAL, Ramos ASM, Andrade APV (2025).** *Uso ético do ChatGPT na pesquisa acadêmica: um estudo qualitativo com estudantes de pós-graduação em Administração.* Gestão.Org 23: 1–18. [doi:10.51359/1679-1827.2025.266173](https://doi.org/10.51359/1679-1827.2025.266173)
+
+*Estudo qualitativo, pós-graduandos em Administração de uma universidade federal.* Plágio, confiabilidade das informações e direitos autorais aparecem como preocupações; transparência algorítmica, proteção de dados e o "efeito Mateus" quase não são percebidos.
+
+**Torres RG (2025).** *Percepções sobre uso da inteligência artificial generativa de textos na escrita acadêmica: uma análise sobre diretrizes e autoria no contexto da pós-graduação em ensino de ciências e matemática da UNICAMP.* Dissertação de mestrado, Unicamp. [doi:10.47749/t/unicamp.2025.1517941](https://doi.org/10.47749/t/unicamp.2025.1517941)
+
+*Questionário com 26 discentes e docentes de um programa de pós-graduação.* Há consenso sobre a necessidade de diretrizes; para os participantes, a autoria pode mudar conforme o uso da IA, mas a responsabilidade autoral permanece.
+
+**Polastri PC, Linhalis F, Reis JC (2026).** *Assessing Graduate Students' Perceptions in Exploring Generative AI for Scientific Writing.* Anais do VII Workshop sobre as Implicações da Computação na Sociedade (WICS 2026), p. 44–59. [doi:10.5753/wics.2026.23311](https://doi.org/10.5753/wics.2026.23311) · Tutoriais, atividades e dados: [doi:10.25824/redu/blssta](https://doi.org/10.25824/redu/blssta)
+
+*Avaliação com pós-graduandos em Computação que usaram IA na escrita científica a partir de tutoriais.* Os estudantes veem a IA como assistente, não como substituta da autoria. Os 11 tutoriais e as 5 atividades estão abertos e podem ser reaproveitados em disciplinas de escrita.
+
+**Amaral J, Tarchi C (2026).** *AI literacy through the lenses of graduate students: insights from scenario analysis.* SciELO Preprints. [doi:10.1590/scielopreprints.15885](https://doi.org/10.1590/scielopreprints.15885)
+
+*Preprint; pós-graduandos avaliam um cenário hipotético de uso de IA.* A dimensão ética da literacia em IA foi a mais difícil de reconhecer: é justamente a que precisa de ensino explícito, como pede o [Art. 7 da Portaria CAPES nº 494/2026](normas/capes-494.qmd#art7).
+
+### Sobre normas e diretrizes
+
+**Evangelista RL (2026).** *Entre conformidade e formação: inteligência artificial, erosão epistêmica e limites do paradigma regulatório na pós-graduação.* E-Compós. [doi:10.30962/e-comps.3409](https://doi.org/10.30962/e-comps.3409)
+
+*Ensaio com análise documental do Referencial do MEC (2026), da [Portaria CNPq nº 2.664/2026](normas/cnpq-2664.qmd) e da política de IA da Compós.* Argumenta que as respostas institucionais cuidam da conformidade e deixam de lado o processo formativo, e propõe o conceito de *erosão epistêmica*.
+
+**Moura ES, Aragão RC (2026).** *Políticas institucionais para IA generativa: limites e possibilidades da Portaria nº 39/PRPPG/UFC.* Fórum Linguístico 23: 1–17. [doi:10.5007/1984-8412.2026.e112326](https://doi.org/10.5007/1984-8412.2026.e112326)
+
+*Análise documental de uma norma de pós-graduação que está no [mapa](mapa.qmd).* Os autores leem na portaria uma lógica de desconfiança e controle, que deixa pouco espaço para a experimentação pedagógica.
+
+**Silva EC, Araújo Filho MAA, Porcellato AM (2026).** *Diretrizes para o uso de inteligência artificial em universidades públicas brasileiras: educação linguística em foco.* Linha D'Água 39(2): 107–136. [doi:10.11606/issn.2236-4242.v39i2p107-136](https://doi.org/10.11606/issn.2236-4242.v39i2p107-136)
+
+*Análise de seis diretrizes de universidades públicas.* Instrumentos em geral reativos, que legitimam o uso com responsabilidade humana, mas deixam as decisões a cargo dos docentes, sobrecarregando-os.
+
+**Paz AA (2026).** *Diretrizes para o uso de inteligência artificial generativa no ensino superior: orientações a partir de documentos de universidades brasileiras.* Educitec 12: e274726. [doi:10.31417/educitec.v12.2747](https://doi.org/10.31417/educitec.v12.2747)
+
+*Análise de quatro documentos institucionais (2024–2025).* Convergem em autoria humana, transparência, proteção de dados e pensamento crítico.
+
+**Bezerra AL, Santos EC (2026).** *Concepções de escrita e plágio em diretrizes sobre inteligência artificial de universidades públicas brasileiras.* Veredas 30(2). [doi:10.34019/1982-2243.2026.v30.52716](https://doi.org/10.34019/1982-2243.2026.v30.52716)
+
+*Análise documental.* As diretrizes falam muito em controle e prevenção do plágio e pouco da escrita como prática formativa.
+
+**Gomes RA, Mendes TA (2025).** *Um panorama das diretrizes relacionadas ao uso de inteligência artificial nos principais periódicos da Área Interdisciplinar da CAPES.* Encontros Bibli 30: 1–20. [doi:10.5007/1518-2924.2025.e103488](https://doi.org/10.5007/1518-2924.2025.e103488)
+
+*Levantamento nos sites dos periódicos.* Só 20,5% mencionavam IA generativa nas instruções aos autores e 7,5% nas de avaliação; os periódicos de maior impacto e custo tendiam a ter regras mais restritivas.
+
+**Lópes C, Nascimento GPS, Marinho RAC, Rocha WL (2024).** *Inteligência artificial e a escrita auxiliada por algoritmos: o que sinalizam as associações científicas e seus periódicos?* Cadernos de Educação, Tecnologia e Sociedade 17(2): 623–648. [doi:10.14571/brajets.v17.n2.623-648](https://doi.org/10.14571/brajets.v17.n2.623-648)
+
+*Levantamento em 33 associações científicas e 50 periódicos brasileiros (maio–junho de 2023).* Nenhuma associação se opunha à IA generativa e só 3 periódicos tinham orientação a autores: um retrato do ponto de partida, antes das normas de 2026.
+
 ## A palestra que deu origem a este guia
 
 **Provete DB (2026).** *IA na redação científica: ética, regras editoriais e boas práticas de reporte.* Slides, CC BY 4.0. <https://provetelab.org/ia-escrita-cientifica/>

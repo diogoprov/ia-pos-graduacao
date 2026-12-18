@@ -10,7 +10,7 @@ Para receber avisos de atualização, acompanhe o [repositório no GitHub](https
 
 ## 18 de dezembro de 2026
 
-- **Leituras**: nova seção sobre [IA na pesquisa e na formação de pesquisadores](leituras.qmd#pesquisa), com estudos sobre aprendizagem, persistência, pensamento crítico, prática científica e avaliação por pares.
+- **Leituras**: nova seção sobre [IA na pesquisa e na formação de pesquisadores](leituras.qmd#pesquisa), com estudos sobre aprendizagem, persistência, pensamento crítico, prática científica e avaliação por pares, e uma seleção de [estudos brasileiros](leituras.qmd#brasil) com pós-graduandos e orientadores e sobre as diretrizes institucionais.
 - **Mais fácil sugerir e corrigir**: no [mapa](mapa.qmd), cada instituição e cada estado têm um atalho que abre o formulário já preenchido; as sugestões viram um *pull request* para conferência. No rodapé de cada página, "Achou um erro nesta página?" abre a correção com o endereço da página. Quem não tem conta no GitHub pode escrever para [diogo.provete@ufms.br](mailto:diogo.provete@ufms.br).
 - **Guia arquivado no Zenodo**: versão 1.0.0, [doi:10.5281/zenodo.25363692](https://doi.org/10.5281/zenodo.25363692). O DOI de todas as versões é [doi:10.5281/zenodo.25363691](https://doi.org/10.5281/zenodo.25363691).
 - **Gerador de declaração de uso de IA**, adaptado do aplicativo do AIdIT ([Drobniak et al. 2026](https://doi.org/10.1186/s41073-026-00230-1)) para atender à CAPES e ao CNPq: [abrir o gerador](declaracao.qmd).
