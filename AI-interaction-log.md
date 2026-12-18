@@ -6,6 +6,7 @@ Este arquivo registra como a inteligência artificial foi usada para construir e
 |---|---|
 | **Ferramenta** | Claude (Anthropic), via Claude Code, em sessão na nuvem com acesso a terminal, navegador automatizado e GitHub |
 | **Período** | 17 a 18 de dezembro de 2026 (uma única sessão) |
+| **Arquivamento** | Zenodo, [doi:10.5281/zenodo.25363691](https://doi.org/10.5281/zenodo.25363691) |
 | **Responsável** | Diogo B. Provete |
 | **Etapas com IA** | curadoria de dados, redação, programação, publicação |
 | **Etapas sem IA** | escolha do tema, do público e dos papéis; escolha das normas; decisões de escopo e de publicação; criação do repositório e das contas; configuração do GitHub Pages |
@@ -62,6 +63,10 @@ Horários em UTC. As instruções do autor estão transcritas literalmente.
 | 18/12 00:06 | "Faça uma auditoria do site e me diga como ele pode ser melhorado, pense tanto nas informações quanto UX" | Auditoria de acessibilidade (axe, WCAG AA), dos 45 links externos e do uso no celular; recomendações por prioridade. |
 | 18/12 00:10 | "Crie um AI InTeraction log.md e guarde no repo publico" | Este arquivo. |
 | 18/12 00:15 | "Implemente as mudanças. Gostei dessa ideia da FAQ, para o modelo, tente adaptar o ShinyApp do repo do AIdiT. Ligue o site no Zenodo. Já autorizei o repo no Zenodo" | Melhorias da auditoria implementadas: descrições e imagem de prévia, contraste, cabeçalhos de tabela, navegação entre papéis, data de atualização, texto do artigo ao passar o mouse ou tocar, tabelas e página inicial para celular, mapa com legenda e formulário. Página de perguntas frequentes com glossário, escrita a partir do texto integral das portarias, com a marca "A norma não diz" onde elas silenciam. Gerador de declaração reescrito em JavaScript a partir da lógica do app Shiny do AIdIT (`code/app.R` do repositório `szymekdr/AI_reporting`, que não tem arquivo de licença: o código não foi copiado, só a taxonomia, traduzida e creditada). Quadro do que falta a CAPES publicar, roteiro de literacia e minuta para regimento (rotulados como sugestão do guia), página de novidades, formulários de *issue*. Metadados para o Zenodo (`.zenodo.json`, `CITATION.cff`); a criação da versão (*release*) no GitHub, que dispara o arquivamento, ficou com o autor, porque o ambiente usado não tem permissão para criar *releases*. Testes no navegador: gerador, janelas dos artigos, celular e acessibilidade (axe). |
+| 18/12 00:32 | "Me peça autorização para criar a release" | Explicado que a criação de *releases* é bloqueada pelo ambiente, com ou sem autorização, e que o bloqueio não seria contornado. Oferecido o envio da tag. |
+| 18/12 00:32 | "Pode enviar a tag" | Envio da tag recusado pelo GitHub (erro 403 do ambiente); tag local apagada. Passo a passo para o autor criar tag e *release* pela interface do GitHub. |
+| 18/12 00:33 | "Esse é o meu ORCID https://orcid.org/0000-0002-0097-0651" | Dígito verificador conferido; ORCID incluído no `.zenodo.json`, no `CITATION.cff` e na citação da página *Sobre*. |
+| 18/12 00:36 | "Publiquei e release" | *Release* v1.0.0 conferida no GitHub; registro conferido na API do Zenodo (autor, ORCID, afiliação, licença, idioma). DOI incluído no README, na página *Sobre*, em *Novidades* e no `CITATION.cff`. |
 
 ## Dados e privacidade
 

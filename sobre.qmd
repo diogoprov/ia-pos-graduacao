@@ -36,4 +36,6 @@ Nenhum manuscrito, projeto ou dado não publicado de terceiros foi inserido em f
 
 Texto e código sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Os textos das portarias são atos oficiais e não são protegidos por direito autoral (Lei nº 9.610/1998, art. 8º, IV). Dados geográficos: [geobr](https://ipeagit.github.io/geobr/) (IPEA/IBGE).
 
-**Como citar:** Provete DB ([ORCID 0000-0002-0097-0651](https://orcid.org/0000-0002-0097-0651)) (2026). *IA na pós-graduação: o que muda para você.* <https://provetelab.org/ia-pos-graduacao/>
+**Como citar:** Provete DB ([ORCID 0000-0002-0097-0651](https://orcid.org/0000-0002-0097-0651)) (2026). *IA na pós-graduação: o que muda para você.* Zenodo. [doi:10.5281/zenodo.25363691](https://doi.org/10.5281/zenodo.25363691)
+
+O DOI acima sempre aponta para a versão mais recente do guia; cada versão tem também o seu próprio DOI no [Zenodo](https://doi.org/10.5281/zenodo.25363691). O site: <https://provetelab.org/ia-pos-graduacao/>

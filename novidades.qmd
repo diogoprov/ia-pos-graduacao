@@ -6,10 +6,11 @@ date-modified: 2026-12-18
 toc: false
 ---
 
-Para receber avisos de atualização, acompanhe o [repositório no GitHub](https://github.com/diogoprov/ia-pos-graduacao) (botão *Watch*). Cada versão do guia é arquivada no [Zenodo](https://zenodo.org), com DOI.
+Para receber avisos de atualização, acompanhe o [repositório no GitHub](https://github.com/diogoprov/ia-pos-graduacao) (botão *Watch*). Cada versão do guia é arquivada no [Zenodo](https://doi.org/10.5281/zenodo.25363691), com DOI.
 
 ## 18 de dezembro de 2026
 
+- **Guia arquivado no Zenodo**: versão 1.0.0, [doi:10.5281/zenodo.25363692](https://doi.org/10.5281/zenodo.25363692). O DOI de todas as versões é [doi:10.5281/zenodo.25363691](https://doi.org/10.5281/zenodo.25363691).
 - **Gerador de declaração de uso de IA**, adaptado do aplicativo do AIdIT ([Drobniak et al. 2026](https://doi.org/10.1186/s41073-026-00230-1)) para atender à CAPES e ao CNPq: [abrir o gerador](declaracao.qmd).
 - **Perguntas frequentes** e **glossário**: [ver](faq.qmd).
 - **O que ainda falta publicar**: quadro dos atos que a CAPES vai editar ([ver](normas/index.qmd#pendencias)).

@@ -1,6 +1,7 @@
 # IA na pós-graduação: o que muda para você
 
 [![Publicação](https://github.com/diogoprov/ia-pos-graduacao/actions/workflows/publish.yml/badge.svg)](https://github.com/diogoprov/ia-pos-graduacao/actions/workflows/publish.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25363691.svg)](https://doi.org/10.5281/zenodo.25363691)
 [![Licença: CC BY 4.0](https://img.shields.io/badge/licen%C3%A7a-CC%20BY%204.0-1c6e8c.svg)](LICENSE)
 
 **Site:** <https://provetelab.org/ia-pos-graduacao/>
@@ -84,9 +85,9 @@ Este guia foi feito com apoio de IA generativa. A declaração está na página 
 
 ## Como citar
 
-Provete DB (2026). *IA na pós-graduação: o que muda para você.* <https://provetelab.org/ia-pos-graduacao/>
+Provete DB (2026). *IA na pós-graduação: o que muda para você.* Zenodo. <https://doi.org/10.5281/zenodo.25363691>
 
-Cada versão publicada (*release*) é arquivada no Zenodo, com DOI. O GitHub também oferece a citação pronta em "Cite this repository", a partir do `CITATION.cff`.
+Esse DOI sempre aponta para a versão mais recente. Para citar uma versão específica, use o DOI dela no [Zenodo](https://doi.org/10.5281/zenodo.25363691) (a v1.0.0 é <https://doi.org/10.5281/zenodo.25363692>). Cada nova versão publicada (*release*) é arquivada automaticamente. O GitHub também oferece a citação pronta em "Cite this repository", a partir do `CITATION.cff`.
 
 ## Licença
 
