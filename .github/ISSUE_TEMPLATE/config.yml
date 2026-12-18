@@ -1,1 +1,8 @@
 blank_issues_enabled: true
+contact_links:
+  - name: "✉️ Sem conta no GitHub? Envie por e-mail"
+    url: "mailto:diogo.provete@ufms.br?subject=%5BIA%20na%20p%C3%B3s-gradua%C3%A7%C3%A3o%5D%20Sugest%C3%A3o"
+    about: "Mande a sugestão ou correção para diogo.provete@ufms.br."
+  - name: "🌐 Site do guia"
+    url: "https://provetelab.org/ia-pos-graduacao/"
+    about: "Normas, perguntas frequentes, gerador de declaração e mapa institucional."

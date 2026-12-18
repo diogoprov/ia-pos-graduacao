@@ -138,7 +138,27 @@
     });
   }
 
+  // ---- 6. "Corrigir esta página": formulário já com o endereço, ou e-mail --------
+  function iniciarCorrecao() {
+    var rodape = document.querySelector(".nav-footer-left");
+    if (!rodape) return;
+    var pagina = location.origin + location.pathname;
+    var titulo = document.title.replace(/ – .*$/, "");
+    var gh = "https://github.com/diogoprov/ia-pos-graduacao/issues/new?template=correcao.yml" +
+      "&title=" + encodeURIComponent("[Correção] " + titulo) +
+      "&pagina=" + encodeURIComponent(pagina);
+    var email = "mailto:diogo.provete@ufms.br?subject=" +
+      encodeURIComponent("[IA na pós-graduação] Correção: " + titulo) +
+      "&body=" + encodeURIComponent("Página: " + pagina + "\n\nO que está errado ou pode melhorar:\n\n\nFonte oficial (link):\n");
+    var p = document.createElement("p");
+    p.className = "corrigir-pagina";
+    p.innerHTML = 'Achou um erro nesta página? <a href="' + gh + '" target="_blank" rel="noopener">Corrija pelo GitHub</a>' +
+      ' ou <a href="' + email + '">por e-mail</a>.';
+    rodape.appendChild(p);
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
+    iniciarCorrecao();
     iniciarPapeis();
     iniciarCopiar();
     iniciarTabelas();

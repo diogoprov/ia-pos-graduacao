@@ -7,7 +7,7 @@ date-modified: 2026-12-18
 
 Toque num ponto (ou passe o mouse sobre ele) para ver os documentos da instituição e abra o link. Os estados estão coloridos pelo número de documentos **encontrados e conferidos**: um estado sem cor não quer dizer que nenhuma instituição dele tenha política, só que ainda não encontramos ou não conseguimos conferir.
 
-Conhece uma política que falta? [Envie pelo formulário do GitHub](https://github.com/diogoprov/ia-pos-graduacao/issues/new?template=nova-instituicao.yml) com o link do documento oficial.
+Conhece uma política que falta? Envie o link do documento oficial [pelo formulário do GitHub](https://github.com/diogoprov/ia-pos-graduacao/issues/new?template=nova-instituicao.yml) ou, sem conta no GitHub, [por e-mail](mailto:diogo.provete@ufms.br?subject=%5BMapa%5D%20Pol%C3%ADtica%20de%20IA%20de%20uma%20institui%C3%A7%C3%A3o&body=Institui%C3%A7%C3%A3o%20(nome%20e%20sigla)%3A%20%0AMunic%C3%ADpio%2FUF%20da%20sede%3A%20%0AT%C3%ADtulo%20e%20n%C3%BAmero%20do%20documento%3A%20%0ALink%20para%20o%20documento%20oficial%3A%20%0AA%20quem%20se%20aplica%3A%20) (diogo.provete@ufms.br). No mapa, cada instituição e cada estado também têm um atalho que abre o formulário já preenchido.
 
 ```{r}
 #| label: dados
@@ -15,6 +15,18 @@ library(sf)
 library(dplyr)
 library(leaflet)
 library(htmltools)
+
+# Formulário do GitHub já preenchido (os nomes dos campos são os "id" de
+# .github/ISSUE_TEMPLATE/nova-instituicao.yml)
+form_url <- function(instituicao = NULL, municipio = NULL) {
+  q <- c(template = "nova-instituicao.yml", instituicao = instituicao, municipio = municipio)
+  paste0("https://github.com/diogoprov/ia-pos-graduacao/issues/new?",
+         paste0(names(q), "=", vapply(q, URLencode, "", reserved = TRUE), collapse = "&"))
+}
+link_form <- function(url, texto) {
+  sprintf("<p style='margin:.5em 0 0;font-size:.85em'><a href='%s' target='_blank' rel='noopener'>%s</a></p>",
+          htmlEscape(url), texto)
+}
 
 docs <- readr::read_csv("dados/instituicoes.csv", show_col_types = FALSE)
 
@@ -74,7 +86,10 @@ dup <- ave(seq_len(nrow(inst)), inst$chave, FUN = seq_along) - 1
 inst$lng <- inst$X + dup * 0.25
 inst$lat <- inst$Y
 inst$popup <- paste0("<strong>", htmlEscape(inst$nome), "</strong> (", inst$municipio, "/", inst$uf, ")",
-                     inst$popup)
+                     inst$popup,
+                     link_form(mapply(form_url, sprintf("%s (%s)", inst$nome, inst$sigla),
+                                      sprintf("%s/%s", inst$municipio, inst$uf)),
+                               "＋ Falta um documento desta instituição?"))
 
 por_uf <- docs |> count(uf, name = "n_docs")
 estados <- estados |> left_join(por_uf, by = c("abbrev_state" = "uf"))
@@ -84,10 +99,14 @@ pal <- colorBin(c("#f3eee3", "#a9cfdc", "#5fa3bb", "#1c6e8c", "#144f64"),
 estados$rotulo <- sprintf("%s: %s", estados$name_state,
                           ifelse(estados$n_docs == 0, "nenhum documento encontrado",
                                  paste(estados$n_docs, ifelse(estados$n_docs == 1, "documento", "documentos"))))
+estados$popup <- paste0("<strong>", htmlEscape(estados$rotulo), "</strong>",
+                        link_form(vapply(paste0("/", estados$abbrev_state),
+                                         function(m) form_url(municipio = m), ""),
+                                  "＋ Sugerir uma política de instituição deste estado"))
 
 m <- leaflet(options = leafletOptions(minZoom = 3, maxZoom = 10)) |>
   addPolygons(data = estados, fillColor = ~pal(n_docs), fillOpacity = .75,
-              color = "#ffffff", weight = 1, label = ~rotulo,
+              color = "#ffffff", weight = 1, label = ~rotulo, popup = ~popup,
               highlightOptions = highlightOptions(weight = 2, color = "#144f64", bringToFront = FALSE)) |>
   addCircleMarkers(data = inst, lng = ~lng, lat = ~lat,
                    radius = ~4 + 2 * n, color = "#ffffff", weight = 1.5,
@@ -114,7 +133,7 @@ function(el, x) {
 ## Como este mapa foi feito
 Cada documento foi **aberto e conferido** (título, número e assunto) na data indicada na tabela abaixo. Ficaram de fora documentos que não puderam ser abertos e minutas ainda em consulta pública. Os tipos de documento variam muito: só uma parte é **política institucional** aprovada por conselho superior; há normas de pró-reitoria, normas de um único programa, normas de unidade e guias de orientação.
 
-**Sua instituição não está aqui?** Isso não quer dizer que ela não tenha política. Envie o link pelo [repositório do guia](https://github.com/diogoprov/ia-pos-graduacao/issues) e ele entra na próxima atualização.
+**Sua instituição não está aqui?** Isso não quer dizer que ela não tenha política. Envie o link [pelo formulário](https://github.com/diogoprov/ia-pos-graduacao/issues/new?template=nova-instituicao.yml) (ou toque no estado, no mapa, para abrir o formulário já com a UF) ou, sem conta no GitHub, por e-mail para [diogo.provete@ufms.br](mailto:diogo.provete@ufms.br). Cada sugestão é registrada em `dados/sugestoes.csv` e o documento é aberto e conferido antes de entrar no mapa.
 
 Contornos estaduais e sedes municipais: pacote [geobr](https://ipeagit.github.io/geobr/) (IPEA), com dados do IBGE. O mapa não usa camada de fundo de terceiros.
 :::

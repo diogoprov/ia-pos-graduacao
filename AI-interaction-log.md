@@ -67,6 +67,9 @@ Horários em UTC. As instruções do autor estão transcritas literalmente.
 | 18/12 00:32 | "Pode enviar a tag" | Envio da tag recusado pelo GitHub (erro 403 do ambiente); tag local apagada. Passo a passo para o autor criar tag e *release* pela interface do GitHub. |
 | 18/12 00:33 | "Esse é o meu ORCID https://orcid.org/0000-0002-0097-0651" | Dígito verificador conferido; ORCID incluído no `.zenodo.json`, no `CITATION.cff` e na citação da página *Sobre*. |
 | 18/12 00:36 | "Publiquei e release" | *Release* v1.0.0 conferida no GitHub; registro conferido na API do Zenodo (autor, ORCID, afiliação, licença, idioma). DOI incluído no README, na página *Sobre*, em *Novidades* e no `CITATION.cff`. |
+| 18/12 00:39 | "Para que serviria o formulário do Google?" | Explicado: alternativa às *issues* do GitHub para quem não tem conta. |
+| 18/12 00:40 | "Veja o que o repo Brazilian tadpole fez nesse sentido, ele criou um modelo de issue que não exige conta do GitHub" | Repositório lido. Constatado que o modelo de lá também exige conta (o próprio site avisa); o que ele tem é formulário de *issue*, links pré-preenchidos e um bot que transforma a *issue* em *pull request*. Proposta de adaptação. |
+| 18/12 00:46 | "Implemente todos e inclua o meu endereço de e-mail diogo.provete@ufms.br" | Links pré-preenchidos no mapa (por instituição e por estado) e no rodapé ("Achou um erro nesta página?"); bot `sugestao-para-pr.yml` que registra a sugestão em `dados/sugestoes.csv` e abre PR, sem pôr nada no mapa automaticamente; e-mail institucional como via sem conta no GitHub. |
 
 ## Dados e privacidade
 

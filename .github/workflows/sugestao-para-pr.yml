@@ -1,0 +1,77 @@
+name: Sugestão do mapa → pull request
+
+# Quando alguém preenche o formulário "Política de IA de uma instituição",
+# a sugestão vai para dados/sugestoes.csv num pull request, para conferência.
+# Nada entra no mapa automaticamente: o mapa só lê dados/instituicoes.csv.
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: sugestao-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  registrar:
+    if: >-
+      github.event.issue.state == 'open' &&
+      (contains(github.event.issue.labels.*.name, 'mapa') ||
+       startsWith(github.event.issue.title, '[Mapa]'))
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      # O texto da issue é escrito por qualquer pessoa: entra só por variável de
+      # ambiente e arquivo, nunca interpolado no comando.
+      - name: Ler o formulário
+        id: ler
+        env:
+          CORPO: ${{ github.event.issue.body }}
+          NUMERO: ${{ github.event.issue.number }}
+        run: |
+          printf '%s' "$CORPO" > "$RUNNER_TEMP/corpo.md"
+          python3 -I scripts/sugestao_para_csv.py \
+            --corpo "$RUNNER_TEMP/corpo.md" \
+            --issue "$NUMERO" \
+            --mensagem "$RUNNER_TEMP/mensagem.md"
+
+      - name: Abrir ou atualizar o pull request
+        if: steps.ler.outputs.status == 'ok'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NUMERO: ${{ github.event.issue.number }}
+          TITULO: ${{ github.event.issue.title }}
+        run: |
+          ramo="sugestao/issue-$NUMERO"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$ramo"
+          git add dados/sugestoes.csv
+          git commit -m "Sugestão para o mapa (issue #$NUMERO)"
+          git push --force origin "$ramo"
+          existente=$(gh pr list --head "$ramo" --state open --json number --jq '.[0].number')
+          if [ -z "$existente" ]; then
+            gh pr create --base main --head "$ramo" \
+              --title "Mapa: ${TITULO#\[Mapa\] }" \
+              --body "Sugestão recebida pelo formulário na issue #$NUMERO.
+
+          **Antes de aceitar:** abra o link, confira título, número e assunto do documento e, se estiver tudo certo, passe a linha para \`dados/instituicoes.csv\` (com a sigla, o tipo e a data da conferência) e renderize o mapa de novo.
+
+          Closes #$NUMERO"
+          fi
+
+      - name: Responder na issue
+        if: steps.ler.outputs.status != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NUMERO: ${{ github.event.issue.number }}
+        run: gh issue comment "$NUMERO" --body-file "$RUNNER_TEMP/mensagem.md"

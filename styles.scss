@@ -265,3 +265,7 @@ details.origem { background: $bsl-bg-soft; border: 1px solid $bsl-border; border
 
 // A descrição da página serve para buscadores e prévias de link; não repete no topo
 .quarto-title-block .description, #title-block-header .description { display: none; }
+
+/* Rodapé: "Achou um erro nesta página?" */
+.nav-footer-left .corrigir-pagina { margin: .35rem 0 0; font-size: .85em; }
+details.tabela-docs > summary { color: #3b4352; cursor: pointer; }

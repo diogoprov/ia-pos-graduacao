@@ -18,7 +18,11 @@ Um guia para quem vive a pós-graduação brasileira (discentes, docentes, coord
 
 ## Erros, sugestões e instituições faltando
 
-Abra uma *issue* no [repositório do guia](https://github.com/diogoprov/ia-pos-graduacao/issues).
+Há três caminhos, todos com o link do documento oficial:
+
+- **Política de IA de uma instituição:** [formulário do GitHub](https://github.com/diogoprov/ia-pos-graduacao/issues/new?template=nova-instituicao.yml). No [mapa](mapa.qmd), o atalho "＋" de cada instituição e de cada estado abre o formulário já preenchido. A sugestão é registrada automaticamente num *pull request* e o documento é conferido antes de entrar no mapa.
+- **Erro ou melhoria numa página:** o link "Achou um erro nesta página?", no rodapé, abre o [formulário de correção](https://github.com/diogoprov/ia-pos-graduacao/issues/new?template=correcao.yml) com o endereço da página.
+- **Sem conta no GitHub:** escreva para [diogo.provete@ufms.br](mailto:diogo.provete@ufms.br).
 
 ## Declaração de uso de inteligência artificial
 

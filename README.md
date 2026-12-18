@@ -49,6 +49,7 @@ editoras.qmd            # políticas das editoras + slides da palestra
 mapa.qmd                # mapa (R: sf + leaflet, contornos do geobr/IPEA)
 dados/instituicoes.csv  # documentos institucionais abertos e conferidos (entram no mapa)
 dados/pendentes.csv     # documentos encontrados que ainda não puderam ser conferidos
+dados/sugestoes.csv     # sugestões recebidas pelo formulário, à espera de conferência
 dados/geo/              # cache dos contornos (estados e sedes municipais)
 acessos.qmd             # contador do GoatCounter
 leituras.qmd, sobre.qmd
@@ -73,7 +74,11 @@ A cada push em `main`, o workflow `.github/workflows/publish.yml` renderiza o si
 
 ## Correções e sugestões
 
-Encontrou um erro, uma norma nova ou a política de IA da sua instituição? Use os formulários: [política de uma instituição](https://github.com/diogoprov/ia-pos-graduacao/issues/new?template=nova-instituicao.yml) ou [correção e sugestão](https://github.com/diogoprov/ia-pos-graduacao/issues/new?template=correcao.yml), sempre com o link do documento oficial.
+Encontrou um erro, uma norma nova ou a política de IA da sua instituição? Use os formulários: [política de uma instituição](https://github.com/diogoprov/ia-pos-graduacao/issues/new?template=nova-instituicao.yml) ou [correção e sugestão](https://github.com/diogoprov/ia-pos-graduacao/issues/new?template=correcao.yml), sempre com o link do documento oficial. Sem conta no GitHub, escreva para [diogo.provete@ufms.br](mailto:diogo.provete@ufms.br).
+
+O formulário de instituição é processado por um bot (`.github/workflows/sugestao-para-pr.yml` + `scripts/sugestao_para_csv.py`): ele lê a issue, confere se os campos obrigatórios, o link e o `Cidade/UF` estão em ordem, acrescenta a sugestão a `dados/sugestoes.csv` com situação `a_verificar` e abre um *pull request*. Se faltar algo, ou se o documento já estiver no mapa, o bot responde na issue; quem sugeriu pode editá-la e o registro é refeito. **Nada entra no mapa automaticamente:** antes de aceitar o PR, abra o documento e passe a linha para `dados/instituicoes.csv`.
+
+Para o bot abrir PRs, *Settings → Actions → General → Workflow permissions* precisa estar com **Read and write permissions** e **Allow GitHub Actions to create and approve pull requests** marcado.
 
 ## Aviso
 
