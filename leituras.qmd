@@ -118,6 +118,10 @@ Pesquisas feitas no Brasil sobre o uso de IA na pós-graduação e sobre as norm
 
 *Levantamento nos sites dos periódicos.* Só 20,5% mencionavam IA generativa nas instruções aos autores e 7,5% nas de avaliação; os periódicos de maior impacto e custo tendiam a ter regras mais restritivas.
 
+**Santos AS, Carvalho MLSC, Cosmo MC, Victorino Evangelista I (2026).** *Conjunto de Dados sobre Políticas Institucionais de Integridade Acadêmica e Diretrizes de IA Generativa em Universidades da América Latina* (versão 1.0.0). Zenodo. [doi:10.5281/zenodo.22661179](https://doi.org/10.5281/zenodo.22661179)
+
+*Conjunto de dados (planilha), levantamento de abril de 2026.* As políticas de integridade e as diretrizes sobre IA das 15 universidades latino-americanas mais bem colocadas no ranking THE 2026, dez delas brasileiras, com documento, data, órgão responsável e referências. Ajudou a encontrar documentos para o [mapa](mapa.qmd); os que pudemos abrir foram conferidos antes de entrar.
+
 **Lópes C, Nascimento GPS, Marinho RAC, Rocha WL (2024).** *Inteligência artificial e a escrita auxiliada por algoritmos: o que sinalizam as associações científicas e seus periódicos?* Cadernos de Educação, Tecnologia e Sociedade 17(2): 623–648. [doi:10.14571/brajets.v17.n2.623-648](https://doi.org/10.14571/brajets.v17.n2.623-648)
 
 *Levantamento em 33 associações científicas e 50 periódicos brasileiros (maio–junho de 2023).* Nenhuma associação se opunha à IA generativa e só 3 periódicos tinham orientação a autores: um retrato do ponto de partida, antes das normas de 2026.
