@@ -56,6 +56,10 @@ O que se sabe, até aqui, sobre os efeitos do uso de IA em quem aprende e em que
 
 *Análise de mais de 15 milhões de resumos do PubMed (2010–2024).* O aumento abrupto de certas palavras de estilo indica que pelo menos 13,5% dos resumos de 2024 passaram por um LLM, chegando a 40% em alguns subconjuntos.
 
+**Buchanan M (2026).** *The Hidden Debt of Writing with AI.* Physics 19, 178, 21 dez. 2026. American Physical Society. [Página do artigo](https://physics.aps.org/articles/v19/178)
+
+*Texto na revista Physics, da American Physical Society.* Ainda sem resumo: o site recusa acesso automatizado e não conseguimos abrir a página para ler o texto.
+
 ### Na pós-graduação e na avaliação por pares
 
 **Nordling L (2026).** *AI and the PhD student: friend or foe?* Nature 651: 842–844. [doi:10.1038/d41586-026-00843-y](https://doi.org/10.1038/d41586-026-00843-y)
