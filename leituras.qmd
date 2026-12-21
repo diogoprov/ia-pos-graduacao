@@ -58,7 +58,7 @@ O que se sabe, até aqui, sobre os efeitos do uso de IA em quem aprende e em que
 
 **Buchanan M (2026).** *The Hidden Debt of Writing with AI.* Physics 19, 178, 21 dez. 2026. American Physical Society. [Página do artigo](https://physics.aps.org/articles/v19/178)
 
-*Texto na revista Physics, da American Physical Society.* Ainda sem resumo: o site recusa acesso automatizado e não conseguimos abrir a página para ler o texto.
+*Artigo de opinião.* Para o autor, escrever é parte do pensar, e entregar a redação à IA tira o exercício intelectual que forma quem escreve. Recomenda usar a IA para revisar a redação, criticar argumentos e buscar contraexemplos, desconfiando da fluência das respostas. Com base em Unceta et al. (2026, *Nature Machine Intelligence*), chama de "dívida epistêmica" a distância entre os argumentos que se apresentam e a capacidade de explicá-los ou defendê-los, quando o texto gerado é aceito sem ser examinado.
 
 ### Na pós-graduação e na avaliação por pares
 

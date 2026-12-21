@@ -94,6 +94,7 @@ Horários em UTC. As instruções do autor estão transcritas literalmente.
 | 18/12 | "Eu abri 2 issues pra enviar o guia de IA da UFMS e o plano de IA que substitui a minuta" | O robô registrou as sugestões, mas não abriu os PRs: o GitHub recusou ("GitHub Actions is not permitted to create or approve pull requests"), e o comentário na issue foi pulado por um defeito do workflow, agora corrigido. Os dois documentos foram abertos e conferidos (Resolução nº 673-CD/UFMS no Boletim Oficial; Guia de Boas Práticas no site da UFMS) e entraram no mapa; a minuta do plano saiu. |
 | 18/12 | "Alguns documentos que procurei na web e te enviei não aparecem ainda no mapa, tipo o da UFG" | A Resolução FD/UFG nº 02/2026 estava fora por ser de graduação, critério incoerente com a inclusão das orientações da PRG/Unicamp. Incluída como norma de unidade (graduação) e retirada de `pendentes.csv`. |
 | 21/12 | "Adicione este link às leituras… https://physics.aps.org/articles/v19/178" | O site da APS recusou o acesso automatizado (403) e o artigo não foi encontrado no OpenAlex nem na busca. Título, autor e data foram informados pelo autor do guia; a entrada foi incluída sem resumo do conteúdo, com essa ressalva. |
+| 21/12 | (Envio do PDF do artigo de Buchanan) | Texto lido a partir da cópia enviada (não publicada no repositório); a ressalva foi trocada por um resumo do conteúdo. |
 
 ## Dados e privacidade
 
