@@ -2,7 +2,7 @@
 title: "Novidades e atualizações"
 subtitle: "O que mudou no guia e nas normas que ele acompanha"
 description: "Histórico de atualizações do guia IA na pós-graduação e das normas da CAPES e do CNPq sobre inteligência artificial."
-date-modified: 2026-12-21
+date-modified: 2026-12-22
 toc: false
 ---
 
@@ -10,7 +10,7 @@ Para receber avisos de atualização, acompanhe o [repositório no GitHub](https
 
 ## 21 de dezembro de 2026
 
-- **Leituras**: entra o texto de Mark Buchanan na revista Physics (APS), *The Hidden Debt of Writing with AI* ([ver](leituras.qmd#pesquisa)).
+- **Leituras**: entra o texto de Mark Buchanan na revista Physics (APS), *The Hidden Debt of Writing with AI*, e o artigo da Nature Machine Intelligence em que ele se apoia, *The epistemic debt of generative AI* ([ver](leituras.qmd#pesquisa)).
 
 ## 18 de dezembro de 2026
 

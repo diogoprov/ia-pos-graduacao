@@ -60,6 +60,10 @@ O que se sabe, até aqui, sobre os efeitos do uso de IA em quem aprende e em que
 
 *Artigo de opinião.* Para o autor, escrever é parte do pensar, e entregar a redação à IA tira o exercício intelectual que forma quem escreve. Recomenda usar a IA para revisar a redação, criticar argumentos e buscar contraexemplos, desconfiando da fluência das respostas. Com base em Unceta et al. (2026, *Nature Machine Intelligence*), chama de "dívida epistêmica" a distância entre os argumentos que se apresentam e a capacidade de explicá-los ou defendê-los, quando o texto gerado é aceito sem ser examinado.
 
+**Unceta I, Subías-Beltrán P, Pujol O (2026).** *The epistemic debt of generative AI.* Nature Machine Intelligence 8(9): 1328–1330. [doi:10.1038/s42256-026-01294-w](https://doi.org/10.1038/s42256-026-01294-w) (acesso pago).
+
+*Texto que propõe o conceito usado por Buchanan.* Segundo o resumo de Buchanan, os autores apontam uma troca entre os ganhos imediatos da IA e o crescimento intelectual de longo prazo, e comparam a dívida epistêmica à dívida técnica da engenharia de software: atalhos aceitos sem exame tornam cada correção posterior mais cara. Não lemos o texto completo, que tem acesso pago.
+
 ### Na pós-graduação e na avaliação por pares
 
 **Nordling L (2026).** *AI and the PhD student: friend or foe?* Nature 651: 842–844. [doi:10.1038/d41586-026-00843-y](https://doi.org/10.1038/d41586-026-00843-y)

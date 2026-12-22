@@ -95,6 +95,7 @@ Horários em UTC. As instruções do autor estão transcritas literalmente.
 | 18/12 | "Alguns documentos que procurei na web e te enviei não aparecem ainda no mapa, tipo o da UFG" | A Resolução FD/UFG nº 02/2026 estava fora por ser de graduação, critério incoerente com a inclusão das orientações da PRG/Unicamp. Incluída como norma de unidade (graduação) e retirada de `pendentes.csv`. |
 | 21/12 | "Adicione este link às leituras… https://physics.aps.org/articles/v19/178" | O site da APS recusou o acesso automatizado (403) e o artigo não foi encontrado no OpenAlex nem na busca. Título, autor e data foram informados pelo autor do guia; a entrada foi incluída sem resumo do conteúdo, com essa ressalva. |
 | 21/12 | (Envio do PDF do artigo de Buchanan) | Texto lido a partir da cópia enviada (não publicada no repositório); a ressalva foi trocada por um resumo do conteúdo. |
+| 22/12 | "Inclua também o artigo da Nature Machine Intelligence" | Referência conferida no OpenAlex (W7204264139): autores, volume, páginas e DOI. Texto completo com acesso pago, não lido; o comentário se limita ao que Buchanan relata, com essa ressalva. |
 
 ## Dados e privacidade
 
