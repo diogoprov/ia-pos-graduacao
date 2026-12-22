@@ -96,6 +96,7 @@ Horários em UTC. As instruções do autor estão transcritas literalmente.
 | 21/12 | "Adicione este link às leituras… https://physics.aps.org/articles/v19/178" | O site da APS recusou o acesso automatizado (403) e o artigo não foi encontrado no OpenAlex nem na busca. Título, autor e data foram informados pelo autor do guia; a entrada foi incluída sem resumo do conteúdo, com essa ressalva. |
 | 21/12 | (Envio do PDF do artigo de Buchanan) | Texto lido a partir da cópia enviada (não publicada no repositório); a ressalva foi trocada por um resumo do conteúdo. |
 | 22/12 | "Inclua também o artigo da Nature Machine Intelligence" | Referência conferida no OpenAlex (W7204264139): autores, volume, páginas e DOI. Texto completo com acesso pago, não lido; o comentário se limita ao que Buchanan relata, com essa ressalva. |
+| 22/12 | (Envio do PDF de Unceta et al. 2026) | Texto lido a partir da cópia enviada (não publicada no repositório); o comentário provisório foi trocado por um resumo do artigo. |
 | 22/12 | "A ideia é parecida com esse clássico" (link do ScienceDirect) | Identificado pelo DOI no OpenAlex (W2030836928): Naur (1985), *Programming as theory building*. Incluído logo após Unceta et al.; a aproximação com a escrita é sugestão do autor do guia. |
 
 ## Dados e privacidade

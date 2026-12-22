@@ -62,7 +62,7 @@ O que se sabe, até aqui, sobre os efeitos do uso de IA em quem aprende e em que
 
 **Unceta I, Subías-Beltrán P, Pujol O (2026).** *The epistemic debt of generative AI.* Nature Machine Intelligence 8(9): 1328–1330. [doi:10.1038/s42256-026-01294-w](https://doi.org/10.1038/s42256-026-01294-w) (acesso pago).
 
-*Texto que propõe o conceito usado por Buchanan.* Segundo o resumo de Buchanan, os autores apontam uma troca entre os ganhos imediatos da IA e o crescimento intelectual de longo prazo, e comparam a dívida epistêmica à dívida técnica da engenharia de software: atalhos aceitos sem exame tornam cada correção posterior mais cara. Não lemos o texto completo, que tem acesso pago.
+*Comentário que propõe o conceito usado por Buchanan.* Quando quem escreve aceita o texto gerado sem o interrogar, abre-se uma distância entre o que apresenta e o que consegue defender: a dívida epistêmica. Ela afeta a autoria, a autenticidade, o sentimento de que o texto é seu e a capacidade de responder por ele, e cresce quando novos trabalhos se apoiam no que não foi examinado, como a dívida técnica no software. Delegar tarefas de baixo risco, como formatar referências ou corrigir a gramática, não é o problema. Para amortizar a dívida, os autores propõem reinvestir parte do tempo poupado: reconstruir o raciocínio antes de construir sobre um texto gerado e tornar visível o uso de IA ao compartilhá-lo, o mesmo propósito da [declaração de uso](declaracao.qmd). O próprio artigo traz uma declaração de uso de IA.
 
 **Naur P (1985).** *Programming as theory building.* Microprocessing and Microprogramming 15(5): 253–261. [doi:10.1016/0165-6074(85)90032-8](https://doi.org/10.1016/0165-6074(85)90032-8) (acesso pago).
 
