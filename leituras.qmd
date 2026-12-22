@@ -64,6 +64,10 @@ O que se sabe, até aqui, sobre os efeitos do uso de IA em quem aprende e em que
 
 *Texto que propõe o conceito usado por Buchanan.* Segundo o resumo de Buchanan, os autores apontam uma troca entre os ganhos imediatos da IA e o crescimento intelectual de longo prazo, e comparam a dívida epistêmica à dívida técnica da engenharia de software: atalhos aceitos sem exame tornam cada correção posterior mais cara. Não lemos o texto completo, que tem acesso pago.
 
+**Naur P (1985).** *Programming as theory building.* Microprocessing and Microprogramming 15(5): 253–261. [doi:10.1016/0165-6074(85)90032-8](https://doi.org/10.1016/0165-6074(85)90032-8) (acesso pago).
+
+*Clássico da computação, com ideia parecida.* Naur argumenta que programar é construir uma teoria, que fica na cabeça de quem programa e não cabe inteira no código nem na documentação. Trocando programa por texto: o que se perde ao delegar a escrita é a compreensão que só se forma ao escrever.
+
 ### Na pós-graduação e na avaliação por pares
 
 **Nordling L (2026).** *AI and the PhD student: friend or foe?* Nature 651: 842–844. [doi:10.1038/d41586-026-00843-y](https://doi.org/10.1038/d41586-026-00843-y)
