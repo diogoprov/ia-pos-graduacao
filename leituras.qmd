@@ -66,7 +66,7 @@ O que se sabe, até aqui, sobre os efeitos do uso de IA em quem aprende e em que
 
 **Naur P (1985).** *Programming as theory building.* Microprocessing and Microprogramming 15(5): 253–261. [doi:10.1016/0165-6074(85)90032-8](https://doi.org/10.1016/0165-6074(85)90032-8) (acesso pago).
 
-*Clássico da computação, com ideia parecida.* Naur argumenta que programar é construir uma teoria, que fica na cabeça de quem programa e não cabe inteira no código nem na documentação. Trocando programa por texto: o que se perde ao delegar a escrita é a compreensão que só se forma ao escrever.
+*Clássico da computação, com ideia parecida.* Para Naur, o objetivo principal de programar não é produzir programas, mas fazer quem programa construir uma teoria, no sentido de Ryle, de como o programa resolve o problema: saber fazer e saber explicar, justificar e responder a perguntas. Essa teoria fica com a equipe, e o código e a documentação não bastam para transmiti-la. Quando a equipe que a detém se desfaz, o programa "morre": continua rodando, mas já não se consegue modificá-lo com inteligência. Trocando programa por texto, é o mesmo risco que Buchanan e Unceta et al. apontam ao delegar a escrita à IA.
 
 ### Na pós-graduação e na avaliação por pares
 

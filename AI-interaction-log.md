@@ -98,6 +98,7 @@ Horários em UTC. As instruções do autor estão transcritas literalmente.
 | 22/12 | "Inclua também o artigo da Nature Machine Intelligence" | Referência conferida no OpenAlex (W7204264139): autores, volume, páginas e DOI. Texto completo com acesso pago, não lido; o comentário se limita ao que Buchanan relata, com essa ressalva. |
 | 22/12 | (Envio do PDF de Unceta et al. 2026) | Texto lido a partir da cópia enviada (não publicada no repositório); o comentário provisório foi trocado por um resumo do artigo. |
 | 22/12 | "A ideia é parecida com esse clássico" (link do ScienceDirect) | Identificado pelo DOI no OpenAlex (W2030836928): Naur (1985), *Programming as theory building*. Incluído logo após Unceta et al.; a aproximação com a escrita é sugestão do autor do guia. |
+| 22/12 | (Envio do PDF de Naur 1985) | Texto lido a partir da cópia enviada (não publicada no repositório); o comentário foi refeito com base no artigo (teoria no sentido de Ryle; vida, morte e revivência do programa). |
 
 ## Dados e privacidade
 
