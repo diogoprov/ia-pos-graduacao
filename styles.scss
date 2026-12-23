@@ -327,3 +327,9 @@ details.toc-movel {
   .p404-busca { margin-top: 1rem; }
   .p404-botoes p { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
 }
+
+// ---- Mapa antes do texto no celular -------------------------------------------
+@media (max-width: 767.98px) {
+  .mapa-topo { display: flex; flex-direction: column; }
+  .mapa-topo > .mapa-intro { order: 2; margin-top: 1rem; }
+}

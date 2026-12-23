@@ -5,9 +5,13 @@ description: "Mapa das universidades e instituições de pesquisa brasileiras co
 date-modified: last-modified
 ---
 
+::::: {.mapa-topo}
+
+::: {.mapa-intro}
 Toque num ponto (ou passe o mouse sobre ele) para ver os documentos da instituição e abra o link. Os estados estão coloridos pelo número de documentos **encontrados e conferidos**: um estado sem cor não quer dizer que nenhuma instituição dele tenha política, só que ainda não encontramos ou não conseguimos conferir.
 
 Conhece uma política que falta? Envie o link do documento oficial [pelo formulário do GitHub](https://github.com/diogoprov/ia-pos-graduacao/issues/new?template=nova-instituicao.yml) ou, sem conta no GitHub, [por e-mail](mailto:diogo.provete@ufms.br?subject=%5BMapa%5D%20Pol%C3%ADtica%20de%20IA%20de%20uma%20institui%C3%A7%C3%A3o&body=Institui%C3%A7%C3%A3o%20(nome%20e%20sigla)%3A%20%0AMunic%C3%ADpio%2FUF%20da%20sede%3A%20%0AT%C3%ADtulo%20e%20n%C3%BAmero%20do%20documento%3A%20%0ALink%20para%20o%20documento%20oficial%3A%20%0AA%20quem%20se%20aplica%3A%20) (diogo.provete@ufms.br). No mapa, cada instituição e cada estado também têm um atalho que abre o formulário já preenchido.
+:::
 
 ```{r}
 #| label: dados
@@ -132,6 +136,8 @@ function(el, x) {
   });
 }")
 ```
+
+:::::
 
 ::: {.callout-note appearance="simple"}
 ## Como este mapa foi feito
