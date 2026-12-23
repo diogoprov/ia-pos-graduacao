@@ -2,7 +2,7 @@
 title: "Docente e orientador"
 subtitle: "Orientar, avaliar e pesquisar com IA dentro das regras"
 description: "Como orientar, avaliar e pesquisar com IA dentro das Portarias CAPES nº 494/2026 e CNPq nº 3.004/2026."
-date-modified: 2026-12-18
+date-modified: last-modified
 ---
 
 ::: {.em-uma-frase}

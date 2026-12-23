@@ -2,7 +2,7 @@
 title: "Parecerista de projetos"
 subtitle: "Consultores *ad hoc*, comitês e comissões do CNPq e da CAPES"
 description: "O que pareceristas e consultores do CNPq e da CAPES podem e não podem fazer com ferramentas de IA."
-date-modified: 2026-12-18
+date-modified: last-modified
 ---
 
 ::: {.em-uma-frase}

@@ -2,7 +2,7 @@
 title: "Banca examinadora"
 subtitle: "Defesa oral, arguição e o que fazer (e não fazer) com detectores de IA"
 description: "Defesa oral sem IA, arguição e detectores: o que a Portaria CAPES nº 494/2026 diz para bancas examinadoras."
-date-modified: 2026-12-18
+date-modified: last-modified
 ---
 
 ::: {.em-uma-frase}

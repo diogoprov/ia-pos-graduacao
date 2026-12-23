@@ -3,7 +3,7 @@ title: "Acessos"
 subtitle: "Quantas pessoas estão usando este guia"
 toc: false
 description: "Contador público de acessos ao guia IA na pós-graduação."
-date-modified: 2026-12-18
+date-modified: last-modified
 ---
 
 ```{=html}

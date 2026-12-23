@@ -2,7 +2,7 @@
 title: "Perguntas frequentes"
 subtitle: "Respostas curtas, sempre com o artigo da norma. Quando a norma não trata do assunto, dizemos isso."
 description: "Perguntas frequentes sobre IA na pós-graduação: declarar corretor e tradução, IA na defesa, detectores, dados de pesquisa, pareceres e prazos, segundo as portarias da CAPES e do CNPq."
-date-modified: 2026-12-18
+date-modified: last-modified
 ---
 
 Cada resposta cita o artigo em que se apoia; passe o mouse (ou toque) no link para ler o texto. A marca [A norma não diz]{.silencio} indica que as portarias não tratam do ponto: nesses casos, o que vem depois é a leitura deste guia, não uma regra. Siga também as normas da sua instituição e do seu programa.

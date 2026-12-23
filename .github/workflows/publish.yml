@@ -20,6 +20,17 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # histórico completo, para as datas de atualização
+
+      # "Atualizado em" (date-modified: last-modified) usa a data do arquivo;
+      # num checkout novo ela seria a de hoje. Aqui cada .qmd recebe a data
+      # do último commit que o alterou.
+      - name: Restore file dates from git
+        run: |
+          git ls-files -z '*.qmd' | while IFS= read -r -d '' f; do
+            touch -d "$(git log -1 --format=%cI -- "$f")" "$f"
+          done
 
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2

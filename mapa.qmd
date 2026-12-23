@@ -2,7 +2,7 @@
 title: "Mapa das políticas institucionais"
 subtitle: "Universidades e instituições de pesquisa brasileiras com normas, políticas ou guias próprios sobre IA"
 description: "Mapa das universidades e instituições de pesquisa brasileiras com normas, políticas ou guias próprios sobre inteligência artificial."
-date-modified: 2026-12-18
+date-modified: last-modified
 ---
 
 Toque num ponto (ou passe o mouse sobre ele) para ver os documentos da instituição e abra o link. Os estados estão coloridos pelo número de documentos **encontrados e conferidos**: um estado sem cor não quer dizer que nenhuma instituição dele tenha política, só que ainda não encontramos ou não conseguimos conferir.
@@ -50,7 +50,11 @@ geobr_parquet <- function(arquivo, destino) {
 }
 if (!file.exists(f_uf))  geobr_parquet("states_2020_simplified.parquet", f_uf)
 if (!file.exists(f_mun)) geobr_parquet("municipalseats_2010.parquet", f_mun)
-estados <- st_read(f_uf, quiet = TRUE) |> st_transform(4326)
+# Contornos simplificados para a página ficar leve no celular: ms_simplify
+# (rmapshaper) mantém ~10% dos vértices e preserva as divisas comuns entre
+# estados, sem abrir frestas como a simplificação estado a estado.
+estados <- st_read(f_uf, quiet = TRUE) |> st_transform(4326) |>
+  rmapshaper::ms_simplify(keep = 0.1, keep_shapes = TRUE)
 sedes   <- st_read(f_mun, quiet = TRUE) |> st_transform(4326)
 
 norm <- function(x) tolower(iconv(x, "UTF-8", "ASCII//TRANSLIT"))

@@ -2,7 +2,7 @@
 title: "E as editoras?"
 subtitle: "As portarias valem para a pesquisa e a formação; o periódico tem as suas próprias regras"
 description: "O que as grandes editoras científicas exigem sobre IA e como conciliar com as portarias da CAPES e do CNPq."
-date-modified: 2026-12-18
+date-modified: last-modified
 ---
 
 As normas da CAPES e do CNPq **não substituem** a política do periódico onde você vai publicar: as duas se somam. Este resumo vem do bloco 2 da palestra [*IA na redação científica: ética, regras editoriais e boas práticas de reporte*](https://provetelab.org/ia-escrita-cientifica/), que traz as citações literais e os links para cada política.

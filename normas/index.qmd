@@ -2,7 +2,7 @@
 title: "As normas, lado a lado"
 subtitle: "O que cada portaria exige, de quem, e onde as três se sobrepõem"
 description: "Comparação lado a lado das Portarias CNPq nº 2.664/2026, CNPq nº 3.004/2026 e CAPES nº 494/2026 sobre inteligência artificial."
-date-modified: 2026-12-18
+date-modified: last-modified
 ---
 
 Em 2026 saíram três normas federais que mudam o uso de inteligência artificial na pesquisa e na pós-graduação. Elas **se somam**: um doutorando com bolsa CNPq que defende num programa avaliado pela CAPES está sob as três ao mesmo tempo.

@@ -37,24 +37,23 @@ website:
             href: normas/cnpq-3004.qmd
           - text: "Portaria CNPq nº 2.664/2026"
             href: normas/cnpq-2664.qmd
+          - text: "---"
+          - text: "E as editoras?"
+            href: editoras.qmd
       - text: "Perguntas frequentes"
         href: faq.qmd
       - text: "Gerador de declaração"
         href: declaracao.qmd
-      - text: "Editoras"
-        href: editoras.qmd
       - text: "Mapa institucional"
         href: mapa.qmd
+      - text: "Leituras"
+        href: leituras.qmd
       - text: "Mais"
         menu:
-          - text: "Leituras sugeridas"
-            href: leituras.qmd
           - text: "Novidades e atualizações"
             href: novidades.qmd
           - text: "Sobre este guia"
             href: sobre.qmd
-          - text: "Acessos ao site"
-            href: acessos.qmd
   page-footer:
     left: |
       Material de orientação: **não substitui o texto oficial** das normas. · [Novidades](/novidades.qmd) · [Acessos](/acessos.qmd)
@@ -85,3 +84,5 @@ execute:
   message: false
 
 lang: pt-BR
+language:
+  title-block-modified: "Atualizado em"

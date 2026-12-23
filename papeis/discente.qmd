@@ -2,7 +2,7 @@
 title: "Discente"
 subtitle: "Mestrado e doutorado: o que você pode fazer com IA, o que precisa declarar e como fica a defesa"
 description: "O que mestrandos e doutorandos podem fazer com IA, o que precisam declarar na tese ou dissertação e como fica a defesa, segundo a CAPES e o CNPq."
-date-modified: 2026-12-18
+date-modified: last-modified
 ---
 
 ::: {.em-uma-frase}

@@ -1,22 +1,38 @@
 ---
 title: "Leituras sugeridas"
 description: "Leituras sugeridas sobre o uso ético e responsável de IA na pesquisa, sobre como declarar esse uso e sobre os efeitos da IA na aprendizagem e na prática científica."
-date-modified: 2026-12-23
+date-modified: last-modified
 ---
+
+::: {.legenda-tags}
+Cada leitura traz uma etiqueta com o tipo de texto, como [Experimento]{.tag-leitura} [Ensaio]{.tag-leitura} [Análise documental]{.tag-leitura}, e, quando cabe, um aviso: [Preprint]{.tag-leitura .tag-alerta} [Acesso pago]{.tag-leitura .tag-alerta} [Em português]{.tag-leitura .tag-destaque} [Clássico]{.tag-leitura .tag-destaque}. Preprint quer dizer que o texto ainda não passou por revisão por pares.
+:::
 
 ## Para começar
 
 **Sampaio RC, Sabbatini M, Limongi R (2024).** *Diretrizes para o uso ético e responsável da Inteligência Artificial Generativa: um guia prático para pesquisadores.* Intercom, ABCP e Anpocs. [Página do e-book no Portcom/Intercom](https://portcom.intercom.org.br/ebooks/detalheEbook.php?id=57203).
 
+::: {.tags-leitura}
+[Guia]{.tag-leitura} [Em português]{.tag-leitura .tag-destaque}
+:::
+
 Um guia prático, em português e pensado para a realidade brasileira: explica como funciona a IA generativa e quais são os seus limites (vieses, privacidade, integridade acadêmica), propõe princípios para o seu uso na pesquisa, como a preservação da agência humana, e dá diretrizes por tipo de uso.
 
 **Andifes – GT de Inteligência Artificial na Educação Superior (2025).** *Diretrizes para o uso de Inteligência Artificial nas Instituições de Ensino Superior do Brasil.* [PDF no repositório institucional da UFAM](https://edoc.ufam.edu.br/bitstream/123456789/11159/1/DIRETRIZES%2018%20NOV%20-%20Revisada.pdf) (versão revisada de 18/11/2025; arquivo grande, cerca de 59 MB).
+
+::: {.tags-leitura}
+[Diretriz]{.tag-leitura} [Em português]{.tag-leitura .tag-destaque}
+:::
 
 Preparado por reitores, pró-reitores e gestores das universidades federais a pedido do MEC, para subsidiar o Referencial de IA na educação. Sistematiza as políticas já adotadas por algumas universidades e propõe recomendações para as instituições, entre elas comitês de IA, políticas institucionais, modelos de declaração de uso para trabalhos acadêmicos e formação de docentes e técnicos. Não é norma: serve de base para as políticas de cada instituição.
 
 ## Para declarar o uso de IA
 
 **Drobniak SM et al. (2026).** *A systematic map of generative AI guidelines and reporting in ecology and evolutionary biology: towards the framework of AI disclosure for Improved Transparency (AIdIT).* Research Integrity and Peer Review. [doi:10.1186/s41073-026-00230-1](https://doi.org/10.1186/s41073-026-00230-1)
+
+::: {.tags-leitura}
+[Mapa sistemático]{.tag-leitura}
+:::
 
 O framework **AIdIT** organiza a declaração por estágio da pesquisa e tipo de uso, e pede que se diga como a saída foi verificada. É a base do [modelo de declaração para teses e dissertações](papeis/discente.qmd#modelo) deste guia.
 
@@ -28,17 +44,33 @@ O que se sabe, até aqui, sobre os efeitos do uso de IA em quem aprende e em que
 
 **Liu G, Christian B, Dumbalska T, Bakker MA, Dubey R (2026).** *AI Assistance Reduces Persistence and Hurts Independent Performance.* Conference on Language Modeling (COLM 2026). [doi:10.52202/087202-0651](https://doi.org/10.52202/087202-0651) · [arXiv:2604.04721](https://arxiv.org/abs/2604.04721) · Reportagem: [Berkeley News](https://news.berkeley.edu/2026/10/09/using-ai-for-just-10-minutes-erodes-your-ability-to-persist-at-hard-things/)
 
+::: {.tags-leitura}
+[Experimento]{.tag-leitura}
+:::
+
 *Experimentos aleatorizados, 1.222 participantes.* Em tarefas de raciocínio matemático e de compreensão de texto, a ajuda da IA melhorou o desempenho enquanto estava disponível; sem ela, as pessoas foram pior e desistiram mais. Os autores atribuem o efeito ao hábito de esperar respostas imediatas, o que tira de quem aprende a experiência de resolver sozinho.
 
 **Bastani H, Bastani O, Sungu A, Ge H, Kabakcı Ö, Mariman R (2025).** *Generative AI without guardrails can harm learning: Evidence from high school mathematics.* PNAS 122(26): e2422633122. [doi:10.1073/pnas.2422633122](https://doi.org/10.1073/pnas.2422633122)
+
+::: {.tags-leitura}
+[Experimento]{.tag-leitura}
+:::
 
 *Experimento de campo, cerca de mil estudantes do ensino médio.* Com acesso ao GPT-4 as notas subiram; quando o acesso foi retirado, quem usou a versão sem salvaguardas foi pior do que quem nunca teve acesso. Uma versão desenhada como tutor, que não entrega a resposta pronta, praticamente eliminou esse prejuízo: o desenho do uso importa.
 
 **Kosmyna N et al. (2025).** *Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task.* arXiv. [doi:10.48550/arXiv.2506.08872](https://doi.org/10.48550/arXiv.2506.08872)
 
+::: {.tags-leitura}
+[Experimento]{.tag-leitura} [Preprint]{.tag-leitura .tag-alerta}
+:::
+
 *Preprint, 54 participantes (18 na última sessão), com eletroencefalografia.* Quem escreveu redações com um LLM mostrou menor conectividade cerebral que quem usou buscador ou nenhuma ferramenta, menor sensação de autoria do texto e mais dificuldade para citar o que acabara de escrever. Amostra pequena e ainda sem revisão por pares: leia como sinal, não como conclusão.
 
 **Lee H-P et al. (2025).** *The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers.* CHI 2025. [doi:10.1145/3706598.3713778](https://doi.org/10.1145/3706598.3713778)
+
+::: {.tags-leitura}
+[Levantamento]{.tag-leitura}
+:::
 
 *Levantamento, 319 profissionais e 936 exemplos de uso.* Quanto mais a pessoa confia na IA, menos pensamento crítico relata aplicar; quanto mais confia em si mesma, mais. O trabalho crítico muda de natureza: passa a ser verificar, integrar e supervisionar o que a ferramenta produz.
 
@@ -46,29 +78,57 @@ O que se sabe, até aqui, sobre os efeitos do uso de IA em quem aprende e em que
 
 **Messeri L, Crockett MJ (2024).** *Artificial intelligence and illusions of understanding in scientific research.* Nature 627: 49–58. [doi:10.1038/s41586-024-07146-0](https://doi.org/10.1038/s41586-024-07146-0)
 
+::: {.tags-leitura}
+[Ensaio]{.tag-leitura}
+:::
+
 *Perspectiva.* Discute como a confiança em ferramentas de IA pode dar a cientistas a ilusão de entender mais do que entendem e estreitar as perguntas e os métodos de uma área.
 
 **Hao Q, Xu F, Li Y, Evans JA (2026).** *Artificial intelligence tools expand scientists' impact but contract science's focus.* Nature 649: 1237–1243. [doi:10.1038/s41586-025-09922-y](https://doi.org/10.1038/s41586-025-09922-y)
+
+::: {.tags-leitura}
+[Bibliometria]{.tag-leitura}
+:::
 
 *Análise bibliométrica em larga escala.* Como diz o título: o uso de ferramentas de IA amplia o impacto individual de quem as usa (mais publicações e citações), mas a ciência feita com elas se concentra num conjunto mais estreito de temas.
 
 **Kobak D, González-Márquez R, Horvát E-Á, Lause J (2025).** *Delving into LLM-assisted writing in biomedical publications through excess vocabulary.* Science Advances 11(27): eadt3813. [doi:10.1126/sciadv.adt3813](https://doi.org/10.1126/sciadv.adt3813)
 
+::: {.tags-leitura}
+[Bibliometria]{.tag-leitura}
+:::
+
 *Análise de mais de 15 milhões de resumos do PubMed (2010–2024).* O aumento abrupto de certas palavras de estilo indica que pelo menos 13,5% dos resumos de 2024 passaram por um LLM, chegando a 40% em alguns subconjuntos.
 
 **Holzwarth L, González-Márquez R, Kobak D (2026).** *Most biomedical publications show signs of LLM-assisted writing.* Preprint, arXiv:2608.10715. [doi:10.48550/arXiv.2608.10715](https://doi.org/10.48550/arXiv.2608.10715)
+
+::: {.tags-leitura}
+[Bibliometria]{.tag-leitura} [Preprint]{.tag-leitura .tag-alerta}
+:::
 
 *Preprint, ainda sem revisão por pares; citado por Buchanan.* Os autores propõem um método para estimar o uso de LLMs a partir da mudança na frequência de palavras e o aplicam ao texto completo de artigos de acesso aberto do PubMed Central. No fim de 2025, 89% dos artigos mostravam excesso de vocabulário associado a LLMs (52% em 2024). O uso é duas vezes mais provável num parágrafo da Discussão (68%) do que num dos Métodos (32%).
 
 **Buchanan M (2026).** *The Hidden Debt of Writing with AI.* Physics 19, 178, 21 dez. 2026. American Physical Society. [Página do artigo](https://physics.aps.org/articles/v19/178)
 
+::: {.tags-leitura}
+[Ensaio]{.tag-leitura}
+:::
+
 *Artigo de opinião.* Para o autor, escrever é parte do pensar, e entregar a redação à IA tira o exercício intelectual que forma quem escreve. Recomenda usar a IA para revisar a redação, criticar argumentos e buscar contraexemplos, desconfiando da fluência das respostas. Com base em Unceta et al. (2026, *Nature Machine Intelligence*), chama de "dívida epistêmica" a distância entre os argumentos que se apresentam e a capacidade de explicá-los ou defendê-los, quando o texto gerado é aceito sem ser examinado.
 
 **Unceta I, Subías-Beltrán P, Pujol O (2026).** *The epistemic debt of generative AI.* Nature Machine Intelligence 8(9): 1328–1330. [doi:10.1038/s42256-026-01294-w](https://doi.org/10.1038/s42256-026-01294-w) (acesso pago).
 
+::: {.tags-leitura}
+[Ensaio]{.tag-leitura} [Acesso pago]{.tag-leitura .tag-alerta}
+:::
+
 *Comentário que propõe o conceito usado por Buchanan.* Quando quem escreve aceita o texto gerado sem o interrogar, abre-se uma distância entre o que apresenta e o que consegue defender: a dívida epistêmica. Ela afeta a autoria, a autenticidade, o sentimento de que o texto é seu e a capacidade de responder por ele, e cresce quando novos trabalhos se apoiam no que não foi examinado, como a dívida técnica no software. Delegar tarefas de baixo risco, como formatar referências ou corrigir a gramática, não é o problema. Para amortizar a dívida, os autores propõem reinvestir parte do tempo poupado: reconstruir o raciocínio antes de construir sobre um texto gerado e tornar visível o uso de IA ao compartilhá-lo, o mesmo propósito da [declaração de uso](declaracao.qmd). O próprio artigo traz uma declaração de uso de IA.
 
 **Naur P (1985).** *Programming as theory building.* Microprocessing and Microprogramming 15(5): 253–261. [doi:10.1016/0165-6074(85)90032-8](https://doi.org/10.1016/0165-6074(85)90032-8) (acesso pago).
+
+::: {.tags-leitura}
+[Ensaio]{.tag-leitura} [Clássico]{.tag-leitura .tag-destaque} [Acesso pago]{.tag-leitura .tag-alerta}
+:::
 
 *Clássico da computação, com ideia parecida.* Para Naur, o objetivo principal de programar não é produzir programas, mas fazer quem programa construir uma teoria, no sentido de Ryle, de como o programa resolve o problema: saber fazer e saber explicar, justificar e responder a perguntas. Essa teoria fica com a equipe, e o código e a documentação não bastam para transmiti-la. Quando a equipe que a detém se desfaz, o programa "morre": continua rodando, mas já não se consegue modificá-lo com inteligência. Trocando programa por texto, é o mesmo risco que Buchanan e Unceta et al. apontam ao delegar a escrita à IA.
 
@@ -76,25 +136,49 @@ O que se sabe, até aqui, sobre os efeitos do uso de IA em quem aprende e em que
 
 **Nordling L (2026).** *AI and the PhD student: friend or foe?* Nature 651: 842–844. [doi:10.1038/d41586-026-00843-y](https://doi.org/10.1038/d41586-026-00843-y)
 
+::: {.tags-leitura}
+[Reportagem]{.tag-leitura}
+:::
+
 *Reportagem.* Sobre o uso de IA por doutorandos na escrita, na programação e na busca de literatura, e o que isso significa para a formação de quem pesquisa.
 
 **Sen Gupta A (2025).** *PhD training needs a reboot in an AI world.* Nature 647: 27–28. [doi:10.1038/d41586-025-03572-w](https://doi.org/10.1038/d41586-025-03572-w)
+
+::: {.tags-leitura}
+[Ensaio]{.tag-leitura}
+:::
 
 *Comentário.* Um orientador simula o trabalho de um doutorando com um assistente de IA e mostra quanto do processo convencional do doutorado já pode ser acelerado pela ferramenta. Argumenta que a IA muda o que conta como contribuição original e que a formação doutoral precisa ser repensada.
 
 **Watkins M (2025).** *Your students need an AI-aware professor.* The Chronicle of Higher Education, 5 maio 2025. [Página do artigo](https://www.chronicle.com/article/your-students-need-an-ai-aware-professor) (acesso pago).
 
+::: {.tags-leitura}
+[Ensaio]{.tag-leitura} [Acesso pago]{.tag-leitura .tag-alerta}
+:::
+
 *Ensaio para docentes.* Propõe um plano de poucos minutos por semana para o professor se manter atualizado sobre IA (ler, experimentar e refletir), sem precisar adotá-la, e recomenda cuidado com os próprios dados ao testar ferramentas.
 
 **AAUP – Committee on Technology and Higher Education (2026).** *The State of AI in Higher Education.* American Association of University Professors, dezembro de 2026. [Página do relatório](https://www.aaup.org/reports-publications/aaup-policies-reports/topical-reports/state-ai-higher-education)
+
+::: {.tags-leitura}
+[Relatório]{.tag-leitura}
+:::
 
 *Relatório baseado em questionário qualitativo com pouco mais de 200 docentes associados, de tempo integral e parcial (taxa de resposta de cerca de 10%; não generalizável, como o próprio relatório adverte).* Descreve docentes que adotam a IA para "fazer mais com menos", diante de sobrecarga e de pouca participação nas decisões sobre tecnologia, e discute os efeitos sobre o ensino, a pesquisa e o trabalho docente.
 
 **Van Noorden R, Perkel JM (2023).** *AI and science: what 1,600 researchers think.* Nature 621: 672–675. [doi:10.1038/d41586-023-02980-0](https://doi.org/10.1038/d41586-023-02980-0)
 
+::: {.tags-leitura}
+[Levantamento]{.tag-leitura}
+:::
+
 *Levantamento com cerca de 1.600 pesquisadores.* Como cientistas usavam IA e o que esperavam e temiam dela.
 
 **Hosseini M, Horbach SPJM (2023).** *Fighting reviewer fatigue or amplifying bias? Considerations and recommendations for use of ChatGPT and other large language models in scholarly peer review.* Research Integrity and Peer Review 8: 4. [doi:10.1186/s41073-023-00133-5](https://doi.org/10.1186/s41073-023-00133-5)
+
+::: {.tags-leitura}
+[Ensaio]{.tag-leitura}
+:::
 
 *Ensaio com recomendações.* Riscos e cuidados no uso de LLMs na avaliação por pares; útil para quem emite parecer (veja também a página de [pareceristas](papeis/parecerista.qmd)).
 
@@ -106,21 +190,41 @@ Pesquisas feitas no Brasil sobre o uso de IA na pós-graduação e sobre as norm
 
 **Maciel RC, Lópes C (2026).** *Admissibilidade condicionada da inteligência artificial generativa na Pós-Graduação em Educação: critérios éticos, formativos e institucionais.* Práxis Educativa 21. [doi:10.5212/praxeduc.v.21.26948.082](https://doi.org/10.5212/praxeduc.v.21.26948.082)
 
+::: {.tags-leitura}
+[Estudo qualitativo]{.tag-leitura} [Em português]{.tag-leitura .tag-destaque}
+:::
+
 *Estudo qualitativo, 24 orientadores e pós-graduandos de dois programas de Educação de universidades públicas.* Os participantes não aceitam nem recusam a IA em bloco: admitem seu uso na dissertação e na tese sob condições (éticas, formativas e institucionais), que os autores chamam de *admissibilidade condicionada*.
 
 **Santos AAL, Ramos ASM, Andrade APV (2025).** *Uso ético do ChatGPT na pesquisa acadêmica: um estudo qualitativo com estudantes de pós-graduação em Administração.* Gestão.Org 23: 1–18. [doi:10.51359/1679-1827.2025.266173](https://doi.org/10.51359/1679-1827.2025.266173)
+
+::: {.tags-leitura}
+[Estudo qualitativo]{.tag-leitura} [Em português]{.tag-leitura .tag-destaque}
+:::
 
 *Estudo qualitativo, pós-graduandos em Administração de uma universidade federal.* Plágio, confiabilidade das informações e direitos autorais aparecem como preocupações; transparência algorítmica, proteção de dados e o "efeito Mateus" quase não são percebidos.
 
 **Torres RG (2025).** *Percepções sobre uso da inteligência artificial generativa de textos na escrita acadêmica: uma análise sobre diretrizes e autoria no contexto da pós-graduação em ensino de ciências e matemática da UNICAMP.* Dissertação de mestrado, Unicamp. [doi:10.47749/t/unicamp.2025.1517941](https://doi.org/10.47749/t/unicamp.2025.1517941)
 
+::: {.tags-leitura}
+[Dissertação]{.tag-leitura} [Em português]{.tag-leitura .tag-destaque}
+:::
+
 *Questionário com 26 discentes e docentes de um programa de pós-graduação.* Há consenso sobre a necessidade de diretrizes; para os participantes, a autoria pode mudar conforme o uso da IA, mas a responsabilidade autoral permanece.
 
 **Polastri PC, Linhalis F, Reis JC (2026).** *Assessing Graduate Students' Perceptions in Exploring Generative AI for Scientific Writing.* Anais do VII Workshop sobre as Implicações da Computação na Sociedade (WICS 2026), p. 44–59. [doi:10.5753/wics.2026.23311](https://doi.org/10.5753/wics.2026.23311) · Tutoriais, atividades e dados: [doi:10.25824/redu/blssta](https://doi.org/10.25824/redu/blssta)
 
+::: {.tags-leitura}
+[Estudo empírico]{.tag-leitura}
+:::
+
 *Avaliação com pós-graduandos em Computação que usaram IA na escrita científica a partir de tutoriais.* Os estudantes veem a IA como assistente, não como substituta da autoria. Os 11 tutoriais e as 5 atividades estão abertos e podem ser reaproveitados em disciplinas de escrita.
 
 **Amaral J, Tarchi C (2026).** *AI literacy through the lenses of graduate students: insights from scenario analysis.* SciELO Preprints. [doi:10.1590/scielopreprints.15885](https://doi.org/10.1590/scielopreprints.15885)
+
+::: {.tags-leitura}
+[Estudo empírico]{.tag-leitura} [Preprint]{.tag-leitura .tag-alerta}
+:::
 
 *Preprint; pós-graduandos avaliam um cenário hipotético de uso de IA.* A dimensão ética da literacia em IA foi a mais difícil de reconhecer: é justamente a que precisa de ensino explícito, como pede o [Art. 7 da Portaria CAPES nº 494/2026](normas/capes-494.qmd#art7).
 
@@ -128,33 +232,65 @@ Pesquisas feitas no Brasil sobre o uso de IA na pós-graduação e sobre as norm
 
 **Evangelista RL (2026).** *Entre conformidade e formação: inteligência artificial, erosão epistêmica e limites do paradigma regulatório na pós-graduação.* E-Compós. [doi:10.30962/e-comps.3409](https://doi.org/10.30962/e-comps.3409)
 
+::: {.tags-leitura}
+[Ensaio]{.tag-leitura} [Em português]{.tag-leitura .tag-destaque}
+:::
+
 *Ensaio com análise documental do Referencial do MEC (2026), da [Portaria CNPq nº 2.664/2026](normas/cnpq-2664.qmd) e da política de IA da Compós.* Argumenta que as respostas institucionais cuidam da conformidade e deixam de lado o processo formativo, e propõe o conceito de *erosão epistêmica*.
 
 **Moura ES, Aragão RC (2026).** *Políticas institucionais para IA generativa: limites e possibilidades da Portaria nº 39/PRPPG/UFC.* Fórum Linguístico 23: 1–17. [doi:10.5007/1984-8412.2026.e112326](https://doi.org/10.5007/1984-8412.2026.e112326)
+
+::: {.tags-leitura}
+[Análise documental]{.tag-leitura} [Em português]{.tag-leitura .tag-destaque}
+:::
 
 *Análise documental de uma norma de pós-graduação que está no [mapa](mapa.qmd).* Os autores leem na portaria uma lógica de desconfiança e controle, que deixa pouco espaço para a experimentação pedagógica.
 
 **Silva EC, Araújo Filho MAA, Porcellato AM (2026).** *Diretrizes para o uso de inteligência artificial em universidades públicas brasileiras: educação linguística em foco.* Linha D'Água 39(2): 107–136. [doi:10.11606/issn.2236-4242.v39i2p107-136](https://doi.org/10.11606/issn.2236-4242.v39i2p107-136)
 
+::: {.tags-leitura}
+[Análise documental]{.tag-leitura} [Em português]{.tag-leitura .tag-destaque}
+:::
+
 *Análise de seis diretrizes de universidades públicas.* Instrumentos em geral reativos, que legitimam o uso com responsabilidade humana, mas deixam as decisões a cargo dos docentes, sobrecarregando-os.
 
 **Paz AA (2026).** *Diretrizes para o uso de inteligência artificial generativa no ensino superior: orientações a partir de documentos de universidades brasileiras.* Educitec 12: e274726. [doi:10.31417/educitec.v12.2747](https://doi.org/10.31417/educitec.v12.2747)
+
+::: {.tags-leitura}
+[Análise documental]{.tag-leitura} [Em português]{.tag-leitura .tag-destaque}
+:::
 
 *Análise de quatro documentos institucionais (2024–2025).* Convergem em autoria humana, transparência, proteção de dados e pensamento crítico.
 
 **Bezerra AL, Santos EC (2026).** *Concepções de escrita e plágio em diretrizes sobre inteligência artificial de universidades públicas brasileiras.* Veredas 30(2). [doi:10.34019/1982-2243.2026.v30.52716](https://doi.org/10.34019/1982-2243.2026.v30.52716)
 
+::: {.tags-leitura}
+[Análise documental]{.tag-leitura} [Em português]{.tag-leitura .tag-destaque}
+:::
+
 *Análise documental.* As diretrizes falam muito em controle e prevenção do plágio e pouco da escrita como prática formativa.
 
 **Gomes RA, Mendes TA (2025).** *Um panorama das diretrizes relacionadas ao uso de inteligência artificial nos principais periódicos da Área Interdisciplinar da CAPES.* Encontros Bibli 30: 1–20. [doi:10.5007/1518-2924.2025.e103488](https://doi.org/10.5007/1518-2924.2025.e103488)
+
+::: {.tags-leitura}
+[Levantamento]{.tag-leitura} [Em português]{.tag-leitura .tag-destaque}
+:::
 
 *Levantamento nos sites dos periódicos.* Só 20,5% mencionavam IA generativa nas instruções aos autores e 7,5% nas de avaliação; os periódicos de maior impacto e custo tendiam a ter regras mais restritivas.
 
 **Santos AS, Carvalho MLSC, Cosmo MC, Victorino Evangelista I (2026).** *Conjunto de Dados sobre Políticas Institucionais de Integridade Acadêmica e Diretrizes de IA Generativa em Universidades da América Latina* (versão 1.0.0). Zenodo. [doi:10.5281/zenodo.22661179](https://doi.org/10.5281/zenodo.22661179)
 
+::: {.tags-leitura}
+[Conjunto de dados]{.tag-leitura}
+:::
+
 *Conjunto de dados (planilha), levantamento de abril de 2026.* As políticas de integridade e as diretrizes sobre IA das 15 universidades latino-americanas mais bem colocadas no ranking THE 2026, dez delas brasileiras, com documento, data, órgão responsável e referências. Ajudou a encontrar documentos para o [mapa](mapa.qmd); os que pudemos abrir foram conferidos antes de entrar.
 
 **Lópes C, Nascimento GPS, Marinho RAC, Rocha WL (2024).** *Inteligência artificial e a escrita auxiliada por algoritmos: o que sinalizam as associações científicas e seus periódicos?* Cadernos de Educação, Tecnologia e Sociedade 17(2): 623–648. [doi:10.14571/brajets.v17.n2.623-648](https://doi.org/10.14571/brajets.v17.n2.623-648)
+
+::: {.tags-leitura}
+[Levantamento]{.tag-leitura} [Em português]{.tag-leitura .tag-destaque}
+:::
 
 *Levantamento em 33 associações científicas e 50 periódicos brasileiros (maio–junho de 2023).* Nenhuma associação se opunha à IA generativa e só 3 periódicos tinham orientação a autores: um retrato do ponto de partida, antes das normas de 2026.
 
@@ -168,19 +304,35 @@ Cursos on-line e gratuitos oferecidos por empresas que desenvolvem ferramentas d
 
 **Anthropic – AI Fluency for Educators.** Claude Academy. [Página do curso](https://academy.claude.com/courses/ai-fluency-for-educators) (em inglês).
 
+::: {.tags-leitura}
+[Curso]{.tag-leitura}
+:::
+
 *Curso de nível intermediário, com quatro aulas em vídeo e um teste final.* Voltado a docentes, designers instrucionais e gestores do ensino. Aplica o arcabouço de fluência em IA das "4 Ds" (delegação, descrição, discernimento e diligência) ao planejamento de disciplinas, objetivos de aprendizagem, materiais e avaliações, e trata de verificar o que a IA produz e documentar o seu papel.
 
 **Google for Education – Série do Google para educadores sobre ensino com IA.** [Página da série](https://edu.google.com/intl/ALL_br/learning-center/google-ai-educator-series/) (em português).
 
+::: {.tags-leitura}
+[Curso]{.tag-leitura}
+:::
+
 *Sessões curtas, de 15 a 45 minutos, ao vivo ou no próprio ritmo, com selos digitais.* Inclui o ensino superior. Introduz o letramento em IA e o uso responsável com foco no Gemini e no Gemini Notebook.
 
 **Grow with Google – Generative AI for Educators with Gemini.** [Página do curso](https://grow.google/ai-for-educators/) (em inglês).
+
+::: {.tags-leitura}
+[Curso]{.tag-leitura}
+:::
 
 *Curso no próprio ritmo, com certificado.* Pensado para professores da educação básica (anos finais do fundamental e ensino médio), mas útil como introdução: o que é a IA generativa, seus limites e como usá-la com responsabilidade no preparo de aulas.
 
 ## A palestra que deu origem a este guia
 
 **Provete DB (2026).** *IA na redação científica: ética, regras editoriais e boas práticas de reporte.* Slides, CC BY 4.0. <https://provetelab.org/ia-escrita-cientifica/>
+
+::: {.tags-leitura}
+[Slides]{.tag-leitura} [Em português]{.tag-leitura .tag-destaque}
+:::
 
 Ética e autoria, as políticas das cinco maiores editoras e do COPE, a Portaria CNPq nº 2.664/2026, os limites dos LLMs e o framework AIdIT.
 

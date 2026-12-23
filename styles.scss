@@ -276,3 +276,54 @@ details.tabela-docs > summary { color: #3b4352; cursor: pointer; }
   .quadro-orientadores th:nth-child(1), .quadro-orientadores td:nth-child(1) { width: 34%; }
   .quadro-orientadores th:nth-child(3), .quadro-orientadores td:nth-child(3) { width: 26%; }
 }
+
+// ---- Data de atualização numa linha só ------------------------------------------
+#title-block-header.quarto-title-block.default {
+  .quarto-title-meta { display: block !important; margin-top: .4rem; }
+  .quarto-title-meta > div { display: flex !important; flex-wrap: nowrap; gap: .35rem; align-items: baseline; }
+  .quarto-title-meta-heading { text-transform: none !important; margin: 0 !important; font-size: .85rem;
+    opacity: 1; color: $bsl-muted; white-space: nowrap; }
+  .quarto-title-meta-contents, .quarto-title-meta-contents p { margin: 0 !important; font-size: .85rem;
+    color: $bsl-muted; white-space: nowrap; }
+}
+
+// ---- Título da barra no celular sem corte ------------------------------------
+@media (max-width: 575.98px) {
+  .navbar-title { font-size: 1.05rem; }
+}
+
+// ---- Página inicial: 6 papéis em 2 fileiras de 3 no computador --------------------
+@media (min-width: 992px) {
+  .papeis { grid-template-columns: repeat(3, 1fr); }
+}
+
+// ---- Índice recolhível no celular (criado por site.js) --------------------------
+details.toc-movel {
+  background: $bsl-bg-soft; border: 1px solid $bsl-border; border-radius: 8px;
+  padding: .45rem .9rem; margin: .2rem 0 1.2rem;
+  summary { cursor: pointer; font-weight: 600; color: $bsl-accent-dark; }
+  ul { margin: .4rem 0 .2rem; padding-left: 1.1rem; }
+  ul ul { padding-left: 1rem; }
+  li { margin: .2rem 0; }
+  a { text-decoration: none; }
+}
+@media (min-width: 768px) { details.toc-movel { display: none; } }
+
+// ---- Etiquetas das leituras ------------------------------------------------------
+.tags-leitura { margin: -.55rem 0 .45rem; }
+.tag-leitura {
+  display: inline-block; font-size: .74rem; font-weight: 600; line-height: 1.5;
+  padding: 0 .5rem; margin: 0 .25rem .2rem 0; border-radius: 999px;
+  background: #e3f0f5; color: $bsl-accent-dark; white-space: nowrap;
+  &.tag-alerta   { background: #fff3df; color: #8a4b08; }
+  &.tag-destaque { background: #edf6ee; color: #2f5d34; }
+}
+.legenda-tags { font-size: .92rem; color: $bsl-muted; background: $bsl-bg-soft;
+  border-radius: 8px; padding: .6rem .9rem; margin-bottom: 1.2rem; }
+
+// ---- Página 404 ---------------------------------------------------------------
+.pagina-404 { text-align: center; max-width: 34rem; margin: 0 auto;
+  svg { width: min(300px, 80%); height: auto; margin: .5rem auto 1rem; display: block; }
+  .p404-busca { margin-top: 1rem; }
+  .p404-botoes p { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+}

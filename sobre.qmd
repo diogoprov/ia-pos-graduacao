@@ -1,7 +1,7 @@
 ---
 title: "Sobre este guia"
 description: "Quem fez, como foi feito, como citar e a declaração de uso de IA do guia IA na pós-graduação."
-date-modified: 2026-12-18
+date-modified: last-modified
 ---
 
 ## O que é

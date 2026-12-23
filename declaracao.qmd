@@ -2,7 +2,7 @@
 title: "Gerador de declaração de uso de IA"
 subtitle: "Monte a declaração da sua tese, dissertação, artigo ou projeto no formato AIdIT, atendendo à CAPES e ao CNPq"
 description: "Formulário que monta, no navegador, a declaração de uso de inteligência artificial exigida pela Portaria CAPES nº 494/2026 (Art. 14) e pela Portaria CNPq nº 3.004/2026 (Art. 4º), no formato AIdIT."
-date-modified: 2026-12-18
+date-modified: last-modified
 toc: false
 page-layout: full
 include-after-body:

@@ -2,7 +2,7 @@
 title: "Coordenação de PPG"
 subtitle: "Literacia obrigatória, regimento, termo de responsabilidade e os prazos da Portaria CAPES nº 494"
 description: "Prazos, literacia obrigatória em IA, regimento e termo de responsabilidade: o que a Portaria CAPES nº 494/2026 exige da coordenação de PPG."
-date-modified: 2026-12-18
+date-modified: last-modified
 ---
 
 ::: {.em-uma-frase}

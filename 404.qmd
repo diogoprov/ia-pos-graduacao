@@ -1,0 +1,69 @@
+---
+title: "Página não encontrada"
+description: "Página não encontrada no guia IA na pós-graduação."
+toc: false
+---
+
+::: {.pagina-404}
+
+```{=html}
+<svg viewBox="0 0 320 260" role="img" aria-labelledby="robo-titulo robo-desc" xmlns="http://www.w3.org/2000/svg">
+  <title id="robo-titulo">Robô confuso procurando a página</title>
+  <desc id="robo-desc">Um robozinho com uma lupa olha para uma folha em branco, cercado de pontos de interrogação. No peito, a tela mostra 404.</desc>
+  <!-- chão -->
+  <ellipse cx="160" cy="238" rx="118" ry="12" fill="#e3dccd"/>
+  <!-- folha em branco -->
+  <g transform="rotate(-8 255 170)">
+    <rect x="222" y="118" width="64" height="84" rx="4" fill="#fff" stroke="#c9c0ad" stroke-width="2"/>
+    <path d="M232 136h44M232 148h44M232 160h30" stroke="#e3dccd" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 9"/>
+  </g>
+  <!-- antena -->
+  <line x1="130" y1="48" x2="130" y2="26" stroke="#144f64" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="130" cy="22" r="7" fill="#c0571b"/>
+  <!-- cabeça, levemente inclinada -->
+  <g transform="rotate(-10 130 78)">
+    <rect x="84" y="48" width="92" height="64" rx="16" fill="#1c6e8c"/>
+    <rect x="96" y="60" width="68" height="40" rx="10" fill="#f3eee3"/>
+    <!-- olhos: um grande, um pequeno (cara de dúvida) -->
+    <circle cx="116" cy="80" r="8" fill="#144f64"/>
+    <circle cx="119" cy="77" r="2.5" fill="#fff"/>
+    <circle cx="146" cy="81" r="5" fill="#144f64"/>
+    <!-- sobrancelha levantada -->
+    <path d="M106 66 q10 -8 20 -2" stroke="#144f64" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- boca torta -->
+    <path d="M118 94 q8 -4 16 2 q6 4 12 -1" stroke="#144f64" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- corpo -->
+  <rect x="92" y="118" width="80" height="78" rx="14" fill="#144f64"/>
+  <rect x="104" y="130" width="56" height="30" rx="6" fill="#0d3442"/>
+  <text x="132" y="152" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#a9cfdc">404</text>
+  <circle cx="114" cy="178" r="5" fill="#c0571b"/>
+  <circle cx="132" cy="178" r="5" fill="#5fa3bb"/>
+  <circle cx="150" cy="178" r="5" fill="#f3eee3"/>
+  <!-- pernas -->
+  <rect x="104" y="196" width="16" height="34" rx="6" fill="#1c6e8c"/>
+  <rect x="144" y="196" width="16" height="34" rx="6" fill="#1c6e8c"/>
+  <!-- braço esquerdo coçando a cabeça -->
+  <path d="M92 132 q-28 -10 -18 -52" stroke="#1c6e8c" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <!-- braço direito com a lupa -->
+  <path d="M172 136 q26 4 40 -8" stroke="#1c6e8c" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <line x1="212" y1="128" x2="222" y2="116" stroke="#59616b" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="234" cy="102" r="19" fill="#e3f0f5" fill-opacity=".7" stroke="#59616b" stroke-width="6"/>
+  <!-- interrogações -->
+  <text x="44" y="70" font-family="Georgia, serif" font-size="34" font-weight="700" fill="#c0571b">?</text>
+  <text x="196" y="52" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#5fa3bb" transform="rotate(12 196 52)">?</text>
+  <text x="268" y="96" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#c0571b" transform="rotate(-10 268 96)">?</text>
+</svg>
+```
+
+**Esta página não existe.** Nem a IA conseguiu encontrá-la, e preferimos assim: por aqui, link inventado não entra.
+
+Talvez o endereço tenha mudado ou esteja incompleto. Tente por um destes caminhos:
+
+::: {.p404-botoes}
+[Escolher o seu papel](index.qmd){.btn .btn-primary} [Perguntas frequentes](faq.qmd){.btn .btn-outline-primary} [Mapa institucional](mapa.qmd){.btn .btn-outline-primary} [Leituras](leituras.qmd){.btn .btn-outline-primary}
+:::
+
+[Ou use a busca, no ícone de lupa lá em cima.]{.p404-busca}
+
+:::

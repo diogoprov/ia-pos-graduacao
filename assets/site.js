@@ -157,7 +157,30 @@
     rodape.appendChild(p);
   }
 
+  // ---- Índice recolhível no celular --------------------------------------------
+  // Abaixo de 768 px o Quarto esconde o "Nesta página" da margem; nas páginas
+  // longas, uma cópia recolhível entra logo depois do título.
+  function iniciarIndiceMovel() {
+    var toc = document.querySelector("#TOC > ul");
+    var cab = document.getElementById("title-block-header");
+    if (!toc || !cab || toc.querySelectorAll("a").length < 4) return;
+    var d = document.createElement("details");
+    d.className = "toc-movel";
+    var s = document.createElement("summary");
+    s.textContent = "Nesta página";
+    var lista = toc.cloneNode(true);
+    $$("[id]", lista).forEach(function (el) { el.removeAttribute("id"); });
+    $$("a", lista).forEach(function (a) {
+      a.className = "";
+      a.addEventListener("click", function () { d.open = false; });
+    });
+    d.appendChild(s);
+    d.appendChild(lista);
+    cab.insertAdjacentElement("afterend", d);
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
+    iniciarIndiceMovel();
     iniciarCorrecao();
     iniciarPapeis();
     iniciarCopiar();

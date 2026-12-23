@@ -2,7 +2,7 @@
 title: "Gestão"
 subtitle: "Reitoria, pró-reitorias e direção de institutos, faculdades e escolas"
 description: "O que reitorias, pró-reitorias e direções de institutos precisam fazer diante das portarias da CAPES e do CNPq sobre IA."
-date-modified: 2026-12-18
+date-modified: last-modified
 ---
 
 ::: {.em-uma-frase}
