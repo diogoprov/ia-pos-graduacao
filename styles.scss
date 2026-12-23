@@ -332,4 +332,11 @@ details.toc-movel {
 @media (max-width: 767.98px) {
   .mapa-topo { display: flex; flex-direction: column; }
   .mapa-topo > .mapa-intro { order: 2; margin-top: 1rem; }
+  .mapa-topo .leaflet.html-widget { height: min(70vh, 460px) !important; }
+  .mapa-topo .leaflet-control.legend { font-size: .68rem; line-height: 1.2; padding: 4px 6px; }
+  .mapa-topo .leaflet-control.legend i { width: 12px; height: 12px; margin-right: 4px; }
+  // Telas estreitas: a legenda sobe para o canto superior direito (Atlântico),
+  // para não cobrir o Sul e o Sudeste
+  .mapa-topo .leaflet-bottom.leaflet-left { top: 0; right: 0; bottom: auto; left: auto; }
+  .mapa-topo .leaflet-bottom.leaflet-left .leaflet-control { margin: 8px 8px 0 0; float: right; }
 }

@@ -112,7 +112,10 @@ estados$popup <- paste0("<strong>", htmlEscape(estados$rotulo), "</strong>",
                                          function(m) form_url(municipio = m), ""),
                                   "＋ Sugerir uma política de instituição deste estado"))
 
-m <- leaflet(options = leafletOptions(minZoom = 3, maxZoom = 10)) |>
+# Enquadramento pelos limites do país: o zoom se ajusta à largura da tela
+# (zoomSnap fracionário para o Brasil caber inteiro também no celular)
+bb <- unname(st_bbox(estados))
+m <- leaflet(options = leafletOptions(minZoom = 2, maxZoom = 10, zoomSnap = 0.25)) |>
   addPolygons(data = estados, fillColor = ~pal(n_docs), fillOpacity = .75,
               color = "#ffffff", weight = 1, label = ~rotulo, popup = ~popup,
               highlightOptions = highlightOptions(weight = 2, color = "#144f64", bringToFront = FALSE)) |>
@@ -121,10 +124,10 @@ m <- leaflet(options = leafletOptions(minZoom = 3, maxZoom = 10)) |>
                    fillColor = "#c0571b", fillOpacity = .95,
                    popup = ~popup, label = ~paste0(sigla, " (", n, ")"),
                    popupOptions = popupOptions(maxWidth = 340, closeOnClick = TRUE)) |>
-  addLegend("bottomright", pal = pal, values = estados$n_docs,
+  addLegend("bottomleft", pal = pal, values = estados$n_docs,
             title = "Documentos<br>por estado", opacity = .9,
             labFormat = function(type, cuts, p) c("nenhum encontrado", "1", "2–3", "4–5", "6 ou mais")) |>
-  setView(lng = -52, lat = -15, zoom = 4)
+  fitBounds(bb[1], bb[2], bb[3], bb[4], options = list(padding = c(8, 8)))
 
 # Abre o popup ao passar o mouse, para que o link fique clicável
 htmlwidgets::onRender(m, "

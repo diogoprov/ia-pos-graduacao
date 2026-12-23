@@ -13,7 +13,7 @@ Para receber avisos de atualização, acompanhe o [repositório no GitHub](https
 - **Navegação**: Leituras entra na barra superior, e "E as editoras?" passa para o menu "As normas".
 - **Leituras**: cada leitura ganha etiquetas com o tipo de texto (experimento, ensaio, análise documental etc.) e avisos de preprint, acesso pago e texto em português.
 - **Celular**: páginas longas ganham um índice recolhível ("Nesta página") logo abaixo do título, e o nome do guia aparece inteiro na barra.
-- **Mapa no celular**: o mapa aparece logo abaixo do título, antes das instruções.
+- **Mapa no celular**: o mapa aparece logo abaixo do título, antes das instruções, e o enquadramento se ajusta à tela, com o Brasil inteiro visível em qualquer aparelho.
 - **Mapa mais leve**: os contornos dos estados foram simplificados, e a página caiu de 3,4 MB para menos de 0,5 MB.
 - **Datas**: o "Atualizado em" de cada página agora vem da data da última alteração registrada no repositório.
 - **Página de erro**: endereços inexistentes levam a uma página com caminhos de volta para o guia.
