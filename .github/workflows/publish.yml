@@ -25,11 +25,13 @@ jobs:
 
       # "Atualizado em" (date-modified: last-modified) usa a data do arquivo;
       # num checkout novo ela seria a de hoje. Aqui cada .qmd recebe a data
-      # do último commit que o alterou.
+      # do último commit que o alterou. Commits listados em .datas-ignorar
+      # (mudanças só de forma, em muitas páginas de uma vez) não contam.
       - name: Restore file dates from git
         run: |
           git ls-files -z '*.qmd' | while IFS= read -r -d '' f; do
-            touch -d "$(git log -1 --format=%cI -- "$f")" "$f"
+            d=$(git log --format='%H %cI' -- "$f" | grep -v -F -f .datas-ignorar | head -1 | cut -d' ' -f2 || true)
+            if [ -n "$d" ]; then touch -d "$d" "$f"; fi
           done
 
       - name: Set up Quarto
