@@ -2,7 +2,7 @@
 title: "Novidades e atualizações"
 subtitle: "O que mudou no guia e nas normas que ele acompanha"
 description: "Histórico de atualizações do guia IA na pós-graduação e das normas da CAPES e do CNPq sobre inteligência artificial."
-date-modified: 2026-12-22
+date-modified: 2026-12-23
 toc: false
 ---
 
@@ -10,7 +10,7 @@ Para receber avisos de atualização, acompanhe o [repositório no GitHub](https
 
 ## 21 de dezembro de 2026
 
-- **Leituras**: entra o texto de Mark Buchanan na revista Physics (APS), *The Hidden Debt of Writing with AI*, e o artigo da Nature Machine Intelligence em que ele se apoia, *The epistemic debt of generative AI*, e o clássico de Peter Naur, *Programming as theory building* (1985), com ideia parecida ([ver](leituras.qmd#pesquisa)).
+- **Leituras**: entra o texto de Mark Buchanan na revista Physics (APS), *The Hidden Debt of Writing with AI*, e o artigo da Nature Machine Intelligence em que ele se apoia, *The epistemic debt of generative AI*, o preprint de Holzwarth et al. que ele cita, segundo o qual a maioria dos artigos biomédicos já mostra sinais de escrita com LLM, e o clássico de Peter Naur, *Programming as theory building* (1985), com ideia parecida ([ver](leituras.qmd#pesquisa)).
 
 ## 18 de dezembro de 2026
 

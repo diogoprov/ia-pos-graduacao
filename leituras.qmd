@@ -56,6 +56,10 @@ O que se sabe, até aqui, sobre os efeitos do uso de IA em quem aprende e em que
 
 *Análise de mais de 15 milhões de resumos do PubMed (2010–2024).* O aumento abrupto de certas palavras de estilo indica que pelo menos 13,5% dos resumos de 2024 passaram por um LLM, chegando a 40% em alguns subconjuntos.
 
+**Holzwarth L, González-Márquez R, Kobak D (2026).** *Most biomedical publications show signs of LLM-assisted writing.* Preprint, arXiv:2608.10715. [doi:10.48550/arXiv.2608.10715](https://doi.org/10.48550/arXiv.2608.10715)
+
+*Preprint, ainda sem revisão por pares; citado por Buchanan.* Os autores propõem um método para estimar o uso de LLMs a partir da mudança na frequência de palavras e o aplicam ao texto completo de artigos de acesso aberto do PubMed Central. No fim de 2025, 89% dos artigos mostravam excesso de vocabulário associado a LLMs (52% em 2024). O uso é duas vezes mais provável num parágrafo da Discussão (68%) do que num dos Métodos (32%).
+
 **Buchanan M (2026).** *The Hidden Debt of Writing with AI.* Physics 19, 178, 21 dez. 2026. American Physical Society. [Página do artigo](https://physics.aps.org/articles/v19/178)
 
 *Artigo de opinião.* Para o autor, escrever é parte do pensar, e entregar a redação à IA tira o exercício intelectual que forma quem escreve. Recomenda usar a IA para revisar a redação, criticar argumentos e buscar contraexemplos, desconfiando da fluência das respostas. Com base em Unceta et al. (2026, *Nature Machine Intelligence*), chama de "dívida epistêmica" a distância entre os argumentos que se apresentam e a capacidade de explicá-los ou defendê-los, quando o texto gerado é aceito sem ser examinado.

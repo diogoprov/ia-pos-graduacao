@@ -99,6 +99,7 @@ Horários em UTC. As instruções do autor estão transcritas literalmente.
 | 22/12 | (Envio do PDF de Unceta et al. 2026) | Texto lido a partir da cópia enviada (não publicada no repositório); o comentário provisório foi trocado por um resumo do artigo. |
 | 22/12 | "A ideia é parecida com esse clássico" (link do ScienceDirect) | Identificado pelo DOI no OpenAlex (W2030836928): Naur (1985), *Programming as theory building*. Incluído logo após Unceta et al.; a aproximação com a escrita é sugestão do autor do guia. |
 | 22/12 | (Envio do PDF de Naur 1985) | Texto lido a partir da cópia enviada (não publicada no repositório); o comentário foi refeito com base no artigo (teoria no sentido de Ryle; vida, morte e revivência do programa). |
+| 23/12 | "Inclua também o Holzwarth et al. citado pelo Buchanan. Faça uma auditoria e me diga o que pode melhorar no site, inclua tanto visual quanto UX" | Preprint conferido no arXiv (v1, 11/8/2026; resumo e texto completo). Os números do comentário vêm do resumo e do texto; o valor de 77% para 2025 citado por Buchanan não foi localizado no texto e ficou de fora. Auditoria feita com capturas de tela em computador e celular. |
 
 ## Dados e privacidade
 
