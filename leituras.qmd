@@ -1,7 +1,7 @@
 ---
 title: "Leituras sugeridas"
 description: "Leituras sugeridas sobre o uso ético e responsável de IA na pesquisa, sobre como declarar esse uso e sobre os efeitos da IA na aprendizagem e na prática científica."
-date-modified: 2026-12-18
+date-modified: 2026-12-23
 ---
 
 ## Para começar
