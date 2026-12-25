@@ -8,6 +8,10 @@ toc: false
 
 Para receber avisos de atualização, acompanhe o [repositório no GitHub](https://github.com/diogoprov/ia-pos-graduacao) (botão *Watch*). Cada versão do guia é arquivada no [Zenodo](https://doi.org/10.5281/zenodo.25363691), com DOI.
 
+## 25 de dezembro de 2026
+
+- **Leituras**: a lista de cursos para docentes passa a incluir vídeos, começando por *7 AI Skills You Actually Need*, do canal IBM Technology ([ver](leituras.qmd#cursos)).
+
 ## 23 de dezembro de 2026
 
 - **Navegação**: Leituras entra na barra superior, e "E as editoras?" passa para o menu "As normas".

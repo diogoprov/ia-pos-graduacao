@@ -298,9 +298,9 @@ Pesquisas feitas no Brasil sobre o uso de IA na pós-graduação e sobre as norm
 
 {{< include _quadro-orientadores.md >}}
 
-## Cursos sobre IA para docentes {#cursos}
+## Cursos e vídeos sobre IA para docentes {#cursos}
 
-Cursos on-line e gratuitos oferecidos por empresas que desenvolvem ferramentas de IA. Os exemplos práticos usam as ferramentas da própria empresa; vale fazê-los com esse olhar crítico.
+Cursos e vídeos on-line e gratuitos oferecidos por empresas que desenvolvem ferramentas de IA. Os exemplos práticos usam as ferramentas da própria empresa; vale fazê-los com esse olhar crítico.
 
 **Anthropic – AI Fluency for Educators.** Claude Academy. [Página do curso](https://academy.claude.com/courses/ai-fluency-for-educators) (em inglês).
 
@@ -325,6 +325,14 @@ Cursos on-line e gratuitos oferecidos por empresas que desenvolvem ferramentas d
 :::
 
 *Curso no próprio ritmo, com certificado.* Pensado para professores da educação básica (anos finais do fundamental e ensino médio), mas útil como introdução: o que é a IA generativa, seus limites e como usá-la com responsabilidade no preparo de aulas.
+
+**IBM Technology – *7 AI Skills You Actually Need*.** Vídeo no YouTube. [Assistir](https://www.youtube.com/watch?v=q90cWKfItQU)
+
+::: {.tags-leitura}
+[Vídeo]{.tag-leitura}
+:::
+
+*Vídeo do canal IBM Technology.* Ainda sem resumo: o YouTube bloqueou o acesso automatizado à página, e não conseguimos conferir a data, a duração nem o conteúdo.
 
 ## A palestra que deu origem a este guia
 
