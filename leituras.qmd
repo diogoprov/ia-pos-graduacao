@@ -334,6 +334,14 @@ Cursos e vídeos on-line e gratuitos oferecidos por empresas que desenvolvem fer
 
 *Vídeo do canal IBM Technology.* Ainda sem resumo: o YouTube bloqueou o acesso automatizado à página, e não conseguimos conferir a data, a duração nem o conteúdo.
 
+**Andy Stapleton – *Your Research Skills Will Fade If You Use AI Like This (10 Rules to Fix It)*.** Vídeo no YouTube. [Assistir](https://www.youtube.com/watch?v=bC4MFq_K0mY)
+
+::: {.tags-leitura}
+[Vídeo]{.tag-leitura}
+:::
+
+*Vídeo do canal de Andy Stapleton, voltado a pesquisadores.* Ainda sem resumo, pelo mesmo motivo do anterior: o título fala em dez regras para que o uso de IA não enfraqueça as habilidades de pesquisa.
+
 ## A palestra que deu origem a este guia
 
 **Provete DB (2026).** *IA na redação científica: ética, regras editoriais e boas práticas de reporte.* Slides, CC BY 4.0. <https://provetelab.org/ia-escrita-cientifica/>

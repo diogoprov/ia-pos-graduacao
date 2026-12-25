@@ -104,6 +104,7 @@ Horários em UTC. As instruções do autor estão transcritas literalmente.
 | 23/12 | "Coloque o mapa antes do texto no celular" | Texto de abertura e mapa envolvidos num bloco; abaixo de 768 px o CSS inverte a ordem (mapa primeiro). No computador nada muda. Conferido com capturas de tela. |
 | 23/12 | "Pode ajustar o enquadramento do mapa" | setView fixo trocado por fitBounds nos limites dos estados (zoom fracionário, pequena margem); altura menor no celular; legenda no canto inferior esquerdo e, em telas estreitas, no superior direito, para não cobrir o Sul e o Sudeste. Testado em iPhone SE, iPhone 13, iPad Mini e computador: o país cabe inteiro em todos. |
 | 25/12 | "Adicione esses vídeos para leitura" (dois links do YouTube) | Os dois links são o mesmo vídeo (ID q90cWKfItQU), com códigos de compartilhamento diferentes. Título e canal conferidos pelo oEmbed do YouTube; a página do vídeo pediu verificação de robô, que não foi contornada, então data, duração e conteúdo não foram conferidos e a entrada não tem resumo. |
+| 25/12 | Mais dois links do YouTube | O primeiro é de novo o vídeo da IBM (já incluído). O segundo (bC4MFq_K0mY) é de Andy Stapleton; título e canal conferidos pelo oEmbed, conteúdo não conferido pelo mesmo bloqueio. |
 
 ## Dados e privacidade
 

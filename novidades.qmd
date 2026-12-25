@@ -10,7 +10,7 @@ Para receber avisos de atualização, acompanhe o [repositório no GitHub](https
 
 ## 25 de dezembro de 2026
 
-- **Leituras**: a lista de cursos para docentes passa a incluir vídeos, começando por *7 AI Skills You Actually Need*, do canal IBM Technology ([ver](leituras.qmd#cursos)).
+- **Leituras**: a lista de cursos para docentes passa a incluir vídeos, *7 AI Skills You Actually Need*, do canal IBM Technology, e *Your Research Skills Will Fade If You Use AI Like This*, de Andy Stapleton ([ver](leituras.qmd#cursos)).
 
 ## 23 de dezembro de 2026
 
