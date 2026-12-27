@@ -340,3 +340,12 @@ details.toc-movel {
   .mapa-topo .leaflet-bottom.leaflet-left { top: 0; right: 0; bottom: auto; left: auto; }
   .mapa-topo .leaflet-bottom.leaflet-left .leaflet-control { margin: 8px 8px 0 0; float: right; }
 }
+
+// ---- Página de acessos ------------------------------------------------------------
+.acessos-fig { margin: .5rem 0 1rem; min-height: 120px;
+  svg { max-width: 100%; height: auto; } figure { margin: 0; } }
+.acessos-meta { font-size: .88rem; color: $bsl-muted; margin: .2rem 0; }
+.acessos-aviso { color: $bsl-muted; font-style: italic; }
+.acessos-botoes { display: flex; gap: .4rem; margin: .4rem 0 .2rem;
+  button[aria-pressed="true"] { background: $bsl-accent; color: #fff; } }
+.acessos-tabela { max-width: 26rem; font-size: .92rem; }

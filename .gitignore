@@ -6,3 +6,5 @@
 .Rhistory
 .RData
 **/*.quarto_ipynb
+# gerado no CI a partir da API do GoatCounter
+/assets/acessos.json

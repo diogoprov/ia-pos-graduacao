@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: "17 9 * * *"   # todo dia (06:17 em Brasília): atualiza o mapa e o gráfico de acessos
 
 permissions:
   contents: read
@@ -33,6 +35,13 @@ jobs:
             d=$(git log --format='%H %cI' -- "$f" | grep -v -F -f .datas-ignorar | head -1 | cut -d' ' -f2 || true)
             if [ -n "$d" ]; then touch -d "$d" "$f"; fi
           done
+
+      # Totais agregados de acesso (por dia, país e estado) para a página
+      # acessos.html. A chave fica no secret GOATCOUNTER_KEY e não vai para o site.
+      - name: Fetch access stats from GoatCounter
+        env:
+          GOATCOUNTER_KEY: ${{ secrets.GOATCOUNTER_KEY }}
+        run: python3 scripts/goatcounter_acessos.py
 
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2

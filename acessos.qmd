@@ -1,8 +1,8 @@
 ---
 title: "Acessos"
-subtitle: "Quantas pessoas estão usando este guia"
+subtitle: "Quantas pessoas estão usando este guia, e de onde"
 toc: false
-description: "Contador público de acessos ao guia IA na pós-graduação."
+description: "Contador público, gráfico diário e mapa dos acessos ao guia IA na pós-graduação."
 date-modified: last-modified
 ---
 
@@ -30,9 +30,39 @@ date-modified: last-modified
 </script>
 ```
 
-Os números são atualizados com até quatro horas de atraso. O **[painel público completo](https://ia-pos-graduacao.goatcounter.com)** mostra o gráfico de visitas ao longo do tempo, as páginas mais lidas, de onde vêm os acessos e a lista por país.
+Os números acima são atualizados com até quatro horas de atraso.
+
+## Visitas por dia
+
+<p id="acessos-atualizado" class="acessos-meta"></p>
+
+<div id="acessos-grafico" class="acessos-fig"><p class="acessos-aviso">Carregando…</p></div>
+
+## De onde vêm os acessos
+
+<div id="acessos-botoes" class="acessos-botoes" role="group" aria-label="Escolher o mapa" hidden>
+<button type="button" class="btn btn-sm btn-outline-primary" data-vista="mundo" aria-pressed="true">Mundo</button>
+<button type="button" class="btn btn-sm btn-outline-primary" data-vista="brasil" aria-pressed="false">Brasil, por estado</button>
+</div>
+
+<div id="acessos-mapa" class="acessos-fig"><p class="acessos-aviso">Carregando…</p></div>
+
+<p id="acessos-nota" class="acessos-meta"></p>
+
+<details class="tabela-docs">
+<summary>Ver os países em tabela</summary>
+<div id="acessos-tabela"></div>
+</details>
+
+O mapa e o gráfico são atualizados uma vez por dia e a cada atualização do guia. O **[painel público completo](https://ia-pos-graduacao.goatcounter.com)** mostra também as páginas mais lidas e de onde vêm os links.
+
+```{=html}
+<script src="assets/vendor/d3-7.9.2.min.js"></script>
+<script src="assets/vendor/plot-0.6.19.umd.min.js"></script>
+<script src="assets/acessos.js"></script>
+```
 
 ::: {.callout-note appearance="simple"}
 ## Privacidade
-A contagem é feita com o [GoatCounter](https://www.goatcounter.com), um serviço de análise de acesso de [código aberto](https://github.com/arp242/goatcounter) que se propõe a não rastrear dados pessoais. Se o seu bloqueador de anúncios impedir a contagem, o site funciona normalmente.
+A contagem é feita com o [GoatCounter](https://www.goatcounter.com), um serviço de análise de acesso de [código aberto](https://github.com/arp242/goatcounter) que se propõe a não rastrear dados pessoais. Se o seu bloqueador de anúncios impedir a contagem, o site funciona normalmente. O mapa e o gráfico usam só totais agregados (por dia, por país e por estado), baixados da API do GoatCounter na hora de publicar o site; a chave da API não fica no site.
 :::

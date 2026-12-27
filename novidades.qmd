@@ -8,6 +8,10 @@ toc: false
 
 Para receber avisos de atualização, acompanhe o [repositório no GitHub](https://github.com/diogoprov/ia-pos-graduacao) (botão *Watch*). Cada versão do guia é arquivada no [Zenodo](https://doi.org/10.5281/zenodo.25363691), com DOI.
 
+## 27 de dezembro de 2026
+
+- **Acessos**: a página de [acessos](acessos.qmd) ganha um gráfico de visitas por dia e um mapa de onde vêm os acessos (países e, quando houver, estados brasileiros), atualizados todo dia. Os dados são totais agregados, sem nenhuma informação individual de visitante.
+
 ## 25 de dezembro de 2026
 
 - **Leituras**: a lista de cursos para docentes passa a incluir vídeos, *7 AI Skills You Actually Need*, do canal IBM Technology, e *Your Research Skills Will Fade If You Use AI Like This*, de Andy Stapleton ([ver](leituras.qmd#cursos)).
