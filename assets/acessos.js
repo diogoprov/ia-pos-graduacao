@@ -9,6 +9,8 @@
   var fmtDia = new Intl.DateTimeFormat("pt-BR", { day: "numeric", month: "short", timeZone: "UTC" });
   var fmtData = new Intl.DateTimeFormat("pt-BR", { dateStyle: "long", timeStyle: "short", timeZone: "America/Sao_Paulo" });
 
+  // Nomes que o GoatCounter dá em inglês
+  var APELIDOS = { "federal district": "distrito federal" };
   function el(id) { return document.getElementById(id); }
   function aviso(id, txt) { var e = el(id); if (e) e.innerHTML = '<p class="acessos-aviso">' + txt + "</p>"; }
   function json(u) { return fetch(raiz + u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
@@ -28,7 +30,7 @@
   function largura(id) { return Math.max(280, el(id).clientWidth || 640); }
 
   function grafico(dados) {
-    var dias = dados.por_dia.filter(function (d) { return d.dia; })
+    var dias = dados.por_dia.filter(function (d) { return d.dia && d.dia >= String(dados.inicio).slice(0, 10); })
       .map(function (d) { return { dia: new Date(d.dia + "T00:00:00Z"), visitas: d.visitas || 0 }; });
     if (!dias.length) return aviso("acessos-grafico", "Ainda não há visitas registradas.");
     var g = Plot.plot({
@@ -98,26 +100,28 @@
       var desenharMundo = function () { mapa("acessos-mapa", paises, cont, "equal-earth", function (f) { return f.properties.nome; }); };
       desenharMundo();
       tabela("acessos-tabela", dados.por_pais, function (l) { var f = achar(l); return f ? f.properties.nome : (l.nome || l.id || "Desconhecido"); });
-      if (semMapa) el("acessos-nota").textContent = fmtNum.format(semMapa) + " visitas não têm país identificado e não aparecem no mapa.";
+      var notaMundo = semMapa ? (semMapa === 1 ? "1 visita vem de um local que não aparece neste mapa." : fmtNum.format(semMapa) + " visitas vêm de locais que não aparecem neste mapa.") : "";
+      el("acessos-nota").textContent = notaMundo;
 
       var botoes = el("acessos-botoes");
       if (dados.por_estado && dados.por_estado.length) {
         json("assets/geo/estados.geojson").then(function (estados) {
           rebobinar(estados);
-          var porUf = new Map(), porNome = new Map(), contUf = new Map();
+          var porUf = new Map(), porNome = new Map(), contUf = new Map(), semUf = 0;
           estados.features.forEach(function (f) { porUf.set(f.properties.uf, f); porNome.set(semAcento(f.properties.nome), f); });
           dados.por_estado.forEach(function (l) {
             var id = String(l.id || "").toUpperCase(), uf = id.indexOf("-") > 0 ? id.split("-")[1] : id;
-            var f = porUf.get(uf) || porNome.get(semAcento(l.nome));
-            if (f) contUf.set(f, (contUf.get(f) || 0) + l.visitas);
+            var nome = semAcento(l.nome), f = porUf.get(uf) || porNome.get(nome) || porNome.get(APELIDOS[nome] || "");
+            if (f) contUf.set(f, (contUf.get(f) || 0) + l.visitas); else semUf += l.visitas;
           });
+          var notaBrasil = semUf ? fmtNum.format(semUf) + (semUf === 1 ? " visita do Brasil não tem estado identificado." : " visitas do Brasil não têm estado identificado.") : "";
           if (!contUf.size) return;
           botoes.hidden = false;
           botoes.addEventListener("click", function (ev) {
             var b = ev.target.closest("button"); if (!b) return;
             botoes.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
-            if (b.dataset.vista === "brasil") mapa("acessos-mapa", estados, contUf, "mercator", function (f) { return f.properties.nome; });
-            else desenharMundo();
+            if (b.dataset.vista === "brasil") { mapa("acessos-mapa", estados, contUf, "mercator", function (f) { return f.properties.nome; }); el("acessos-nota").textContent = notaBrasil; }
+            else { desenharMundo(); el("acessos-nota").textContent = notaMundo; }
           });
         });
       }
