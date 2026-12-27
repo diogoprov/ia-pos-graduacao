@@ -40,8 +40,19 @@ jobs:
       # acessos.html. A chave fica no secret GOATCOUNTER_KEY e não vai para o site.
       - name: Fetch access stats from GoatCounter
         env:
-          GOATCOUNTER_KEY: ${{ secrets.GOATCOUNTER_KEY }}
-        run: python3 scripts/goatcounter_acessos.py
+          GC_1: ${{ secrets.GOATCOUNTER_KEY }}
+          GC_2: ${{ secrets.GOATCOUNTER_API_KEY }}
+          GC_3: ${{ secrets.GOATCOUNTER_TOKEN }}
+          GC_4: ${{ secrets.GOATCOUNTER_API }}
+          GC_5: ${{ secrets.GOATCOUNTER_API_TOKEN }}
+          GC_6: ${{ secrets.GOATCOUNTER }}
+        run: |
+          # Aceita variações do nome do secret; o log mostra só qual nome foi achado.
+          for v in GC_1:GOATCOUNTER_KEY GC_2:GOATCOUNTER_API_KEY GC_3:GOATCOUNTER_TOKEN GC_4:GOATCOUNTER_API GC_5:GOATCOUNTER_API_TOKEN GC_6:GOATCOUNTER; do
+            n="${v%%:*}"
+            if [ -n "${!n}" ]; then echo "Chave encontrada no secret ${v#*:}"; export GOATCOUNTER_KEY="${!n}"; break; fi
+          done
+          python3 scripts/goatcounter_acessos.py
 
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
